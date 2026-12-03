@@ -1,0 +1,135 @@
+{
+ "name": "microbe-gene-correlation-network",
+ "order": 139,
+ "packages": [
+  "Hmisc",
+  "dplyr",
+  "igraph",
+  "psych",
+  "tidyr"
+ ],
+ "graphics": [],
+ "inputs": [
+  "Genus.txt",
+  "cor_p.csv",
+  "cor_r.csv",
+  "data.xlsx",
+  "gene.txt",
+  "group.txt",
+  "net.graphml"
+ ],
+ "outputs": [
+  "net-封面.png",
+  "net.pdf",
+  "net.png",
+  "net_连接线弯曲.pdf",
+  "net_连接线弯曲.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "Genus.txt",
+   "gene.txt",
+   "group.txt"
+  ],
+  "detail": [
+   {
+    "file": "Genus.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Genus",
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 11,
+    "cols": 9
+   },
+   {
+    "file": "gene.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "sample",
+     "gene1",
+     "gene2",
+     "gene3",
+     "gene4",
+     "gene5",
+     "gene6",
+     "gene7",
+     "gene8",
+     "gene9",
+     "gene10",
+     "gene11",
+     "gene12"
+    ],
+    "roles": [
+     "feature",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group"
+    ],
+    "rows": 8,
+    "cols": 13
+   },
+   {
+    "file": "group.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "name",
+     "group"
+    ],
+    "roles": [
+     "group",
+     "group"
+    ],
+    "rows": 23,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "Genus.txt",
+   "cor_p.csv",
+   "cor_r.csv",
+   "data.xlsx",
+   "gene.txt",
+   "group.txt",
+   "net.graphml"
+  ],
+  "base": "gallery/microbe-gene-correlation-network"
+ },
+ "path": "gallery/microbe-gene-correlation-network",
+ "code": "gallery/microbe-gene-correlation-network/code.R",
+ "meta": "gallery/microbe-gene-correlation-network/meta.json"
+}

@@ -1,0 +1,101 @@
+{
+ "name": "grouped-significance-boxplot",
+ "order": 135,
+ "packages": [
+  "Rmisc",
+  "aplot",
+  "dplyr",
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "annotate",
+  "facet_grid",
+  "geom_boxplot",
+  "geom_errorbar",
+  "geom_hline",
+  "geom_point",
+  "geom_segment",
+  "stat_boxplot"
+ ],
+ "inputs": [
+  "data1.txt",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data1.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 22,
+    "cols": 8
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "sample",
+     "Control1",
+     "Control2",
+     "Control3",
+     "Warming1",
+     "Warming2",
+     "Warming3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 22,
+    "cols": 7
+   }
+  ],
+  "shipped": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "base": "gallery/grouped-significance-boxplot"
+ },
+ "path": "gallery/grouped-significance-boxplot",
+ "code": "gallery/grouped-significance-boxplot/code.R",
+ "meta": "gallery/grouped-significance-boxplot/meta.json"
+}

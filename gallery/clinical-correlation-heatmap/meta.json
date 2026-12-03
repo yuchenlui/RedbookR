@@ -1,0 +1,102 @@
+{
+ "name": "clinical-correlation-heatmap",
+ "order": 17,
+ "packages": [
+  "pheatmap"
+ ],
+ "graphics": [
+  "heatmap",
+  "pheatmap"
+ ],
+ "inputs": [
+  "clinical.txt",
+  "input.txt"
+ ],
+ "outputs": [
+  "heatmap.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt",
+   "clinical.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "TCGA-VQ-A8E0",
+     "TCGA-VQ-A927",
+     "TCGA-BR-7704",
+     "TCGA-RD-A7BW",
+     "TCGA-CD-A489",
+     "TCGA-BR-7722",
+     "TCGA-CD-5813",
+     "TCGA-CG-4466",
+     "TCGA-BR-7715",
+     "TCGA-BR-6801",
+     "TCGA-CG-5716",
+     "TCGA-VQ-A91A",
+     "TCGA-CD-5801"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 13,
+    "cols": 69
+   },
+   {
+    "file": "clinical.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "id",
+     "fustat",
+     "age",
+     "gender",
+     "grade",
+     "stage",
+     "Risk"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "other",
+     "other",
+     "other",
+     "group",
+     "other"
+    ],
+    "rows": 68,
+    "cols": 7
+   }
+  ],
+  "shipped": [
+   "clinical.txt",
+   "input.txt"
+  ],
+  "base": "gallery/clinical-correlation-heatmap"
+ },
+ "path": "gallery/clinical-correlation-heatmap",
+ "code": "gallery/clinical-correlation-heatmap/code.R",
+ "meta": "gallery/clinical-correlation-heatmap/meta.json"
+}

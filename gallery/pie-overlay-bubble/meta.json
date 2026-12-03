@@ -1,0 +1,74 @@
+{
+ "name": "pie-overlay-bubble",
+ "order": 121,
+ "packages": [
+  "ggplot2",
+  "reshape2",
+  "scatterpie"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_scatterpie",
+  "geom_scatterpie_legend"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "X",
+     "Y",
+     "X2",
+     "Y2",
+     "SpeciesA",
+     "SpeciesB",
+     "SpeciesC",
+     "SpeciesD",
+     "SpeciesE",
+     "SpeciesF",
+     "n BGCs"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "value",
+     "value",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 20,
+    "cols": 11
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/pie-overlay-bubble"
+ },
+ "path": "gallery/pie-overlay-bubble",
+ "code": "gallery/pie-overlay-bubble/code.R",
+ "meta": "gallery/pie-overlay-bubble/meta.json"
+}

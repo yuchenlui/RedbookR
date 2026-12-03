@@ -1,0 +1,110 @@
+{
+ "name": "matrix-correlation-heatmap",
+ "order": 54,
+ "packages": [
+  "ComplexHeatmap",
+  "circlize",
+  "pheatmap",
+  "psych"
+ ],
+ "graphics": [
+  "Heatmap",
+  "grid.text",
+  "pheatmap"
+ ],
+ "inputs": [
+  "data.txt",
+  "otu.txt"
+ ],
+ "outputs": [
+  "Rplot02.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "otu.txt",
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "otu.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "OTU_id",
+     "A_1",
+     "A_4",
+     "A_2",
+     "A_3",
+     "C_7",
+     "B_3",
+     "C_5",
+     "B_1",
+     "B_4",
+     "B_2",
+     "C_6",
+     "C_8"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 60,
+    "cols": 13
+   },
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "sample",
+     "pH",
+     "Zn",
+     "Ca",
+     "K",
+     "T_1",
+     "T_2",
+     "T_3",
+     "T_4",
+     "T_5"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 12,
+    "cols": 10
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "otu.txt"
+  ],
+  "base": "gallery/matrix-correlation-heatmap"
+ },
+ "path": "gallery/matrix-correlation-heatmap",
+ "code": "gallery/matrix-correlation-heatmap/code.R",
+ "meta": "gallery/matrix-correlation-heatmap/meta.json"
+}

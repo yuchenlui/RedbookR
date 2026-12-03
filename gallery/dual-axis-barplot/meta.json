@@ -1,0 +1,65 @@
+{
+ "name": "dual-axis-barplot",
+ "order": 107,
+ "packages": [
+  "ggplot2",
+  "grid",
+  "gtable"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_line",
+  "geom_point",
+  "plot_grid"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot02.pdf",
+  "Rplot03.pdf",
+  "未标题-1.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "numeric-matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "x1",
+     "y1",
+     "x2",
+     "y2"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 30,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/dual-axis-barplot"
+ },
+ "path": "gallery/dual-axis-barplot",
+ "code": "gallery/dual-axis-barplot/code.R",
+ "meta": "gallery/dual-axis-barplot/meta.json"
+}

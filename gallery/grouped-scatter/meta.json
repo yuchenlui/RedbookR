@@ -1,0 +1,62 @@
+{
+ "name": "grouped-scatter",
+ "order": 61,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggpmisc",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_point",
+  "geom_smooth",
+  "grid.raster",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot01.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "x",
+     "y",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 300,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/grouped-scatter"
+ },
+ "path": "gallery/grouped-scatter",
+ "code": "gallery/grouped-scatter/code.R",
+ "meta": "gallery/grouped-scatter/meta.json"
+}

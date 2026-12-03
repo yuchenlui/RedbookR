@@ -1,0 +1,81 @@
+{
+ "name": "nested-faceted-stacked-barplot",
+ "order": 115,
+ "packages": [
+  "dplyr",
+  "ggalluvial",
+  "ggh4x",
+  "ggplot2",
+  "reshape"
+ ],
+ "graphics": [
+  "facet_grid",
+  "facet_nested",
+  "geom_alluvium",
+  "geom_stratum"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png",
+  "Rplot02.pdf",
+  "Rplot02.png",
+  "Rplot03.pdf",
+  "Rplot03.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group1",
+     "group2",
+     "group3",
+     "time",
+     "SpeciesA",
+     "SpeciesB",
+     "SpeciesC",
+     "SpeciesD",
+     "SpeciesE"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "group",
+     "other",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group"
+    ],
+    "rows": 48,
+    "cols": 10
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/nested-faceted-stacked-barplot"
+ },
+ "path": "gallery/nested-faceted-stacked-barplot",
+ "code": "gallery/nested-faceted-stacked-barplot/code.R",
+ "meta": "gallery/nested-faceted-stacked-barplot/meta.json"
+}

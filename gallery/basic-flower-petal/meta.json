@@ -1,0 +1,36 @@
+{
+ "name": "basic-flower-petal",
+ "order": 140,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "grid",
+  "scales",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_area",
+  "geom_col",
+  "geom_text",
+  "grid.raster"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png",
+  "Rplot01.png",
+  "Rplot02.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-flower-petal"
+ },
+ "path": "gallery/basic-flower-petal",
+ "code": "gallery/basic-flower-petal/code.R",
+ "meta": "gallery/basic-flower-petal/meta.json"
+}

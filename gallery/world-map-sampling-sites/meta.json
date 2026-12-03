@@ -1,0 +1,25 @@
+{
+ "name": "world-map-sampling-sites",
+ "order": 52,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_point",
+  "geom_polygon"
+ ],
+ "inputs": [],
+ "outputs": [],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/world-map-sampling-sites"
+ },
+ "path": "gallery/world-map-sampling-sites",
+ "code": "gallery/world-map-sampling-sites/code.R",
+ "meta": "gallery/world-map-sampling-sites/meta.json"
+}

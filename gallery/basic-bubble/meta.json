@@ -1,0 +1,59 @@
+{
+ "name": "basic-bubble",
+ "order": 118,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggprism",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "geom_point",
+  "grid.raster"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.png",
+  "Rplot04.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "other",
+     "value"
+    ],
+    "rows": 19,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/basic-bubble"
+ },
+ "path": "gallery/basic-bubble",
+ "code": "gallery/basic-bubble/code.R",
+ "meta": "gallery/basic-bubble/meta.json"
+}

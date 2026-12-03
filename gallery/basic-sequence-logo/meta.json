@@ -1,0 +1,29 @@
+{
+ "name": "basic-sequence-logo",
+ "order": 83,
+ "packages": [
+  "ggplot2",
+  "ggseqlogo"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_logo",
+  "plot_grid"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-sequence-logo"
+ },
+ "path": "gallery/basic-sequence-logo",
+ "code": "gallery/basic-sequence-logo/code.R",
+ "meta": "gallery/basic-sequence-logo/meta.json"
+}

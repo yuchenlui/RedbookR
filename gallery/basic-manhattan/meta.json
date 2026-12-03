@@ -1,0 +1,39 @@
+{
+ "name": "basic-manhattan",
+ "order": 105,
+ "packages": [
+  "CMplot",
+  "ggforce",
+  "ggplot2",
+  "ggprism",
+  "qqman",
+  "tidyverse"
+ ],
+ "graphics": [
+  "facet_zoom",
+  "geom_hline",
+  "geom_point"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Circular-Manhattan.trait1.trait2.trait3.jpg",
+  "QQplot.trait1.jpg",
+  "QQplot.trait2.jpg",
+  "QQplot.trait3.jpg",
+  "Rectangular-Manhattan.trait1.jpg",
+  "Rectangular-Manhattan.trait2.jpg",
+  "Rectangular-Manhattan.trait3.jpg",
+  "SNP-Density.trait1.trait2.trait3.jpg"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-manhattan"
+ },
+ "path": "gallery/basic-manhattan",
+ "code": "gallery/basic-manhattan/code.R",
+ "meta": "gallery/basic-manhattan/meta.json"
+}

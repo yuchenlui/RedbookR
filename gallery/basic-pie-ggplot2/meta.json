@@ -1,0 +1,34 @@
+{
+ "name": "basic-pie-ggplot2",
+ "order": 146,
+ "packages": [
+  "ggplot2",
+  "ggpubr",
+  "ggstatsplot",
+  "plotrix"
+ ],
+ "graphics": [
+  "geom_bar",
+  "geom_text",
+  "pie"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png",
+  "Rplot01.png",
+  "Rplot02.png",
+  "Rplot03.png",
+  "Rplot04.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-pie-ggplot2"
+ },
+ "path": "gallery/basic-pie-ggplot2",
+ "code": "gallery/basic-pie-ggplot2/code.R",
+ "meta": "gallery/basic-pie-ggplot2/meta.json"
+}

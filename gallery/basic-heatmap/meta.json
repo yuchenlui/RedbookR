@@ -1,0 +1,90 @@
+{
+ "name": "basic-heatmap",
+ "order": 16,
+ "packages": [
+  "pheatmap"
+ ],
+ "graphics": [
+  "heatmap",
+  "pheatmap"
+ ],
+ "inputs": [
+  "group.txt",
+  "input.txt"
+ ],
+ "outputs": [
+  "heatmap.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt",
+   "group.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "GSM3325819",
+     "GSM3325820",
+     "GSM3325823",
+     "GSM3325825",
+     "GSM3325827",
+     "GSM3325829",
+     "GSM3325818",
+     "GSM3325821",
+     "GSM3325822",
+     "GSM3325824",
+     "GSM3325826",
+     "GSM3325828"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 40,
+    "cols": 13
+   },
+   {
+    "file": "group.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "id",
+     "Type"
+    ],
+    "roles": [
+     "group",
+     "group"
+    ],
+    "rows": 12,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "group.txt",
+   "input.txt"
+  ],
+  "base": "gallery/basic-heatmap"
+ },
+ "path": "gallery/basic-heatmap",
+ "code": "gallery/basic-heatmap/code.R",
+ "meta": "gallery/basic-heatmap/meta.json"
+}

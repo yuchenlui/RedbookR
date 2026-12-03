@@ -1,0 +1,55 @@
+{
+ "name": "heatmap-stacked-barplot",
+ "order": 127,
+ "packages": [
+  "aplot",
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_text",
+  "geom_tile"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "species",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 20,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/heatmap-stacked-barplot"
+ },
+ "path": "gallery/heatmap-stacked-barplot",
+ "code": "gallery/heatmap-stacked-barplot/code.R",
+ "meta": "gallery/heatmap-stacked-barplot/meta.json"
+}

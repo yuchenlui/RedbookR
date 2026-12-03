@@ -1,0 +1,64 @@
+{
+ "name": "grouped-size-scatter",
+ "order": 88,
+ "packages": [
+  "ggplot2",
+  "rstatix"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_point",
+  "geom_segment",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group1",
+     "group2",
+     "group3",
+     "Score",
+     "Count"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "group",
+     "value",
+     "value"
+    ],
+    "rows": 50,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/grouped-size-scatter"
+ },
+ "path": "gallery/grouped-size-scatter",
+ "code": "gallery/grouped-size-scatter/code.R",
+ "meta": "gallery/grouped-size-scatter/meta.json"
+}

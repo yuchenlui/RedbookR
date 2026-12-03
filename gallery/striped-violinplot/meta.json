@@ -1,0 +1,42 @@
+{
+ "name": "striped-violinplot",
+ "order": 75,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggprism",
+  "ggpubr",
+  "ggsignif",
+  "grid",
+  "scales",
+  "tidyverse",
+  "vioplot"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_boxplot",
+  "geom_jitter",
+  "geom_signif",
+  "geom_violin",
+  "grid.raster",
+  "stat_summary",
+  "vioplot"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot01.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/striped-violinplot"
+ },
+ "path": "gallery/striped-violinplot",
+ "code": "gallery/striped-violinplot/code.R",
+ "meta": "gallery/striped-violinplot/meta.json"
+}

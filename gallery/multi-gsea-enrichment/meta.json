@@ -1,0 +1,53 @@
+{
+ "name": "multi-gsea-enrichment",
+ "order": 32,
+ "packages": [
+  "ggplot2",
+  "grid",
+  "gridExtra",
+  "plyr"
+ ],
+ "graphics": [
+  "geom_hline",
+  "geom_line",
+  "geom_tile",
+  "grid.arrange"
+ ],
+ "inputs": [
+  "KEGG_AMINOACYL_TRNA_BIOSYNTHESIS.xls",
+  "KEGG_CELL_CYCLE.xls",
+  "KEGG_CYSTEINE_AND_METHIONINE_METABOLISM.xls",
+  "KEGG_FRUCTOSE_AND_MANNOSE_METABOLISM.xls",
+  "KEGG_GLYOXYLATE_AND_DICARBOXYLATE_METABOLISM.xls",
+  "KEGG_ONE_CARBON_POOL_BY_FOLATE.xls",
+  "KEGG_PYRIMIDINE_METABOLISM.xls",
+  "KEGG_RNA_DEGRADATION.xls",
+  "KEGG_TERPENOID_BACKBONE_BIOSYNTHESIS.xls",
+  "KEGG_VALINE_LEUCINE_AND_ISOLEUCINE_DEGRADATION.xls"
+ ],
+ "outputs": [
+  "multipleGSEA.pdf"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "undetected",
+  "files": [],
+  "detail": [],
+  "shipped": [
+   "KEGG_AMINOACYL_TRNA_BIOSYNTHESIS.xls",
+   "KEGG_CELL_CYCLE.xls",
+   "KEGG_CYSTEINE_AND_METHIONINE_METABOLISM.xls",
+   "KEGG_FRUCTOSE_AND_MANNOSE_METABOLISM.xls",
+   "KEGG_GLYOXYLATE_AND_DICARBOXYLATE_METABOLISM.xls",
+   "KEGG_ONE_CARBON_POOL_BY_FOLATE.xls",
+   "KEGG_PYRIMIDINE_METABOLISM.xls",
+   "KEGG_RNA_DEGRADATION.xls",
+   "KEGG_TERPENOID_BACKBONE_BIOSYNTHESIS.xls",
+   "KEGG_VALINE_LEUCINE_AND_ISOLEUCINE_DEGRADATION.xls"
+  ],
+  "base": "gallery/multi-gsea-enrichment"
+ },
+ "path": "gallery/multi-gsea-enrichment",
+ "code": "gallery/multi-gsea-enrichment/code.R",
+ "meta": "gallery/multi-gsea-enrichment/meta.json"
+}

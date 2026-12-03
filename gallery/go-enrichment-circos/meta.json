@@ -1,0 +1,54 @@
+{
+ "name": "go-enrichment-circos",
+ "order": 30,
+ "packages": [
+  "GOplot",
+  "clusterProfiler",
+  "enrichplot",
+  "ggplot2",
+  "org.Hs.eg.db"
+ ],
+ "graphics": [],
+ "inputs": [
+  "GO.txt",
+  "input.txt"
+ ],
+ "outputs": [
+  "GOcircos.pdf",
+  "GOcluster.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "gene",
+     "logFC"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 1165,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "GO.txt",
+   "input.txt"
+  ],
+  "base": "gallery/go-enrichment-circos"
+ },
+ "path": "gallery/go-enrichment-circos",
+ "code": "gallery/go-enrichment-circos/code.R",
+ "meta": "gallery/go-enrichment-circos/meta.json"
+}

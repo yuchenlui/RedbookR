@@ -1,0 +1,61 @@
+{
+ "name": "dual-axis-letter-scatter",
+ "order": 92,
+ "packages": [
+  "agricolae",
+  "dplyr",
+  "ggplot2",
+  "gridExtra"
+ ],
+ "graphics": [
+  "geom_jitter",
+  "geom_segment",
+  "geom_text",
+  "grid.arrange",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "test.pdf",
+  "test.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "ssample",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 100,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/dual-axis-letter-scatter"
+ },
+ "path": "gallery/dual-axis-letter-scatter",
+ "code": "gallery/dual-axis-letter-scatter/code.R",
+ "meta": "gallery/dual-axis-letter-scatter/meta.json"
+}

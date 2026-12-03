@@ -1,0 +1,64 @@
+{
+ "name": "marginal-regression-scatter",
+ "order": 100,
+ "packages": [
+  "aplot",
+  "gghalves",
+  "ggplot2",
+  "ggpmisc",
+  "ggpubr"
+ ],
+ "graphics": [
+  "geom_boxplot",
+  "geom_half_violin",
+  "geom_jitter",
+  "geom_point",
+  "geom_smooth",
+  "stat_cor",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "x",
+     "y",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 100,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/marginal-regression-scatter"
+ },
+ "path": "gallery/marginal-regression-scatter",
+ "code": "gallery/marginal-regression-scatter/code.R",
+ "meta": "gallery/marginal-regression-scatter/meta.json"
+}

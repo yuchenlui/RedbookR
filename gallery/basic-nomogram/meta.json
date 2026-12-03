@@ -1,0 +1,66 @@
+{
+ "name": "basic-nomogram",
+ "order": 38,
+ "packages": [
+  "rms"
+ ],
+ "graphics": [
+  "nomogram"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "Nomogram.pdf",
+  "calibration.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "id",
+     "futime",
+     "fustat",
+     "Age",
+     "Gender",
+     "Grade",
+     "T",
+     "M",
+     "N",
+     "VCAN"
+    ],
+    "roles": [
+     "group",
+     "value",
+     "value",
+     "value",
+     "other",
+     "other",
+     "other",
+     "other",
+     "other",
+     "value"
+    ],
+    "rows": 317,
+    "cols": 10
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-nomogram"
+ },
+ "path": "gallery/basic-nomogram",
+ "code": "gallery/basic-nomogram/code.R",
+ "meta": "gallery/basic-nomogram/meta.json"
+}

@@ -1,0 +1,62 @@
+{
+ "name": "basic-dot-errorbar",
+ "order": 125,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "facet_wrap",
+  "geom_errorbar",
+  "geom_point"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "T_1",
+     "T_2",
+     "T_3",
+     "T_4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 3,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx",
+   "data2.txt"
+  ],
+  "base": "gallery/basic-dot-errorbar"
+ },
+ "path": "gallery/basic-dot-errorbar",
+ "code": "gallery/basic-dot-errorbar/code.R",
+ "meta": "gallery/basic-dot-errorbar/meta.json"
+}

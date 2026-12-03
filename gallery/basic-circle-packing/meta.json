@@ -1,0 +1,53 @@
+{
+ "name": "basic-circle-packing",
+ "order": 42,
+ "packages": [
+  "ggplot2",
+  "packcircles"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_polygon"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "size",
+     "group"
+    ],
+    "roles": [
+     "group",
+     "value",
+     "group"
+    ],
+    "rows": 150,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/basic-circle-packing"
+ },
+ "path": "gallery/basic-circle-packing",
+ "code": "gallery/basic-circle-packing/code.R",
+ "meta": "gallery/basic-circle-packing/meta.json"
+}

@@ -1,0 +1,31 @@
+{
+ "name": "connected-errorbar-scatter",
+ "order": 102,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "grid",
+  "scales",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_dotplot",
+  "grid.raster",
+  "stat_summary"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot01.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/connected-errorbar-scatter"
+ },
+ "path": "gallery/connected-errorbar-scatter",
+ "code": "gallery/connected-errorbar-scatter/code.R",
+ "meta": "gallery/connected-errorbar-scatter/meta.json"
+}

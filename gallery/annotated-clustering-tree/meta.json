@@ -1,0 +1,132 @@
+{
+ "name": "annotated-clustering-tree",
+ "order": 58,
+ "packages": [
+  "MicrobiotaProcess",
+  "dplyr",
+  "ggplot2",
+  "ggtree",
+  "phyloseq"
+ ],
+ "graphics": [
+  "geom_hilight",
+  "geom_point",
+  "geom_tiplab"
+ ],
+ "inputs": [
+  "otu.txt",
+  "sample.txt",
+  "tax.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png",
+  "Rplot02.pdf",
+  "Rplot02.png",
+  "Rplot04.pdf",
+  "Rplot04.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "sample.txt",
+   "otu.txt",
+   "tax.txt"
+  ],
+  "detail": [
+   {
+    "file": "sample.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "samples",
+     "group"
+    ],
+    "roles": [
+     "group",
+     "group"
+    ],
+    "rows": 12,
+    "cols": 2
+   },
+   {
+    "file": "otu.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "OTU_id",
+     "A_1",
+     "A_2",
+     "A_3",
+     "A_4",
+     "B_1",
+     "B_2",
+     "B_3",
+     "B_4",
+     "C_1",
+     "C_2",
+     "C_3",
+     "C_4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 60,
+    "cols": 13
+   },
+   {
+    "file": "tax.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "OTU_id",
+     "Kingdom",
+     "Phylum",
+     "Class",
+     "Order",
+     "Family",
+     "Genus",
+     "Species"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "other",
+     "group",
+     "value",
+     "other",
+     "other",
+     "group"
+    ],
+    "rows": 60,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "otu.txt",
+   "sample.txt",
+   "tax.txt"
+  ],
+  "base": "gallery/annotated-clustering-tree"
+ },
+ "path": "gallery/annotated-clustering-tree",
+ "code": "gallery/annotated-clustering-tree/code.R",
+ "meta": "gallery/annotated-clustering-tree/meta.json"
+}

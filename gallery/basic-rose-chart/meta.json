@@ -1,0 +1,65 @@
+{
+ "name": "basic-rose-chart",
+ "order": 133,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggprism",
+  "ggthemes",
+  "grid",
+  "reshape2",
+  "scales",
+  "tidyverse"
+ ],
+ "graphics": [
+  "barplot",
+  "geom_bar",
+  "geom_segment",
+  "geom_text",
+  "grid.major",
+  "grid.raster"
+ ],
+ "inputs": [
+  "data.txt",
+  "data1.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data1.txt"
+  ],
+  "detail": [
+   {
+    "file": "data1.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "value",
+     "group"
+    ],
+    "roles": [
+     "group",
+     "value",
+     "group"
+    ],
+    "rows": 7,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data1.txt"
+  ],
+  "base": "gallery/basic-rose-chart"
+ },
+ "path": "gallery/basic-rose-chart",
+ "code": "gallery/basic-rose-chart/code.R",
+ "meta": "gallery/basic-rose-chart/meta.json"
+}

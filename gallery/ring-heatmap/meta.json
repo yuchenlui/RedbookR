@@ -1,0 +1,70 @@
+{
+ "name": "ring-heatmap",
+ "order": 132,
+ "packages": [
+  "ComplexHeatmap",
+  "circlize"
+ ],
+ "graphics": [
+  "Heatmap",
+  "circos.clear",
+  "circos.heatmap",
+  "circos.par",
+  "circos.text",
+  "circos.track",
+  "grid.draw"
+ ],
+ "inputs": [
+  "example.txt"
+ ],
+ "outputs": [],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "example.txt"
+  ],
+  "detail": [
+   {
+    "file": "example.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "ID",
+     "TH",
+     "TL",
+     "TM",
+     "DH",
+     "DL",
+     "DM",
+     "CH",
+     "CL",
+     "CM"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 106,
+    "cols": 10
+   }
+  ],
+  "shipped": [
+   "example.txt"
+  ],
+  "base": "gallery/ring-heatmap"
+ },
+ "path": "gallery/ring-heatmap",
+ "code": "gallery/ring-heatmap/code.R",
+ "meta": "gallery/ring-heatmap/meta.json"
+}

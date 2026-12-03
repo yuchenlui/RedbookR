@@ -1,0 +1,65 @@
+{
+ "name": "grouped-3d-curve",
+ "order": 39,
+ "packages": [
+  "reshape2",
+  "scatterplot3d"
+ ],
+ "graphics": [],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "numeric-matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "Wavelength",
+     "Amplitude_1",
+     "Amplitude_2",
+     "Amplitude_3",
+     "Amplitude_4",
+     "Amplitude_5",
+     "Amplitude_6",
+     "Amplitude_7"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 512,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/grouped-3d-curve"
+ },
+ "path": "gallery/grouped-3d-curve",
+ "code": "gallery/grouped-3d-curve/code.R",
+ "meta": "gallery/grouped-3d-curve/meta.json"
+}

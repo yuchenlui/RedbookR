@@ -1,0 +1,92 @@
+{
+ "name": "triangular-clustered-heatmap",
+ "order": 49,
+ "packages": [
+  "ape",
+  "aplot",
+  "ggplot2",
+  "ggtree",
+  "reshape2",
+  "vegan"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_point",
+  "geom_tiplab"
+ ],
+ "inputs": [
+  "data.xlsx",
+  "data1.txt",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data1.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Gene",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 50,
+    "cols": 9
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Gene",
+     "Abundance",
+     "Prevalence"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value"
+    ],
+    "rows": 50,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.xlsx",
+   "data1.txt",
+   "data2.txt"
+  ],
+  "base": "gallery/triangular-clustered-heatmap"
+ },
+ "path": "gallery/triangular-clustered-heatmap",
+ "code": "gallery/triangular-clustered-heatmap/code.R",
+ "meta": "gallery/triangular-clustered-heatmap/meta.json"
+}

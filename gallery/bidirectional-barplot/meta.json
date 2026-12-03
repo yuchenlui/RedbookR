@@ -1,0 +1,53 @@
+{
+ "name": "bidirectional-barplot",
+ "order": 66,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_col"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot02.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 18,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/bidirectional-barplot"
+ },
+ "path": "gallery/bidirectional-barplot",
+ "code": "gallery/bidirectional-barplot/code.R",
+ "meta": "gallery/bidirectional-barplot/meta.json"
+}

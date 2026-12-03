@@ -1,0 +1,67 @@
+{
+ "name": "faceted-violinplot",
+ "order": 12,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "facet_wrap",
+  "geom_boxplot",
+  "geom_violin",
+  "vioplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "vioplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "id",
+     "Stage",
+     "SEMA3A",
+     "SEMA3B",
+     "SEMA3C",
+     "SEMA3D",
+     "SEMA3E",
+     "SEMA3F",
+     "SEMA3G"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 352,
+    "cols": 9
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/faceted-violinplot"
+ },
+ "path": "gallery/faceted-violinplot",
+ "code": "gallery/faceted-violinplot/code.R",
+ "meta": "gallery/faceted-violinplot/meta.json"
+}

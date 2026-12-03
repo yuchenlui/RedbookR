@@ -1,0 +1,30 @@
+{
+ "name": "basic-bump-chart",
+ "order": 57,
+ "packages": [
+  "dplyr",
+  "ggbump",
+  "ggplot2",
+  "ggprism"
+ ],
+ "graphics": [
+  "geom_bump",
+  "geom_point",
+  "geom_text"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-bump-chart"
+ },
+ "path": "gallery/basic-bump-chart",
+ "code": "gallery/basic-bump-chart/code.R",
+ "meta": "gallery/basic-bump-chart/meta.json"
+}

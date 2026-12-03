@@ -1,0 +1,68 @@
+{
+ "name": "within-group-trend-boxplot",
+ "order": 136,
+ "packages": [
+  "ggplot2",
+  "ggpmisc",
+  "reshape2"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_boxplot",
+  "geom_jitter",
+  "geom_segment",
+  "geom_smooth",
+  "geom_vline",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "Period",
+     "ACE",
+     "Chao",
+     "Shannon",
+     "Simpson"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 50,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/within-group-trend-boxplot"
+ },
+ "path": "gallery/within-group-trend-boxplot",
+ "code": "gallery/within-group-trend-boxplot/code.R",
+ "meta": "gallery/within-group-trend-boxplot/meta.json"
+}

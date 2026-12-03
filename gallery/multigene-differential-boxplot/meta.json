@@ -1,0 +1,66 @@
+{
+ "name": "multigene-differential-boxplot",
+ "order": 7,
+ "packages": [
+  "ggpubr",
+  "reshape2"
+ ],
+ "graphics": [
+  "boxplot",
+  "ggboxplot",
+  "stat_compare_means"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "boxplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "ID",
+     "Type",
+     "SEMA3A",
+     "SEMA3B",
+     "SEMA3C",
+     "SEMA3D",
+     "SEMA3E",
+     "SEMA3F",
+     "SEMA3G"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 407,
+    "cols": 9
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/multigene-differential-boxplot"
+ },
+ "path": "gallery/multigene-differential-boxplot",
+ "code": "gallery/multigene-differential-boxplot/code.R",
+ "meta": "gallery/multigene-differential-boxplot/meta.json"
+}

@@ -1,0 +1,65 @@
+{
+ "name": "multipanel-grouped-distribution",
+ "order": 60,
+ "packages": [
+  "dplyr",
+  "ggplot2",
+  "ggpmisc",
+  "patchwork",
+  "stringr"
+ ],
+ "graphics": [
+  "geom_bar",
+  "geom_boxplot",
+  "geom_jitter",
+  "geom_segment",
+  "geom_smooth",
+  "geom_violin",
+  "stat_poly_eq",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "ssample",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 100,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/multipanel-grouped-distribution"
+ },
+ "path": "gallery/multipanel-grouped-distribution",
+ "code": "gallery/multipanel-grouped-distribution/code.R",
+ "meta": "gallery/multipanel-grouped-distribution/meta.json"
+}

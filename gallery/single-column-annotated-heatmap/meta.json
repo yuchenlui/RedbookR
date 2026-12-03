@@ -1,0 +1,65 @@
+{
+ "name": "single-column-annotated-heatmap",
+ "order": 65,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_segment",
+  "geom_text",
+  "geom_tile"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "label",
+     "group",
+     "X",
+     "Y",
+     "value",
+     "sig",
+     "facet"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "other",
+     "other"
+    ],
+    "rows": 26,
+    "cols": 7
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/single-column-annotated-heatmap"
+ },
+ "path": "gallery/single-column-annotated-heatmap",
+ "code": "gallery/single-column-annotated-heatmap/code.R",
+ "meta": "gallery/single-column-annotated-heatmap/meta.json"
+}

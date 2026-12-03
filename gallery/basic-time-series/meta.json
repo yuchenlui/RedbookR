@@ -1,0 +1,60 @@
+{
+ "name": "basic-time-series",
+ "order": 104,
+ "packages": [
+  "cowplot",
+  "ggplot2",
+  "ggprism"
+ ],
+ "graphics": [
+  "geom_line",
+  "plot_grid"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "numeric-matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "date",
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 31,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/basic-time-series"
+ },
+ "path": "gallery/basic-time-series",
+ "code": "gallery/basic-time-series/code.R",
+ "meta": "gallery/basic-time-series/meta.json"
+}

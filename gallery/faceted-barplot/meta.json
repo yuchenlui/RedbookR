@@ -1,0 +1,66 @@
+{
+ "name": "faceted-barplot",
+ "order": 59,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_col"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group",
+     "facet1",
+     "facet2",
+     "facet3",
+     "facet4",
+     "facet5",
+     "facet6"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 50,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/faceted-barplot"
+ },
+ "path": "gallery/faceted-barplot",
+ "code": "gallery/faceted-barplot/code.R",
+ "meta": "gallery/faceted-barplot/meta.json"
+}

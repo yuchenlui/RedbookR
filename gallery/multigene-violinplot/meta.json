@@ -1,0 +1,67 @@
+{
+ "name": "multigene-violinplot",
+ "order": 11,
+ "packages": [
+  "ggpubr",
+  "reshape2"
+ ],
+ "graphics": [
+  "boxplot",
+  "ggviolin",
+  "stat_compare_means",
+  "vioplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "vioplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "ID",
+     "Type",
+     "SEMA3A",
+     "SEMA3B",
+     "SEMA3C",
+     "SEMA3D",
+     "SEMA3E",
+     "SEMA3F",
+     "SEMA3G"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 407,
+    "cols": 9
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/multigene-violinplot"
+ },
+ "path": "gallery/multigene-violinplot",
+ "code": "gallery/multigene-violinplot/code.R",
+ "meta": "gallery/multigene-violinplot/meta.json"
+}

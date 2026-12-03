@@ -1,0 +1,29 @@
+{
+ "name": "basic-parliament",
+ "order": 142,
+ "packages": [
+  "ggparliament",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_highlight_government",
+  "geom_parliament_bar",
+  "geom_parliament_seats"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot02.pdf"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-parliament"
+ },
+ "path": "gallery/basic-parliament",
+ "code": "gallery/basic-parliament/code.R",
+ "meta": "gallery/basic-parliament/meta.json"
+}

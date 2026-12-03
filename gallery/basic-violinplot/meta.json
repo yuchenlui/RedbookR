@@ -1,0 +1,54 @@
+{
+ "name": "basic-violinplot",
+ "order": 10,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [
+  "boxplot",
+  "ggviolin",
+  "stat_compare_means",
+  "vioplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "vioplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "id",
+     "Stage",
+     "SEMA3A"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 352,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-violinplot"
+ },
+ "path": "gallery/basic-violinplot",
+ "code": "gallery/basic-violinplot/code.R",
+ "meta": "gallery/basic-violinplot/meta.json"
+}

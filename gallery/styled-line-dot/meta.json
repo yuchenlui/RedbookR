@@ -1,0 +1,55 @@
+{
+ "name": "styled-line-dot",
+ "order": 50,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_line",
+  "geom_point"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "plot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "sample",
+     "value"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value"
+    ],
+    "rows": 70,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/styled-line-dot"
+ },
+ "path": "gallery/styled-line-dot",
+ "code": "gallery/styled-line-dot/code.R",
+ "meta": "gallery/styled-line-dot/meta.json"
+}

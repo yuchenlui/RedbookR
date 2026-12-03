@@ -1,0 +1,77 @@
+{
+ "name": "grouped-density-plot",
+ "order": 74,
+ "packages": [
+  "geomtextpath",
+  "ggplot2",
+  "ggridges",
+  "palmerpenguins",
+  "patchwork",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_density",
+  "geom_textdensity",
+  "geom_vline"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png",
+  "Rplot02.pdf",
+  "Rplot02.png",
+  "Rplot03.pdf",
+  "Rplot03.png",
+  "组图.pdf",
+  "组图.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "species",
+     "island",
+     "bill_length_mm",
+     "bill_depth_mm",
+     "flipper_length_mm",
+     "body_mass_g",
+     "sex",
+     "year"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "value",
+     "value",
+     "value",
+     "value",
+     "other",
+     "value"
+    ],
+    "rows": 344,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/grouped-density-plot"
+ },
+ "path": "gallery/grouped-density-plot",
+ "code": "gallery/grouped-density-plot/code.R",
+ "meta": "gallery/grouped-density-plot/meta.json"
+}

@@ -1,0 +1,55 @@
+{
+ "name": "significance-mean-scatter",
+ "order": 98,
+ "packages": [
+  "dplyr",
+  "ggplot2",
+  "ggsignif"
+ ],
+ "graphics": [
+  "geom_jitter",
+  "geom_segment",
+  "geom_signif"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 62,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/significance-mean-scatter"
+ },
+ "path": "gallery/significance-mean-scatter",
+ "code": "gallery/significance-mean-scatter/code.R",
+ "meta": "gallery/significance-mean-scatter/meta.json"
+}

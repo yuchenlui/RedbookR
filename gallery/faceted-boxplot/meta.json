@@ -1,0 +1,66 @@
+{
+ "name": "faceted-boxplot",
+ "order": 9,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "boxplot",
+  "facet_wrap",
+  "geom_boxplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "boxplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "id",
+     "Stage",
+     "SEMA3A",
+     "SEMA3B",
+     "SEMA3C",
+     "SEMA3D",
+     "SEMA3E",
+     "SEMA3F",
+     "SEMA3G"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 352,
+    "cols": 9
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/faceted-boxplot"
+ },
+ "path": "gallery/faceted-boxplot",
+ "code": "gallery/faceted-boxplot/code.R",
+ "meta": "gallery/faceted-boxplot/meta.json"
+}

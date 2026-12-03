@@ -1,0 +1,49 @@
+{
+ "name": "basic-radar",
+ "order": 25,
+ "packages": [
+  "fmsb"
+ ],
+ "graphics": [
+  "radarchart"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "radar.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "id",
+     "cor"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 33,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-radar"
+ },
+ "path": "gallery/basic-radar",
+ "code": "gallery/basic-radar/code.R",
+ "meta": "gallery/basic-radar/meta.json"
+}

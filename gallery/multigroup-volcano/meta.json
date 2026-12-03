@@ -1,0 +1,66 @@
+{
+ "name": "multigroup-volcano",
+ "order": 73,
+ "packages": [
+  "RColorBrewer",
+  "dplyr",
+  "ggplot2",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_hline",
+  "geom_jitter",
+  "geom_rect",
+  "geom_text",
+  "geom_text_repel",
+  "grid.raster"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "OTU",
+     "log2FC",
+     "p_value",
+     "group"
+    ],
+    "roles": [
+     "group",
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 591,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/multigroup-volcano"
+ },
+ "path": "gallery/multigroup-volcano",
+ "code": "gallery/multigroup-volcano/code.R",
+ "meta": "gallery/multigroup-volcano/meta.json"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "basic-ridgeline",
+ "order": 77,
+ "packages": [
+  "ggplot2",
+  "ggprism",
+  "ggridges",
+  "reshape"
+ ],
+ "graphics": [
+  "geom_density_ridges",
+  "plot_grid"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "numeric-matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 24,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/basic-ridgeline"
+ },
+ "path": "gallery/basic-ridgeline",
+ "code": "gallery/basic-ridgeline/code.R",
+ "meta": "gallery/basic-ridgeline/meta.json"
+}

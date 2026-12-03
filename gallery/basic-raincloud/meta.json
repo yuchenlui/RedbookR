@@ -1,0 +1,51 @@
+{
+ "name": "basic-raincloud",
+ "order": 76,
+ "packages": [
+  "ggdist",
+  "ggforce",
+  "gghalves",
+  "ggplot2",
+  "palmerpenguins",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_boxplot",
+  "geom_half_violin",
+  "geom_jitter",
+  "geom_sina",
+  "geom_violin",
+  "plot_grid",
+  "stat_dotsinterval",
+  "stat_slab"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot02.pdf",
+  "Rplot03.pdf",
+  "Rplot04.pdf",
+  "Rplot05.pdf",
+  "Rplot06.pdf",
+  "Rplot07.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "undetected",
+  "files": [],
+  "detail": [],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/basic-raincloud"
+ },
+ "path": "gallery/basic-raincloud",
+ "code": "gallery/basic-raincloud/code.R",
+ "meta": "gallery/basic-raincloud/meta.json"
+}

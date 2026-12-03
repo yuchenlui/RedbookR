@@ -1,0 +1,49 @@
+{
+ "name": "count-barplot",
+ "order": 1,
+ "packages": [],
+ "graphics": [
+  "barplot"
+ ],
+ "inputs": [
+  "input.txt",
+  "statResult.xls"
+ ],
+ "outputs": [
+  "barplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "node1",
+     "node2"
+    ],
+    "roles": [
+     "group",
+     "other"
+    ],
+    "rows": 1443,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "input.txt",
+   "statResult.xls"
+  ],
+  "base": "gallery/count-barplot"
+ },
+ "path": "gallery/count-barplot",
+ "code": "gallery/count-barplot/code.R",
+ "meta": "gallery/count-barplot/meta.json"
+}

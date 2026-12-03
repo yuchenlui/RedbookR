@@ -1,0 +1,64 @@
+{
+ "name": "side-by-side-stacked-barplot",
+ "order": 82,
+ "packages": [
+  "dplyr",
+  "ggplot2",
+  "ggpubr",
+  "rstatix"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_col",
+  "geom_errorbar",
+  "geom_segment",
+  "stat_pvalue_manual"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "封面.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "Sample",
+     "X",
+     "Period",
+     "Group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "other",
+     "group",
+     "value"
+    ],
+    "rows": 72,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/side-by-side-stacked-barplot"
+ },
+ "path": "gallery/side-by-side-stacked-barplot",
+ "code": "gallery/side-by-side-stacked-barplot/code.R",
+ "meta": "gallery/side-by-side-stacked-barplot/meta.json"
+}

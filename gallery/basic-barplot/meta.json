@@ -1,0 +1,53 @@
+{
+ "name": "basic-barplot",
+ "order": 106,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_bar"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "samples",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "value",
+     "group",
+     "value"
+    ],
+    "rows": 124,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/basic-barplot"
+ },
+ "path": "gallery/basic-barplot",
+ "code": "gallery/basic-barplot/code.R",
+ "meta": "gallery/basic-barplot/meta.json"
+}

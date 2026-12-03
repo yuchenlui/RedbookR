@@ -1,0 +1,61 @@
+{
+ "name": "basic-ternary",
+ "order": 48,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "annotation_custom",
+  "geom_line",
+  "geom_path",
+  "geom_point",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "ID",
+     "A",
+     "B",
+     "C"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 80,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/basic-ternary"
+ },
+ "path": "gallery/basic-ternary",
+ "code": "gallery/basic-ternary/code.R",
+ "meta": "gallery/basic-ternary/meta.json"
+}

@@ -1,0 +1,82 @@
+{
+ "name": "basic-density-scatter",
+ "order": 103,
+ "packages": [
+  "ggplot2",
+  "ggpmisc",
+  "ggpointdensity",
+  "ggpubr",
+  "patchwork",
+  "viridis"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_point",
+  "geom_pointdensity",
+  "geom_smooth",
+  "stat_cor",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data1.txt",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png",
+  "Rplot02.pdf",
+  "Rplot02.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "numeric-matrix",
+  "files": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data1.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "x",
+     "y"
+    ],
+    "roles": [
+     "value",
+     "value"
+    ],
+    "rows": 25000,
+    "cols": 2
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "x",
+     "y"
+    ],
+    "roles": [
+     "value",
+     "value"
+    ],
+    "rows": 29000,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "base": "gallery/basic-density-scatter"
+ },
+ "path": "gallery/basic-density-scatter",
+ "code": "gallery/basic-density-scatter/code.R",
+ "meta": "gallery/basic-density-scatter/meta.json"
+}

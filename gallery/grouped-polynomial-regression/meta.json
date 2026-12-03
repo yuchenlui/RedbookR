@@ -1,0 +1,61 @@
+{
+ "name": "grouped-polynomial-regression",
+ "order": 51,
+ "packages": [
+  "ggplot2",
+  "ggpmisc"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_smooth",
+  "geom_vline",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "test.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "x",
+     "y",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 300,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/grouped-polynomial-regression"
+ },
+ "path": "gallery/grouped-polynomial-regression",
+ "code": "gallery/grouped-polynomial-regression/code.R",
+ "meta": "gallery/grouped-polynomial-regression/meta.json"
+}

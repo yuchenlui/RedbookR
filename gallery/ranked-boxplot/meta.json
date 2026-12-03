@@ -1,0 +1,53 @@
+{
+ "name": "ranked-boxplot",
+ "order": 5,
+ "packages": [
+  "ggpubr",
+  "plyr"
+ ],
+ "graphics": [
+  "boxplot",
+  "ggboxplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "boxplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "id",
+     "CancerType",
+     "AP1"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 10327,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/ranked-boxplot"
+ },
+ "path": "gallery/ranked-boxplot",
+ "code": "gallery/ranked-boxplot/code.R",
+ "meta": "gallery/ranked-boxplot/meta.json"
+}

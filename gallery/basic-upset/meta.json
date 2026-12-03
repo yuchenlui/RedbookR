@@ -1,0 +1,43 @@
+{
+ "name": "basic-upset",
+ "order": 20,
+ "packages": [
+  "UpSetR"
+ ],
+ "graphics": [],
+ "inputs": [
+  "BLCA.txt",
+  "ESCA.txt",
+  "LIHC.txt",
+  "MESO.txt",
+  "PCPG.txt",
+  "TGCT.txt",
+  "UVM.txt",
+  "intersectGenes.txt"
+ ],
+ "outputs": [
+  "upset.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "undetected",
+  "files": [],
+  "detail": [],
+  "shipped": [
+   "BLCA.txt",
+   "ESCA.txt",
+   "LIHC.txt",
+   "MESO.txt",
+   "PCPG.txt",
+   "TGCT.txt",
+   "UVM.txt",
+   "intersectGenes.txt"
+  ],
+  "base": "gallery/basic-upset"
+ },
+ "path": "gallery/basic-upset",
+ "code": "gallery/basic-upset/code.R",
+ "meta": "gallery/basic-upset/meta.json"
+}

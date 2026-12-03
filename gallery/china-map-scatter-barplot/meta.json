@@ -1,0 +1,61 @@
+{
+ "name": "china-map-scatter-barplot",
+ "order": 55,
+ "packages": [
+  "cowplot",
+  "ggspatial",
+  "sf",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_sf"
+ ],
+ "inputs": [
+  "中华人民共和国.json"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "unknown",
+  "files": [
+   "中华人民共和国.json"
+  ],
+  "detail": [
+   {
+    "file": "中华人民共和国.json",
+    "status": "ok",
+    "shape": "unknown",
+    "columns": [
+     "{\"type\":\"FeatureCollection\"",
+     "\"features\":[{\"type\":\"Feature\"",
+     "\"properties\":{\"adcode\":110000",
+     "\"name\":\"北京市\"",
+     "\"center\":[116.405285",
+     "39.904989]",
+     "\"centroid\":[116.41995",
+     "40.18994]",
+     "\"childrenNum\":16",
+     "\"level\":\"province\"",
+     "\"parent\":{\"adcode\":100000}",
+     "\"subFeatureIndex\":0",
+     "\"acroutes\":[100000]}",
+     "\"geometry\":{\"type\":\"MultiPolygon\""
+    ],
+    "roles": [],
+    "rows": 0,
+    "cols": 50924
+   }
+  ],
+  "shipped": [
+   "中华人民共和国.json"
+  ],
+  "base": "gallery/china-map-scatter-barplot"
+ },
+ "path": "gallery/china-map-scatter-barplot",
+ "code": "gallery/china-map-scatter-barplot/code.R",
+ "meta": "gallery/china-map-scatter-barplot/meta.json"
+}

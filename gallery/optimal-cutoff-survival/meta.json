@@ -1,0 +1,55 @@
+{
+ "name": "optimal-cutoff-survival",
+ "order": 35,
+ "packages": [
+  "survival",
+  "survminer"
+ ],
+ "graphics": [
+  "ggsurvplot",
+  "survfit"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "survival.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "futime",
+     "fustat",
+     "MATN3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 368,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/optimal-cutoff-survival"
+ },
+ "path": "gallery/optimal-cutoff-survival",
+ "code": "gallery/optimal-cutoff-survival/code.R",
+ "meta": "gallery/optimal-cutoff-survival/meta.json"
+}

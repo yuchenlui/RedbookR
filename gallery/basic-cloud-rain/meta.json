@@ -1,0 +1,32 @@
+{
+ "name": "basic-cloud-rain",
+ "order": 56,
+ "packages": [
+  "gghalves",
+  "ggplot2",
+  "ggsignif",
+  "tidyverse"
+ ],
+ "graphics": [
+  "geom_boxplot",
+  "geom_half_violin",
+  "geom_jitter",
+  "geom_signif",
+  "stat_boxplot"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-cloud-rain"
+ },
+ "path": "gallery/basic-cloud-rain",
+ "code": "gallery/basic-cloud-rain/code.R",
+ "meta": "gallery/basic-cloud-rain/meta.json"
+}

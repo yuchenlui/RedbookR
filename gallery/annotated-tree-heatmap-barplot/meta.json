@@ -1,0 +1,157 @@
+{
+ "name": "annotated-tree-heatmap-barplot",
+ "order": 46,
+ "packages": [
+  "ape",
+  "ggnewscale",
+  "ggstar",
+  "ggtree",
+  "ggtreeExtra",
+  "vegan"
+ ],
+ "graphics": [
+  "geom_bar",
+  "geom_fruit",
+  "geom_star",
+  "geom_tile",
+  "geom_tiplab",
+  "grid.params"
+ ],
+ "inputs": [
+  "data.xlsx",
+  "otu.txt",
+  "sample.txt",
+  "tax.txt"
+ ],
+ "outputs": [
+  "test.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "OTU.txt",
+   "sample.txt",
+   "tax.txt"
+  ],
+  "detail": [
+   {
+    "file": "OTU.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "OTU_id",
+     "A_1",
+     "A_2",
+     "A_3",
+     "A_4",
+     "B_1",
+     "B_2",
+     "B_3",
+     "B_4",
+     "C_1",
+     "C_2",
+     "C_3",
+     "C_4",
+     "D_1"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 60,
+    "cols": 57
+   },
+   {
+    "file": "sample.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group",
+     "Diet",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "Habitat",
+     "Captive-wild",
+     "Sample type"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "other",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "other",
+     "other",
+     "group"
+    ],
+    "rows": 56,
+    "cols": 14
+   },
+   {
+    "file": "tax.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "OTU_id",
+     "Kingdom",
+     "Phylum",
+     "Class",
+     "Order",
+     "Family",
+     "Genus",
+     "Species"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "other",
+     "group",
+     "value",
+     "other",
+     "other",
+     "group"
+    ],
+    "rows": 60,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "data.xlsx",
+   "otu.txt",
+   "sample.txt",
+   "tax.txt"
+  ],
+  "base": "gallery/annotated-tree-heatmap-barplot"
+ },
+ "path": "gallery/annotated-tree-heatmap-barplot",
+ "code": "gallery/annotated-tree-heatmap-barplot/code.R",
+ "meta": "gallery/annotated-tree-heatmap-barplot/meta.json"
+}

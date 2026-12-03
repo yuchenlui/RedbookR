@@ -1,0 +1,83 @@
+{
+ "name": "grouped-polynomial-fit",
+ "order": 90,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggpmisc",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_smooth",
+  "grid.raster",
+  "plot_grid",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt",
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "x",
+     "group",
+     "y"
+    ],
+    "roles": [
+     "value",
+     "group",
+     "value"
+    ],
+    "rows": 500,
+    "cols": 3
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "x",
+     "y",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 300,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx",
+   "data2.txt"
+  ],
+  "base": "gallery/grouped-polynomial-fit"
+ },
+ "path": "gallery/grouped-polynomial-fit",
+ "code": "gallery/grouped-polynomial-fit/code.R",
+ "meta": "gallery/grouped-polynomial-fit/meta.json"
+}

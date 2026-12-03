@@ -1,0 +1,33 @@
+{
+ "name": "basic-parallel-coordinates",
+ "order": 81,
+ "packages": [
+  "GGally",
+  "ggprism",
+  "ggthemes",
+  "scagnostics"
+ ],
+ "graphics": [
+  "boxplot",
+  "facet_wrap",
+  "plot_grid"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png",
+  "Rplot01.png",
+  "Rplot02.png",
+  "Rplot03.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-parallel-coordinates"
+ },
+ "path": "gallery/basic-parallel-coordinates",
+ "code": "gallery/basic-parallel-coordinates/code.R",
+ "meta": "gallery/basic-parallel-coordinates/meta.json"
+}

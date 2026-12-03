@@ -1,0 +1,29 @@
+# Per-machine R environment, rebuilt by env/setup_env.py
+.venv/
+**/.venv/
+
+# Render output
+runs/
+**/runs/
+*.Rout
+.Rhistory
+.RData
+.Rproj.user/
+
+# Installer scratch
+env/failed_packages.txt
+*.Rcheck/
+*.tar.gz
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

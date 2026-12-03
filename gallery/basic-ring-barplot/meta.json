@@ -1,0 +1,85 @@
+{
+ "name": "basic-ring-barplot",
+ "order": 133,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggprism",
+  "ggthemes",
+  "grid",
+  "reshape2",
+  "scales",
+  "tidyverse"
+ ],
+ "graphics": [
+  "barplot",
+  "geom_bar",
+  "geom_segment",
+  "geom_text",
+  "grid.major",
+  "grid.raster"
+ ],
+ "inputs": [
+  "data.txt",
+  "data1.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "T_1",
+     "T_2",
+     "T_3",
+     "T_4",
+     "F_1",
+     "F_2",
+     "F_3",
+     "F_4",
+     "H_1",
+     "H_2",
+     "H_3",
+     "H_4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 6,
+    "cols": 13
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data1.txt"
+  ],
+  "base": "gallery/basic-ring-barplot"
+ },
+ "path": "gallery/basic-ring-barplot",
+ "code": "gallery/basic-ring-barplot/code.R",
+ "meta": "gallery/basic-ring-barplot/meta.json"
+}

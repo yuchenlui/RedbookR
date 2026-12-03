@@ -1,0 +1,74 @@
+{
+ "name": "correlation-network",
+ "order": 24,
+ "packages": [
+  "igraph",
+  "reshape2"
+ ],
+ "graphics": [
+  "barplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "corNetwork.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "GSM2235556",
+     "GSM2235557",
+     "GSM2235558",
+     "GSM2235559",
+     "GSM2235560",
+     "GSM2235561",
+     "GSM2235562",
+     "GSM2235563",
+     "GSM2235564",
+     "GSM2235565",
+     "GSM2235567",
+     "GSM2235568",
+     "GSM2235569"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 20,
+    "cols": 434
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/correlation-network"
+ },
+ "path": "gallery/correlation-network",
+ "code": "gallery/correlation-network/code.R",
+ "meta": "gallery/correlation-network/meta.json"
+}

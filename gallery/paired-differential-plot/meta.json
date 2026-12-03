@@ -1,0 +1,51 @@
+{
+ "name": "paired-differential-plot",
+ "order": 13,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [
+  "stat_compare_means"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "pairDiff.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "Normal",
+     "Tumor"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value"
+    ],
+    "rows": 27,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/paired-differential-plot"
+ },
+ "path": "gallery/paired-differential-plot",
+ "code": "gallery/paired-differential-plot/code.R",
+ "meta": "gallery/paired-differential-plot/meta.json"
+}

@@ -1,0 +1,56 @@
+{
+ "name": "multigroup-boxplot",
+ "order": 69,
+ "packages": [
+  "ggplot2",
+  "patchwork"
+ ],
+ "graphics": [
+  "geom_boxplot",
+  "stat_boxplot"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "Group",
+     "X",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "other",
+     "value"
+    ],
+    "rows": 60,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/multigroup-boxplot"
+ },
+ "path": "gallery/multigroup-boxplot",
+ "code": "gallery/multigroup-boxplot/code.R",
+ "meta": "gallery/multigroup-boxplot/meta.json"
+}

@@ -1,0 +1,77 @@
+{
+ "name": "basic-annotated-heatmap",
+ "order": 129,
+ "packages": [
+  "pheatmap"
+ ],
+ "graphics": [
+  "heatmap",
+  "pheatmap"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "heatmap.pdf",
+  "heatmap.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "gene",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H",
+     "I",
+     "J",
+     "K",
+     "L",
+     "M"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 71,
+    "cols": 21
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/basic-annotated-heatmap"
+ },
+ "path": "gallery/basic-annotated-heatmap",
+ "code": "gallery/basic-annotated-heatmap/code.R",
+ "meta": "gallery/basic-annotated-heatmap/meta.json"
+}

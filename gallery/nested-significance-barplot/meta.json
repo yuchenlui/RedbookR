@@ -1,0 +1,65 @@
+{
+ "name": "nested-significance-barplot",
+ "order": 78,
+ "packages": [
+  "agricolae",
+  "dplyr",
+  "ggplot2",
+  "ggpubr",
+  "rstatix"
+ ],
+ "graphics": [
+  "geom_bar",
+  "geom_text",
+  "stat_pvalue_manual",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "Group",
+     "G",
+     "Period",
+     "value1",
+     "value2"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "other",
+     "other",
+     "value",
+     "value"
+    ],
+    "rows": 160,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/nested-significance-barplot"
+ },
+ "path": "gallery/nested-significance-barplot",
+ "code": "gallery/nested-significance-barplot/code.R",
+ "meta": "gallery/nested-significance-barplot/meta.json"
+}

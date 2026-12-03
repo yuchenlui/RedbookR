@@ -1,0 +1,54 @@
+{
+ "name": "kegg-enrichment-circos",
+ "order": 31,
+ "packages": [
+  "GOplot",
+  "clusterProfiler",
+  "enrichplot",
+  "ggplot2",
+  "org.Hs.eg.db"
+ ],
+ "graphics": [],
+ "inputs": [
+  "KEGG.txt",
+  "input.txt"
+ ],
+ "outputs": [
+  "KEGGcircos.pdf",
+  "KEGGcluster.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "gene",
+     "logFC"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 1165,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "KEGG.txt",
+   "input.txt"
+  ],
+  "base": "gallery/kegg-enrichment-circos"
+ },
+ "path": "gallery/kegg-enrichment-circos",
+ "code": "gallery/kegg-enrichment-circos/code.R",
+ "meta": "gallery/kegg-enrichment-circos/meta.json"
+}

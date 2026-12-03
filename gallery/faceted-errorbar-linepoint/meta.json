@@ -1,0 +1,64 @@
+{
+ "name": "faceted-errorbar-linepoint",
+ "order": 86,
+ "packages": [
+  "ggplot2",
+  "ggpubr"
+ ],
+ "graphics": [
+  "facet_wrap",
+  "geom_errorbar",
+  "geom_line",
+  "geom_point",
+  "geom_signif",
+  "plot_grid"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group",
+     "G",
+     "facet",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "other",
+     "other",
+     "value"
+    ],
+    "rows": 90,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/faceted-errorbar-linepoint"
+ },
+ "path": "gallery/faceted-errorbar-linepoint",
+ "code": "gallery/faceted-errorbar-linepoint/code.R",
+ "meta": "gallery/faceted-errorbar-linepoint/meta.json"
+}

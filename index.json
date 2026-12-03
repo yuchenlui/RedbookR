@@ -1,0 +1,9433 @@
+{
+ "generated": "2026-10-16 21:42:23",
+ "count": 147,
+ "naming": "<function>-<chart>, kebab-case, all English",
+ "references": {
+  "note": "Paths are relative to the project root and all point into gallery/, the only directory this project ships.",
+  "gallery": "gallery/<chart>/",
+  "code": "gallery/<chart>/code.R — the script to edit",
+  "data_contract.base": "prefix for the relative names in data_contract.files"
+ },
+ "entries": [
+  {
+   "name": "count-barplot",
+   "order": 1,
+   "packages": [],
+   "graphics": [
+    "barplot"
+   ],
+   "inputs": [
+    "input.txt",
+    "statResult.xls"
+   ],
+   "outputs": [
+    "barplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "node1",
+       "node2"
+      ],
+      "roles": [
+       "group",
+       "other"
+      ],
+      "rows": 1443,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "input.txt",
+     "statResult.xls"
+    ],
+    "base": "gallery/count-barplot"
+   },
+   "path": "gallery/count-barplot",
+   "code": "gallery/count-barplot/code.R",
+   "meta": "gallery/count-barplot/meta.json"
+  },
+  {
+   "name": "significance-barplot",
+   "order": 2,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "barplot",
+    "geom_bar"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "barplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ID",
+       "Term",
+       "Count",
+       "Ratio",
+       "pvalue",
+       "FDR"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 30,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/significance-barplot"
+   },
+   "path": "gallery/significance-barplot",
+   "code": "gallery/significance-barplot/code.R",
+   "meta": "gallery/significance-barplot/meta.json"
+  },
+  {
+   "name": "proportion-stacked-barplot",
+   "order": 3,
+   "packages": [],
+   "graphics": [
+    "barplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "barplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Mixture",
+       "B cells naive",
+       "B cells memory",
+       "Plasma cells",
+       "T cells CD8",
+       "T cells CD4 naive",
+       "T cells CD4 memory resting",
+       "T cells CD4 memory activated",
+       "T cells follicular helper",
+       "T cells regulatory (Tregs)",
+       "T cells gamma delta",
+       "NK cells resting",
+       "NK cells activated",
+       "Monocytes"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 287,
+      "cols": 23
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/proportion-stacked-barplot"
+   },
+   "path": "gallery/proportion-stacked-barplot",
+   "code": "gallery/proportion-stacked-barplot/code.R",
+   "meta": "gallery/proportion-stacked-barplot/meta.json"
+  },
+  {
+   "name": "categorical-barplot",
+   "order": 4,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "barplot",
+    "ggbarplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "barplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ONTOLOGY",
+       "ID",
+       "Term",
+       "GeneRatio",
+       "BgRatio",
+       "pvalue",
+       "p.adjust",
+       "qvalue",
+       "geneID",
+       "Count"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "group",
+       "value"
+      ],
+      "rows": 30,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/categorical-barplot"
+   },
+   "path": "gallery/categorical-barplot",
+   "code": "gallery/categorical-barplot/code.R",
+   "meta": "gallery/categorical-barplot/meta.json"
+  },
+  {
+   "name": "ranked-boxplot",
+   "order": 5,
+   "packages": [
+    "ggpubr",
+    "plyr"
+   ],
+   "graphics": [
+    "boxplot",
+    "ggboxplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "boxplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "id",
+       "CancerType",
+       "AP1"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 10327,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/ranked-boxplot"
+   },
+   "path": "gallery/ranked-boxplot",
+   "code": "gallery/ranked-boxplot/code.R",
+   "meta": "gallery/ranked-boxplot/meta.json"
+  },
+  {
+   "name": "differential-boxplot",
+   "order": 6,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "boxplot",
+    "ggboxplot",
+    "stat_compare_means"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "boxplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "ID",
+       "Type",
+       "SEMA3D"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 407,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/differential-boxplot"
+   },
+   "path": "gallery/differential-boxplot",
+   "code": "gallery/differential-boxplot/code.R",
+   "meta": "gallery/differential-boxplot/meta.json"
+  },
+  {
+   "name": "multigene-differential-boxplot",
+   "order": 7,
+   "packages": [
+    "ggpubr",
+    "reshape2"
+   ],
+   "graphics": [
+    "boxplot",
+    "ggboxplot",
+    "stat_compare_means"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "boxplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ID",
+       "Type",
+       "SEMA3A",
+       "SEMA3B",
+       "SEMA3C",
+       "SEMA3D",
+       "SEMA3E",
+       "SEMA3F",
+       "SEMA3G"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 407,
+      "cols": 9
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/multigene-differential-boxplot"
+   },
+   "path": "gallery/multigene-differential-boxplot",
+   "code": "gallery/multigene-differential-boxplot/code.R",
+   "meta": "gallery/multigene-differential-boxplot/meta.json"
+  },
+  {
+   "name": "multigroup-differential-boxplot",
+   "order": 8,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "boxplot",
+    "ggboxplot",
+    "stat_compare_means"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "boxplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "id",
+       "Stage",
+       "SEMA3A"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 352,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/multigroup-differential-boxplot"
+   },
+   "path": "gallery/multigroup-differential-boxplot",
+   "code": "gallery/multigroup-differential-boxplot/code.R",
+   "meta": "gallery/multigroup-differential-boxplot/meta.json"
+  },
+  {
+   "name": "faceted-boxplot",
+   "order": 9,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "boxplot",
+    "facet_wrap",
+    "geom_boxplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "boxplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "id",
+       "Stage",
+       "SEMA3A",
+       "SEMA3B",
+       "SEMA3C",
+       "SEMA3D",
+       "SEMA3E",
+       "SEMA3F",
+       "SEMA3G"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 352,
+      "cols": 9
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/faceted-boxplot"
+   },
+   "path": "gallery/faceted-boxplot",
+   "code": "gallery/faceted-boxplot/code.R",
+   "meta": "gallery/faceted-boxplot/meta.json"
+  },
+  {
+   "name": "basic-violinplot",
+   "order": 10,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "boxplot",
+    "ggviolin",
+    "stat_compare_means",
+    "vioplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "vioplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "id",
+       "Stage",
+       "SEMA3A"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 352,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-violinplot"
+   },
+   "path": "gallery/basic-violinplot",
+   "code": "gallery/basic-violinplot/code.R",
+   "meta": "gallery/basic-violinplot/meta.json"
+  },
+  {
+   "name": "multigene-violinplot",
+   "order": 11,
+   "packages": [
+    "ggpubr",
+    "reshape2"
+   ],
+   "graphics": [
+    "boxplot",
+    "ggviolin",
+    "stat_compare_means",
+    "vioplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "vioplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ID",
+       "Type",
+       "SEMA3A",
+       "SEMA3B",
+       "SEMA3C",
+       "SEMA3D",
+       "SEMA3E",
+       "SEMA3F",
+       "SEMA3G"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 407,
+      "cols": 9
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/multigene-violinplot"
+   },
+   "path": "gallery/multigene-violinplot",
+   "code": "gallery/multigene-violinplot/code.R",
+   "meta": "gallery/multigene-violinplot/meta.json"
+  },
+  {
+   "name": "faceted-violinplot",
+   "order": 12,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "facet_wrap",
+    "geom_boxplot",
+    "geom_violin",
+    "vioplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "vioplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "id",
+       "Stage",
+       "SEMA3A",
+       "SEMA3B",
+       "SEMA3C",
+       "SEMA3D",
+       "SEMA3E",
+       "SEMA3F",
+       "SEMA3G"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 352,
+      "cols": 9
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/faceted-violinplot"
+   },
+   "path": "gallery/faceted-violinplot",
+   "code": "gallery/faceted-violinplot/code.R",
+   "meta": "gallery/faceted-violinplot/meta.json"
+  },
+  {
+   "name": "paired-differential-plot",
+   "order": 13,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "stat_compare_means"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "pairDiff.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "Normal",
+       "Tumor"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value"
+      ],
+      "rows": 27,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/paired-differential-plot"
+   },
+   "path": "gallery/paired-differential-plot",
+   "code": "gallery/paired-differential-plot/code.R",
+   "meta": "gallery/paired-differential-plot/meta.json"
+  },
+  {
+   "name": "basic-balloonplot",
+   "order": 14,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "ggballoonplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "ggballoonplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "CancerType",
+       "SEMA3A",
+       "SEMA3B",
+       "SEMA3C",
+       "SEMA3D",
+       "SEMA3E",
+       "SEMA3F",
+       "SEMA3G"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 33,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-balloonplot"
+   },
+   "path": "gallery/basic-balloonplot",
+   "code": "gallery/basic-balloonplot/code.R",
+   "meta": "gallery/basic-balloonplot/meta.json"
+  },
+  {
+   "name": "deviation-barplot",
+   "order": 15,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [
+    "ggbarplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "Deviation.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "Gene",
+       "logFC"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/deviation-barplot"
+   },
+   "path": "gallery/deviation-barplot",
+   "code": "gallery/deviation-barplot/code.R",
+   "meta": "gallery/deviation-barplot/meta.json"
+  },
+  {
+   "name": "basic-heatmap",
+   "order": 16,
+   "packages": [
+    "pheatmap"
+   ],
+   "graphics": [
+    "heatmap",
+    "pheatmap"
+   ],
+   "inputs": [
+    "group.txt",
+    "input.txt"
+   ],
+   "outputs": [
+    "heatmap.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt",
+     "group.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "GSM3325819",
+       "GSM3325820",
+       "GSM3325823",
+       "GSM3325825",
+       "GSM3325827",
+       "GSM3325829",
+       "GSM3325818",
+       "GSM3325821",
+       "GSM3325822",
+       "GSM3325824",
+       "GSM3325826",
+       "GSM3325828"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 40,
+      "cols": 13
+     },
+     {
+      "file": "group.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "id",
+       "Type"
+      ],
+      "roles": [
+       "group",
+       "group"
+      ],
+      "rows": 12,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "group.txt",
+     "input.txt"
+    ],
+    "base": "gallery/basic-heatmap"
+   },
+   "path": "gallery/basic-heatmap",
+   "code": "gallery/basic-heatmap/code.R",
+   "meta": "gallery/basic-heatmap/meta.json"
+  },
+  {
+   "name": "clinical-correlation-heatmap",
+   "order": 17,
+   "packages": [
+    "pheatmap"
+   ],
+   "graphics": [
+    "heatmap",
+    "pheatmap"
+   ],
+   "inputs": [
+    "clinical.txt",
+    "input.txt"
+   ],
+   "outputs": [
+    "heatmap.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt",
+     "clinical.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "TCGA-VQ-A8E0",
+       "TCGA-VQ-A927",
+       "TCGA-BR-7704",
+       "TCGA-RD-A7BW",
+       "TCGA-CD-A489",
+       "TCGA-BR-7722",
+       "TCGA-CD-5813",
+       "TCGA-CG-4466",
+       "TCGA-BR-7715",
+       "TCGA-BR-6801",
+       "TCGA-CG-5716",
+       "TCGA-VQ-A91A",
+       "TCGA-CD-5801"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 13,
+      "cols": 69
+     },
+     {
+      "file": "clinical.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "id",
+       "fustat",
+       "age",
+       "gender",
+       "grade",
+       "stage",
+       "Risk"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "other",
+       "other",
+       "other",
+       "group",
+       "other"
+      ],
+      "rows": 68,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "clinical.txt",
+     "input.txt"
+    ],
+    "base": "gallery/clinical-correlation-heatmap"
+   },
+   "path": "gallery/clinical-correlation-heatmap",
+   "code": "gallery/clinical-correlation-heatmap/code.R",
+   "meta": "gallery/clinical-correlation-heatmap/meta.json"
+  },
+  {
+   "name": "basic-volcano",
+   "order": 18,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_point"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "vol(1).pdf",
+    "vol.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "logFC",
+       "AveExpr",
+       "t",
+       "pvalue",
+       "fdr",
+       "B"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 7320,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-volcano"
+   },
+   "path": "gallery/basic-volcano",
+   "code": "gallery/basic-volcano/code.R",
+   "meta": "gallery/basic-volcano/meta.json"
+  },
+  {
+   "name": "basic-venn",
+   "order": 19,
+   "packages": [
+    "VennDiagram"
+   ],
+   "graphics": [
+    "grid.draw",
+    "venn"
+   ],
+   "inputs": [
+    "DrugBank.txt",
+    "GeneCards.txt",
+    "OMIM.txt",
+    "PharmGkb.txt",
+    "VennDiagram2020-09-01_10-30-19.log",
+    "intersectGenes.txt"
+   ],
+   "outputs": [
+    "venn.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "undetected",
+    "files": [],
+    "detail": [],
+    "shipped": [
+     "DrugBank.txt",
+     "GeneCards.txt",
+     "OMIM.txt",
+     "PharmGkb.txt",
+     "intersectGenes.txt"
+    ],
+    "base": "gallery/basic-venn"
+   },
+   "path": "gallery/basic-venn",
+   "code": "gallery/basic-venn/code.R",
+   "meta": "gallery/basic-venn/meta.json"
+  },
+  {
+   "name": "basic-upset",
+   "order": 20,
+   "packages": [
+    "UpSetR"
+   ],
+   "graphics": [],
+   "inputs": [
+    "BLCA.txt",
+    "ESCA.txt",
+    "LIHC.txt",
+    "MESO.txt",
+    "PCPG.txt",
+    "TGCT.txt",
+    "UVM.txt",
+    "intersectGenes.txt"
+   ],
+   "outputs": [
+    "upset.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "undetected",
+    "files": [],
+    "detail": [],
+    "shipped": [
+     "BLCA.txt",
+     "ESCA.txt",
+     "LIHC.txt",
+     "MESO.txt",
+     "PCPG.txt",
+     "TGCT.txt",
+     "UVM.txt",
+     "intersectGenes.txt"
+    ],
+    "base": "gallery/basic-upset"
+   },
+   "path": "gallery/basic-upset",
+   "code": "gallery/basic-upset/code.R",
+   "meta": "gallery/basic-upset/meta.json"
+  },
+  {
+   "name": "correlation-scatter",
+   "order": 21,
+   "packages": [
+    "ggExtra",
+    "ggplot2",
+    "ggpubr"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_smooth",
+    "stat_cor"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "cor.density.pdf",
+    "cor.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "ID",
+       "TCGA-HU-A4GH-11A-11R-A36D-31",
+       "TCGA-BR-6454-11A-01R-1802-13",
+       "TCGA-CG-5730-11A-01R-1602-13",
+       "TCGA-HU-A4GN-11A-12R-A251-31",
+       "TCGA-HU-A4GY-11A-11R-A36D-31",
+       "TCGA-HU-A4GP-11A-21R-A251-31",
+       "TCGA-BR-6802-11A-01R-1884-13",
+       "TCGA-HU-A4GC-11A-11R-A251-31",
+       "TCGA-BR-7717-11A-01R-2055-13",
+       "TCGA-BR-7704-11A-01R-2055-13",
+       "TCGA-BR-7851-11A-01R-2203-13",
+       "TCGA-CG-5728-11A-01R-1602-13",
+       "TCGA-HU-A4HB-11A-11R-A251-31"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 2,
+      "cols": 408
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/correlation-scatter"
+   },
+   "path": "gallery/correlation-scatter",
+   "code": "gallery/correlation-scatter/code.R",
+   "meta": "gallery/correlation-scatter/meta.json"
+  },
+  {
+   "name": "correlation-heatmap",
+   "order": 22,
+   "packages": [
+    "corrplot"
+   ],
+   "graphics": [],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "corpot1.pdf",
+    "corpot2.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "GSM2235556",
+       "GSM2235557",
+       "GSM2235558",
+       "GSM2235559",
+       "GSM2235560",
+       "GSM2235561",
+       "GSM2235562",
+       "GSM2235563",
+       "GSM2235564",
+       "GSM2235565",
+       "GSM2235567",
+       "GSM2235568",
+       "GSM2235569"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 434
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/correlation-heatmap"
+   },
+   "path": "gallery/correlation-heatmap",
+   "code": "gallery/correlation-heatmap/code.R",
+   "meta": "gallery/correlation-heatmap/meta.json"
+  },
+  {
+   "name": "correlation-circos",
+   "order": 23,
+   "packages": [
+    "circlize",
+    "corrplot"
+   ],
+   "graphics": [
+    "chordDiagram",
+    "circos.clear",
+    "circos.par",
+    "circos.pdf",
+    "grid.col"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "circos.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "GSM2235556",
+       "GSM2235557",
+       "GSM2235558",
+       "GSM2235559",
+       "GSM2235560",
+       "GSM2235561",
+       "GSM2235562",
+       "GSM2235563",
+       "GSM2235564",
+       "GSM2235565",
+       "GSM2235567",
+       "GSM2235568",
+       "GSM2235569"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 434
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/correlation-circos"
+   },
+   "path": "gallery/correlation-circos",
+   "code": "gallery/correlation-circos/code.R",
+   "meta": "gallery/correlation-circos/meta.json"
+  },
+  {
+   "name": "correlation-network",
+   "order": 24,
+   "packages": [
+    "igraph",
+    "reshape2"
+   ],
+   "graphics": [
+    "barplot"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "corNetwork.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "GSM2235556",
+       "GSM2235557",
+       "GSM2235558",
+       "GSM2235559",
+       "GSM2235560",
+       "GSM2235561",
+       "GSM2235562",
+       "GSM2235563",
+       "GSM2235564",
+       "GSM2235565",
+       "GSM2235567",
+       "GSM2235568",
+       "GSM2235569"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 434
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/correlation-network"
+   },
+   "path": "gallery/correlation-network",
+   "code": "gallery/correlation-network/code.R",
+   "meta": "gallery/correlation-network/meta.json"
+  },
+  {
+   "name": "basic-radar",
+   "order": 25,
+   "packages": [
+    "fmsb"
+   ],
+   "graphics": [
+    "radarchart"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "radar.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "id",
+       "cor"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 33,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-radar"
+   },
+   "path": "gallery/basic-radar",
+   "code": "gallery/basic-radar/code.R",
+   "meta": "gallery/basic-radar/meta.json"
+  },
+  {
+   "name": "basic-sankey",
+   "order": 26,
+   "packages": [
+    "dplyr",
+    "ggalluvial",
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_flow",
+    "geom_stratum",
+    "geom_text"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "ggalluvial.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "mRNA",
+       "lncRNA",
+       "Type"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "group"
+      ],
+      "rows": 53,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-sankey"
+   },
+   "path": "gallery/basic-sankey",
+   "code": "gallery/basic-sankey/code.R",
+   "meta": "gallery/basic-sankey/meta.json"
+  },
+  {
+   "name": "basic-pie",
+   "order": 27,
+   "packages": [
+    "plotrix"
+   ],
+   "graphics": [
+    "pie"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "pie.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "ID",
+       "Count"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 10,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-pie"
+   },
+   "path": "gallery/basic-pie",
+   "code": "gallery/basic-pie/code.R",
+   "meta": "gallery/basic-pie/meta.json"
+  },
+  {
+   "name": "significance-bubble",
+   "order": 28,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_point"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "bubble.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ID",
+       "Term",
+       "Count",
+       "Ratio",
+       "pvalue",
+       "FDR"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 30,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/significance-bubble"
+   },
+   "path": "gallery/significance-bubble",
+   "code": "gallery/significance-bubble/code.R",
+   "meta": "gallery/significance-bubble/meta.json"
+  },
+  {
+   "name": "basic-lollipop",
+   "order": 29,
+   "packages": [
+    "ggpubr"
+   ],
+   "graphics": [],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "Lollipop.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ONTOLOGY",
+       "ID",
+       "Term",
+       "GeneRatio",
+       "BgRatio",
+       "pvalue",
+       "p.adjust",
+       "qvalue",
+       "geneID",
+       "Count"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "group",
+       "value"
+      ],
+      "rows": 30,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-lollipop"
+   },
+   "path": "gallery/basic-lollipop",
+   "code": "gallery/basic-lollipop/code.R",
+   "meta": "gallery/basic-lollipop/meta.json"
+  },
+  {
+   "name": "go-enrichment-circos",
+   "order": 30,
+   "packages": [
+    "GOplot",
+    "clusterProfiler",
+    "enrichplot",
+    "ggplot2",
+    "org.Hs.eg.db"
+   ],
+   "graphics": [],
+   "inputs": [
+    "GO.txt",
+    "input.txt"
+   ],
+   "outputs": [
+    "GOcircos.pdf",
+    "GOcluster.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "gene",
+       "logFC"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 1165,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "GO.txt",
+     "input.txt"
+    ],
+    "base": "gallery/go-enrichment-circos"
+   },
+   "path": "gallery/go-enrichment-circos",
+   "code": "gallery/go-enrichment-circos/code.R",
+   "meta": "gallery/go-enrichment-circos/meta.json"
+  },
+  {
+   "name": "kegg-enrichment-circos",
+   "order": 31,
+   "packages": [
+    "GOplot",
+    "clusterProfiler",
+    "enrichplot",
+    "ggplot2",
+    "org.Hs.eg.db"
+   ],
+   "graphics": [],
+   "inputs": [
+    "KEGG.txt",
+    "input.txt"
+   ],
+   "outputs": [
+    "KEGGcircos.pdf",
+    "KEGGcluster.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "gene",
+       "logFC"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 1165,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "KEGG.txt",
+     "input.txt"
+    ],
+    "base": "gallery/kegg-enrichment-circos"
+   },
+   "path": "gallery/kegg-enrichment-circos",
+   "code": "gallery/kegg-enrichment-circos/code.R",
+   "meta": "gallery/kegg-enrichment-circos/meta.json"
+  },
+  {
+   "name": "multi-gsea-enrichment",
+   "order": 32,
+   "packages": [
+    "ggplot2",
+    "grid",
+    "gridExtra",
+    "plyr"
+   ],
+   "graphics": [
+    "geom_hline",
+    "geom_line",
+    "geom_tile",
+    "grid.arrange"
+   ],
+   "inputs": [
+    "KEGG_AMINOACYL_TRNA_BIOSYNTHESIS.xls",
+    "KEGG_CELL_CYCLE.xls",
+    "KEGG_CYSTEINE_AND_METHIONINE_METABOLISM.xls",
+    "KEGG_FRUCTOSE_AND_MANNOSE_METABOLISM.xls",
+    "KEGG_GLYOXYLATE_AND_DICARBOXYLATE_METABOLISM.xls",
+    "KEGG_ONE_CARBON_POOL_BY_FOLATE.xls",
+    "KEGG_PYRIMIDINE_METABOLISM.xls",
+    "KEGG_RNA_DEGRADATION.xls",
+    "KEGG_TERPENOID_BACKBONE_BIOSYNTHESIS.xls",
+    "KEGG_VALINE_LEUCINE_AND_ISOLEUCINE_DEGRADATION.xls"
+   ],
+   "outputs": [
+    "multipleGSEA.pdf"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "undetected",
+    "files": [],
+    "detail": [],
+    "shipped": [
+     "KEGG_AMINOACYL_TRNA_BIOSYNTHESIS.xls",
+     "KEGG_CELL_CYCLE.xls",
+     "KEGG_CYSTEINE_AND_METHIONINE_METABOLISM.xls",
+     "KEGG_FRUCTOSE_AND_MANNOSE_METABOLISM.xls",
+     "KEGG_GLYOXYLATE_AND_DICARBOXYLATE_METABOLISM.xls",
+     "KEGG_ONE_CARBON_POOL_BY_FOLATE.xls",
+     "KEGG_PYRIMIDINE_METABOLISM.xls",
+     "KEGG_RNA_DEGRADATION.xls",
+     "KEGG_TERPENOID_BACKBONE_BIOSYNTHESIS.xls",
+     "KEGG_VALINE_LEUCINE_AND_ISOLEUCINE_DEGRADATION.xls"
+    ],
+    "base": "gallery/multi-gsea-enrichment"
+   },
+   "path": "gallery/multi-gsea-enrichment",
+   "code": "gallery/multi-gsea-enrichment/code.R",
+   "meta": "gallery/multi-gsea-enrichment/meta.json"
+  },
+  {
+   "name": "discrete-survival",
+   "order": 33,
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "graphics": [
+    "ggsurvplot",
+    "survfit"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "survival.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "id",
+       "futime",
+       "fustat",
+       "Stage"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 317,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/discrete-survival"
+   },
+   "path": "gallery/discrete-survival",
+   "code": "gallery/discrete-survival/code.R",
+   "meta": "gallery/discrete-survival/meta.json"
+  },
+  {
+   "name": "continuous-survival",
+   "order": 34,
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "graphics": [
+    "ggsurvplot",
+    "survfit"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "survival.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "futime",
+       "fustat",
+       "MATN3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 368,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/continuous-survival"
+   },
+   "path": "gallery/continuous-survival",
+   "code": "gallery/continuous-survival/code.R",
+   "meta": "gallery/continuous-survival/meta.json"
+  },
+  {
+   "name": "optimal-cutoff-survival",
+   "order": 35,
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "graphics": [
+    "ggsurvplot",
+    "survfit"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "survival.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "futime",
+       "fustat",
+       "MATN3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 368,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/optimal-cutoff-survival"
+   },
+   "path": "gallery/optimal-cutoff-survival",
+   "code": "gallery/optimal-cutoff-survival/code.R",
+   "meta": "gallery/optimal-cutoff-survival/meta.json"
+  },
+  {
+   "name": "two-gene-survival",
+   "order": 36,
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "graphics": [
+    "ggsurvplot",
+    "survfit"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "survival.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "futime",
+       "fustat",
+       "VCAN",
+       "CXCR4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 371,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/two-gene-survival"
+   },
+   "path": "gallery/two-gene-survival",
+   "code": "gallery/two-gene-survival/code.R",
+   "meta": "gallery/two-gene-survival/meta.json"
+  },
+  {
+   "name": "basic-forest",
+   "order": 37,
+   "packages": [],
+   "graphics": [
+    "forest"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "forest.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "id",
+       "HR",
+       "HR.95L",
+       "HR.95H",
+       "pvalue"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-forest"
+   },
+   "path": "gallery/basic-forest",
+   "code": "gallery/basic-forest/code.R",
+   "meta": "gallery/basic-forest/meta.json"
+  },
+  {
+   "name": "basic-nomogram",
+   "order": 38,
+   "packages": [
+    "rms"
+   ],
+   "graphics": [
+    "nomogram"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "Nomogram.pdf",
+    "calibration.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "id",
+       "futime",
+       "fustat",
+       "Age",
+       "Gender",
+       "Grade",
+       "T",
+       "M",
+       "N",
+       "VCAN"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "value",
+       "value",
+       "other",
+       "other",
+       "other",
+       "other",
+       "other",
+       "value"
+      ],
+      "rows": 317,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-nomogram"
+   },
+   "path": "gallery/basic-nomogram",
+   "code": "gallery/basic-nomogram/code.R",
+   "meta": "gallery/basic-nomogram/meta.json"
+  },
+  {
+   "name": "grouped-3d-curve",
+   "order": 39,
+   "packages": [
+    "reshape2",
+    "scatterplot3d"
+   ],
+   "graphics": [],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "numeric-matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "Wavelength",
+       "Amplitude_1",
+       "Amplitude_2",
+       "Amplitude_3",
+       "Amplitude_4",
+       "Amplitude_5",
+       "Amplitude_6",
+       "Amplitude_7"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 512,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/grouped-3d-curve"
+   },
+   "path": "gallery/grouped-3d-curve",
+   "code": "gallery/grouped-3d-curve/code.R",
+   "meta": "gallery/grouped-3d-curve/meta.json"
+  },
+  {
+   "name": "basic-roc",
+   "order": 40,
+   "packages": [
+    "pROC"
+   ],
+   "graphics": [
+    "roc"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "ROC.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "ID",
+       "Type",
+       "TTYH3"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 407,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/basic-roc"
+   },
+   "path": "gallery/basic-roc",
+   "code": "gallery/basic-roc/code.R",
+   "meta": "gallery/basic-roc/meta.json"
+  },
+  {
+   "name": "multi-metric-roc",
+   "order": 41,
+   "packages": [
+    "pROC"
+   ],
+   "graphics": [
+    "roc"
+   ],
+   "inputs": [
+    "input.txt"
+   ],
+   "outputs": [
+    "ROC.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "input.txt"
+    ],
+    "detail": [
+     {
+      "file": "input.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "ID",
+       "Type",
+       "TTYH3",
+       "C3orf35",
+       "SNRPGP14"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 407,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "input.txt"
+    ],
+    "base": "gallery/multi-metric-roc"
+   },
+   "path": "gallery/multi-metric-roc",
+   "code": "gallery/multi-metric-roc/code.R",
+   "meta": "gallery/multi-metric-roc/meta.json"
+  },
+  {
+   "name": "basic-circle-packing",
+   "order": 42,
+   "packages": [
+    "ggplot2",
+    "packcircles"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_polygon"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "size",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "group"
+      ],
+      "rows": 150,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/basic-circle-packing"
+   },
+   "path": "gallery/basic-circle-packing",
+   "code": "gallery/basic-circle-packing/code.R",
+   "meta": "gallery/basic-circle-packing/meta.json"
+  },
+  {
+   "name": "basic-ecdf",
+   "order": 43,
+   "packages": [
+    "ggplot2",
+    "tidyverse"
+   ],
+   "graphics": [
+    "stat_ecdf"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 500,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/basic-ecdf"
+   },
+   "path": "gallery/basic-ecdf",
+   "code": "gallery/basic-ecdf/code.R",
+   "meta": "gallery/basic-ecdf/meta.json"
+  },
+  {
+   "name": "annotated-venn",
+   "order": 44,
+   "packages": [
+    "RColorBrewer",
+    "VennDiagram",
+    "ggplot2",
+    "ggprism",
+    "venn"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_text",
+    "venn"
+   ],
+   "inputs": [
+    "df_Venn.txt",
+    "otu.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "otu.txt"
+    ],
+    "detail": [
+     {
+      "file": "otu.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTUID",
+       "A1",
+       "A2",
+       "A3",
+       "B1",
+       "B2",
+       "B3",
+       "C1",
+       "C2",
+       "C3",
+       "D1",
+       "D2",
+       "D3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 3009,
+      "cols": 13
+     }
+    ],
+    "shipped": [
+     "df_Venn.txt",
+     "otu.txt"
+    ],
+    "base": "gallery/annotated-venn"
+   },
+   "path": "gallery/annotated-venn",
+   "code": "gallery/annotated-venn/code.R",
+   "meta": "gallery/annotated-venn/meta.json"
+  },
+  {
+   "name": "mantel-correlation",
+   "order": 45,
+   "packages": [
+    "dplyr",
+    "ggcor",
+    "ggplot2",
+    "vegan"
+   ],
+   "graphics": [
+    "geom_mark",
+    "geom_square"
+   ],
+   "inputs": [
+    "env.txt",
+    "otu.txt"
+   ],
+   "outputs": [
+    "Rplot-01.png",
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "otu.txt",
+     "env.txt"
+    ],
+    "detail": [
+     {
+      "file": "otu.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTU_id",
+       "A_1",
+       "A_4",
+       "A_2",
+       "A_3",
+       "C_3",
+       "B_3",
+       "C_1",
+       "B_1",
+       "B_4",
+       "B_2",
+       "C_2",
+       "C_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 13
+     },
+     {
+      "file": "env.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Samples",
+       "pH",
+       "N/P",
+       "C/N",
+       "AK",
+       "AP",
+       "AN",
+       "TK",
+       "TP",
+       "TN",
+       "SOM"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 12,
+      "cols": 11
+     }
+    ],
+    "shipped": [
+     "env.txt",
+     "otu.txt"
+    ],
+    "base": "gallery/mantel-correlation"
+   },
+   "path": "gallery/mantel-correlation",
+   "code": "gallery/mantel-correlation/code.R",
+   "meta": "gallery/mantel-correlation/meta.json"
+  },
+  {
+   "name": "annotated-tree-heatmap-barplot",
+   "order": 46,
+   "packages": [
+    "ape",
+    "ggnewscale",
+    "ggstar",
+    "ggtree",
+    "ggtreeExtra",
+    "vegan"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_fruit",
+    "geom_star",
+    "geom_tile",
+    "geom_tiplab",
+    "grid.params"
+   ],
+   "inputs": [
+    "data.xlsx",
+    "otu.txt",
+    "sample.txt",
+    "tax.txt"
+   ],
+   "outputs": [
+    "test.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "OTU.txt",
+     "sample.txt",
+     "tax.txt"
+    ],
+    "detail": [
+     {
+      "file": "OTU.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTU_id",
+       "A_1",
+       "A_2",
+       "A_3",
+       "A_4",
+       "B_1",
+       "B_2",
+       "B_3",
+       "B_4",
+       "C_1",
+       "C_2",
+       "C_3",
+       "C_4",
+       "D_1"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 57
+     },
+     {
+      "file": "sample.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "Diet",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "Habitat",
+       "Captive-wild",
+       "Sample type"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "other",
+       "other",
+       "group"
+      ],
+      "rows": 56,
+      "cols": 14
+     },
+     {
+      "file": "tax.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "OTU_id",
+       "Kingdom",
+       "Phylum",
+       "Class",
+       "Order",
+       "Family",
+       "Genus",
+       "Species"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "other",
+       "group",
+       "value",
+       "other",
+       "other",
+       "group"
+      ],
+      "rows": 60,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "data.xlsx",
+     "otu.txt",
+     "sample.txt",
+     "tax.txt"
+    ],
+    "base": "gallery/annotated-tree-heatmap-barplot"
+   },
+   "path": "gallery/annotated-tree-heatmap-barplot",
+   "code": "gallery/annotated-tree-heatmap-barplot/code.R",
+   "meta": "gallery/annotated-tree-heatmap-barplot/meta.json"
+  },
+  {
+   "name": "composition-tree-barplot",
+   "order": 47,
+   "packages": [
+    "RColorBrewer",
+    "ape",
+    "aplot",
+    "ggplot2",
+    "ggtree",
+    "plyr",
+    "reshape2",
+    "vegan"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_col",
+    "geom_tiplab",
+    "geom_tippoint"
+   ],
+   "inputs": [
+    "Genus.txt"
+   ],
+   "outputs": [
+    "Rplot01.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "Genus.txt"
+    ],
+    "detail": [
+     {
+      "file": "Genus.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Tax",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 106,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "Genus.txt"
+    ],
+    "base": "gallery/composition-tree-barplot"
+   },
+   "path": "gallery/composition-tree-barplot",
+   "code": "gallery/composition-tree-barplot/code.R",
+   "meta": "gallery/composition-tree-barplot/meta.json"
+  },
+  {
+   "name": "basic-ternary",
+   "order": 48,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "annotation_custom",
+    "geom_line",
+    "geom_path",
+    "geom_point",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "ID",
+       "A",
+       "B",
+       "C"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 80,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/basic-ternary"
+   },
+   "path": "gallery/basic-ternary",
+   "code": "gallery/basic-ternary/code.R",
+   "meta": "gallery/basic-ternary/meta.json"
+  },
+  {
+   "name": "triangular-clustered-heatmap",
+   "order": 49,
+   "packages": [
+    "ape",
+    "aplot",
+    "ggplot2",
+    "ggtree",
+    "reshape2",
+    "vegan"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_point",
+    "geom_tiplab"
+   ],
+   "inputs": [
+    "data.xlsx",
+    "data1.txt",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data1.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Gene",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "H"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 50,
+      "cols": 9
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Gene",
+       "Abundance",
+       "Prevalence"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value"
+      ],
+      "rows": 50,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.xlsx",
+     "data1.txt",
+     "data2.txt"
+    ],
+    "base": "gallery/triangular-clustered-heatmap"
+   },
+   "path": "gallery/triangular-clustered-heatmap",
+   "code": "gallery/triangular-clustered-heatmap/code.R",
+   "meta": "gallery/triangular-clustered-heatmap/meta.json"
+  },
+  {
+   "name": "styled-line-dot",
+   "order": 50,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_line",
+    "geom_point"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "plot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "sample",
+       "value"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value"
+      ],
+      "rows": 70,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/styled-line-dot"
+   },
+   "path": "gallery/styled-line-dot",
+   "code": "gallery/styled-line-dot/code.R",
+   "meta": "gallery/styled-line-dot/meta.json"
+  },
+  {
+   "name": "grouped-polynomial-regression",
+   "order": 51,
+   "packages": [
+    "ggplot2",
+    "ggpmisc"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_smooth",
+    "geom_vline",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "test.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "x",
+       "y",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 300,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/grouped-polynomial-regression"
+   },
+   "path": "gallery/grouped-polynomial-regression",
+   "code": "gallery/grouped-polynomial-regression/code.R",
+   "meta": "gallery/grouped-polynomial-regression/meta.json"
+  },
+  {
+   "name": "world-map-sampling-sites",
+   "order": 52,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_point",
+    "geom_polygon"
+   ],
+   "inputs": [],
+   "outputs": [],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/world-map-sampling-sites"
+   },
+   "path": "gallery/world-map-sampling-sites",
+   "code": "gallery/world-map-sampling-sites/code.R",
+   "meta": "gallery/world-map-sampling-sites/meta.json"
+  },
+  {
+   "name": "world-map-pie-barplot",
+   "order": 53,
+   "packages": [
+    "ggplot2",
+    "reshape2",
+    "scatterpie"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_errorbar",
+    "geom_point",
+    "geom_polygon",
+    "geom_scatterpie",
+    "geom_scatterpie_legend"
+   ],
+   "inputs": [
+    "Species.txt",
+    "site.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "site.txt",
+     "Species.txt"
+    ],
+    "detail": [
+     {
+      "file": "site.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "lon",
+       "lat",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 64,
+      "cols": 3
+     },
+     {
+      "file": "Species.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "lon",
+       "lat",
+       "site",
+       "SpeciesA",
+       "SpeciesB",
+       "SpeciesC",
+       "SpeciesD",
+       "SpeciesE",
+       "Number of samples"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "other",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 6,
+      "cols": 9
+     }
+    ],
+    "shipped": [
+     "Species.txt",
+     "site.txt"
+    ],
+    "base": "gallery/world-map-pie-barplot"
+   },
+   "path": "gallery/world-map-pie-barplot",
+   "code": "gallery/world-map-pie-barplot/code.R",
+   "meta": "gallery/world-map-pie-barplot/meta.json"
+  },
+  {
+   "name": "matrix-correlation-heatmap",
+   "order": 54,
+   "packages": [
+    "ComplexHeatmap",
+    "circlize",
+    "pheatmap",
+    "psych"
+   ],
+   "graphics": [
+    "Heatmap",
+    "grid.text",
+    "pheatmap"
+   ],
+   "inputs": [
+    "data.txt",
+    "otu.txt"
+   ],
+   "outputs": [
+    "Rplot02.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "otu.txt",
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "otu.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTU_id",
+       "A_1",
+       "A_4",
+       "A_2",
+       "A_3",
+       "C_7",
+       "B_3",
+       "C_5",
+       "B_1",
+       "B_4",
+       "B_2",
+       "C_6",
+       "C_8"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 13
+     },
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "pH",
+       "Zn",
+       "Ca",
+       "K",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4",
+       "T_5"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 12,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "otu.txt"
+    ],
+    "base": "gallery/matrix-correlation-heatmap"
+   },
+   "path": "gallery/matrix-correlation-heatmap",
+   "code": "gallery/matrix-correlation-heatmap/code.R",
+   "meta": "gallery/matrix-correlation-heatmap/meta.json"
+  },
+  {
+   "name": "china-map-scatter-barplot",
+   "order": 55,
+   "packages": [
+    "cowplot",
+    "ggspatial",
+    "sf",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_sf"
+   ],
+   "inputs": [
+    "中华人民共和国.json"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "unknown",
+    "files": [
+     "中华人民共和国.json"
+    ],
+    "detail": [
+     {
+      "file": "中华人民共和国.json",
+      "status": "ok",
+      "shape": "unknown",
+      "columns": [
+       "{\"type\":\"FeatureCollection\"",
+       "\"features\":[{\"type\":\"Feature\"",
+       "\"properties\":{\"adcode\":110000",
+       "\"name\":\"北京市\"",
+       "\"center\":[116.405285",
+       "39.904989]",
+       "\"centroid\":[116.41995",
+       "40.18994]",
+       "\"childrenNum\":16",
+       "\"level\":\"province\"",
+       "\"parent\":{\"adcode\":100000}",
+       "\"subFeatureIndex\":0",
+       "\"acroutes\":[100000]}",
+       "\"geometry\":{\"type\":\"MultiPolygon\""
+      ],
+      "roles": [],
+      "rows": 0,
+      "cols": 50924
+     }
+    ],
+    "shipped": [
+     "中华人民共和国.json"
+    ],
+    "base": "gallery/china-map-scatter-barplot"
+   },
+   "path": "gallery/china-map-scatter-barplot",
+   "code": "gallery/china-map-scatter-barplot/code.R",
+   "meta": "gallery/china-map-scatter-barplot/meta.json"
+  },
+  {
+   "name": "basic-cloud-rain",
+   "order": 56,
+   "packages": [
+    "gghalves",
+    "ggplot2",
+    "ggsignif",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_boxplot",
+    "geom_half_violin",
+    "geom_jitter",
+    "geom_signif",
+    "stat_boxplot"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-cloud-rain"
+   },
+   "path": "gallery/basic-cloud-rain",
+   "code": "gallery/basic-cloud-rain/code.R",
+   "meta": "gallery/basic-cloud-rain/meta.json"
+  },
+  {
+   "name": "basic-bump-chart",
+   "order": 57,
+   "packages": [
+    "dplyr",
+    "ggbump",
+    "ggplot2",
+    "ggprism"
+   ],
+   "graphics": [
+    "geom_bump",
+    "geom_point",
+    "geom_text"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-bump-chart"
+   },
+   "path": "gallery/basic-bump-chart",
+   "code": "gallery/basic-bump-chart/code.R",
+   "meta": "gallery/basic-bump-chart/meta.json"
+  },
+  {
+   "name": "annotated-clustering-tree",
+   "order": 58,
+   "packages": [
+    "MicrobiotaProcess",
+    "dplyr",
+    "ggplot2",
+    "ggtree",
+    "phyloseq"
+   ],
+   "graphics": [
+    "geom_hilight",
+    "geom_point",
+    "geom_tiplab"
+   ],
+   "inputs": [
+    "otu.txt",
+    "sample.txt",
+    "tax.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png",
+    "Rplot02.pdf",
+    "Rplot02.png",
+    "Rplot04.pdf",
+    "Rplot04.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "two-column",
+    "files": [
+     "sample.txt",
+     "otu.txt",
+     "tax.txt"
+    ],
+    "detail": [
+     {
+      "file": "sample.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "samples",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "group"
+      ],
+      "rows": 12,
+      "cols": 2
+     },
+     {
+      "file": "otu.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTU_id",
+       "A_1",
+       "A_2",
+       "A_3",
+       "A_4",
+       "B_1",
+       "B_2",
+       "B_3",
+       "B_4",
+       "C_1",
+       "C_2",
+       "C_3",
+       "C_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 13
+     },
+     {
+      "file": "tax.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "OTU_id",
+       "Kingdom",
+       "Phylum",
+       "Class",
+       "Order",
+       "Family",
+       "Genus",
+       "Species"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "other",
+       "group",
+       "value",
+       "other",
+       "other",
+       "group"
+      ],
+      "rows": 60,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "otu.txt",
+     "sample.txt",
+     "tax.txt"
+    ],
+    "base": "gallery/annotated-clustering-tree"
+   },
+   "path": "gallery/annotated-clustering-tree",
+   "code": "gallery/annotated-clustering-tree/code.R",
+   "meta": "gallery/annotated-clustering-tree/meta.json"
+  },
+  {
+   "name": "faceted-barplot",
+   "order": 59,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_col"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "facet1",
+       "facet2",
+       "facet3",
+       "facet4",
+       "facet5",
+       "facet6"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 50,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/faceted-barplot"
+   },
+   "path": "gallery/faceted-barplot",
+   "code": "gallery/faceted-barplot/code.R",
+   "meta": "gallery/faceted-barplot/meta.json"
+  },
+  {
+   "name": "multipanel-grouped-distribution",
+   "order": 60,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggpmisc",
+    "patchwork",
+    "stringr"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_boxplot",
+    "geom_jitter",
+    "geom_segment",
+    "geom_smooth",
+    "geom_violin",
+    "stat_poly_eq",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "ssample",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 100,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/multipanel-grouped-distribution"
+   },
+   "path": "gallery/multipanel-grouped-distribution",
+   "code": "gallery/multipanel-grouped-distribution/code.R",
+   "meta": "gallery/multipanel-grouped-distribution/meta.json"
+  },
+  {
+   "name": "grouped-scatter",
+   "order": 61,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_point",
+    "geom_smooth",
+    "grid.raster",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot01.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "x",
+       "y",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 300,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/grouped-scatter"
+   },
+   "path": "gallery/grouped-scatter",
+   "code": "gallery/grouped-scatter/code.R",
+   "meta": "gallery/grouped-scatter/meta.json"
+  },
+  {
+   "name": "grouped-histogram",
+   "order": 62,
+   "packages": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_bar",
+    "geom_hline",
+    "geom_point",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "group",
+       "sample",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "value"
+      ],
+      "rows": 27,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/grouped-histogram"
+   },
+   "path": "gallery/grouped-histogram",
+   "code": "gallery/grouped-histogram/code.R",
+   "meta": "gallery/grouped-histogram/meta.json"
+  },
+  {
+   "name": "grouped-boxplot",
+   "order": 63,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "annotate",
+    "facet_grid",
+    "geom_boxplot",
+    "geom_dotplot",
+    "geom_point",
+    "geom_vline"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "group",
+       "XG",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "value"
+      ],
+      "rows": 50,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/grouped-boxplot"
+   },
+   "path": "gallery/grouped-boxplot",
+   "code": "gallery/grouped-boxplot/code.R",
+   "meta": "gallery/grouped-boxplot/meta.json"
+  },
+  {
+   "name": "semicircle-phylogenetic-tree",
+   "order": 64,
+   "packages": [
+    "ggnewscale",
+    "ggplot2",
+    "ggtree",
+    "ggtreeExtra"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_fruit",
+    "geom_tile",
+    "geom_tiplab"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/semicircle-phylogenetic-tree"
+   },
+   "path": "gallery/semicircle-phylogenetic-tree",
+   "code": "gallery/semicircle-phylogenetic-tree/code.R",
+   "meta": "gallery/semicircle-phylogenetic-tree/meta.json"
+  },
+  {
+   "name": "single-column-annotated-heatmap",
+   "order": 65,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_segment",
+    "geom_text",
+    "geom_tile"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "label",
+       "group",
+       "X",
+       "Y",
+       "value",
+       "sig",
+       "facet"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "other",
+       "other"
+      ],
+      "rows": 26,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/single-column-annotated-heatmap"
+   },
+   "path": "gallery/single-column-annotated-heatmap",
+   "code": "gallery/single-column-annotated-heatmap/code.R",
+   "meta": "gallery/single-column-annotated-heatmap/meta.json"
+  },
+  {
+   "name": "bidirectional-barplot",
+   "order": 66,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_col"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot02.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 18,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/bidirectional-barplot"
+   },
+   "path": "gallery/bidirectional-barplot",
+   "code": "gallery/bidirectional-barplot/code.R",
+   "meta": "gallery/bidirectional-barplot/meta.json"
+  },
+  {
+   "name": "bidirectional-stacked-barplot",
+   "order": 67,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "patchwork",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_hline",
+    "grid.major"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "value1",
+       "value2",
+       "value3",
+       "value4",
+       "value5"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 18,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/bidirectional-stacked-barplot"
+   },
+   "path": "gallery/bidirectional-stacked-barplot",
+   "code": "gallery/bidirectional-stacked-barplot/code.R",
+   "meta": "gallery/bidirectional-stacked-barplot/meta.json"
+  },
+  {
+   "name": "double-ring-heatmap",
+   "order": 68,
+   "packages": [
+    "agricolae",
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "patchwork",
+    "psych",
+    "reshape2"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_text",
+    "geom_tile"
+   ],
+   "inputs": [
+    "data.xlsx",
+    "data1_外层.txt",
+    "data2_外层.txt",
+    "data_内层.txt",
+    "group.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png",
+    "组合图形.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data_内层.txt",
+     "group.txt",
+     "data1_外层.txt",
+     "data2_外层.txt"
+    ],
+    "detail": [
+     {
+      "file": "data_内层.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "",
+       "CK1",
+       "CK2",
+       "CK3",
+       "AK1",
+       "AK2",
+       "AK3",
+       "BK1",
+       "BK2",
+       "BK3",
+       "DK1",
+       "DK2",
+       "DK3",
+       "EK1"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 12,
+      "cols": 16
+     },
+     {
+      "file": "group.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "sample",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "group"
+      ],
+      "rows": 15,
+      "cols": 2
+     },
+     {
+      "file": "data1_外层.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "Ni",
+       "Pb",
+       "Cr",
+       "Cd",
+       "As",
+       "Cu",
+       "Zn",
+       "Mo",
+       "Mn",
+       "Fe",
+       "B",
+       "S"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 8,
+      "cols": 13
+     },
+     {
+      "file": "data2_外层.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "groupA",
+       "groupB"
+      ],
+      "roles": [
+       "feature",
+       "group",
+       "group"
+      ],
+      "rows": 8,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.xlsx",
+     "data1_外层.txt",
+     "data2_外层.txt",
+     "data_内层.txt",
+     "group.txt"
+    ],
+    "base": "gallery/double-ring-heatmap"
+   },
+   "path": "gallery/double-ring-heatmap",
+   "code": "gallery/double-ring-heatmap/code.R",
+   "meta": "gallery/double-ring-heatmap/meta.json"
+  },
+  {
+   "name": "multigroup-boxplot",
+   "order": 69,
+   "packages": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "graphics": [
+    "geom_boxplot",
+    "stat_boxplot"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "Group",
+       "X",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/multigroup-boxplot"
+   },
+   "path": "gallery/multigroup-boxplot",
+   "code": "gallery/multigroup-boxplot/code.R",
+   "meta": "gallery/multigroup-boxplot/meta.json"
+  },
+  {
+   "name": "donut-sunburst-piedonut",
+   "order": 70,
+   "packages": [
+    "ggforce",
+    "ggplot2",
+    "grid",
+    "moonBook",
+    "webr"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_arc_bar",
+    "geom_segment",
+    "geom_text",
+    "grid.newpage",
+    "pie"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot_PieDonut.pdf",
+    "Rplot_PieDonut.png",
+    "Rplot_圆环图.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "group3",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 57,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/donut-sunburst-piedonut"
+   },
+   "path": "gallery/donut-sunburst-piedonut",
+   "code": "gallery/donut-sunburst-piedonut/code.R",
+   "meta": "gallery/donut-sunburst-piedonut/meta.json"
+  },
+  {
+   "name": "donut-sunburst-ggplot2",
+   "order": 71,
+   "packages": [
+    "formattable",
+    "ggplot2",
+    "patchwork"
+   ],
+   "graphics": [
+    "geom_rect",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "group3",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 57,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/donut-sunburst-ggplot2"
+   },
+   "path": "gallery/donut-sunburst-ggplot2",
+   "code": "gallery/donut-sunburst-ggplot2/code.R",
+   "meta": "gallery/donut-sunburst-ggplot2/meta.json"
+  },
+  {
+   "name": "basic-sequence-alignment",
+   "order": 72,
+   "packages": [
+    "BiocManager",
+    "Biostrings",
+    "RColorBrewer",
+    "ggmsa",
+    "ggplot2",
+    "pals"
+   ],
+   "graphics": [
+    "geom_helix",
+    "geom_seed",
+    "geom_seqlogo"
+   ],
+   "inputs": [
+    "sample.fasta"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "unknown",
+    "files": [
+     "sample.fasta"
+    ],
+    "detail": [
+     {
+      "file": "sample.fasta",
+      "status": "ok",
+      "shape": "unknown",
+      "columns": [
+       ">PH4H_Rattus_norvegicus"
+      ],
+      "roles": [],
+      "rows": 0,
+      "cols": 1
+     }
+    ],
+    "shipped": [
+     "sample.fasta"
+    ],
+    "base": "gallery/basic-sequence-alignment"
+   },
+   "path": "gallery/basic-sequence-alignment",
+   "code": "gallery/basic-sequence-alignment/code.R",
+   "meta": "gallery/basic-sequence-alignment/meta.json"
+  },
+  {
+   "name": "multigroup-volcano",
+   "order": 73,
+   "packages": [
+    "RColorBrewer",
+    "dplyr",
+    "ggplot2",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_hline",
+    "geom_jitter",
+    "geom_rect",
+    "geom_text",
+    "geom_text_repel",
+    "grid.raster"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "OTU",
+       "log2FC",
+       "p_value",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 591,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/multigroup-volcano"
+   },
+   "path": "gallery/multigroup-volcano",
+   "code": "gallery/multigroup-volcano/code.R",
+   "meta": "gallery/multigroup-volcano/meta.json"
+  },
+  {
+   "name": "grouped-density-plot",
+   "order": 74,
+   "packages": [
+    "geomtextpath",
+    "ggplot2",
+    "ggridges",
+    "palmerpenguins",
+    "patchwork",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_density",
+    "geom_textdensity",
+    "geom_vline"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png",
+    "Rplot02.pdf",
+    "Rplot02.png",
+    "Rplot03.pdf",
+    "Rplot03.png",
+    "组图.pdf",
+    "组图.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "species",
+       "island",
+       "bill_length_mm",
+       "bill_depth_mm",
+       "flipper_length_mm",
+       "body_mass_g",
+       "sex",
+       "year"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "value",
+       "value",
+       "value",
+       "value",
+       "other",
+       "value"
+      ],
+      "rows": 344,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/grouped-density-plot"
+   },
+   "path": "gallery/grouped-density-plot",
+   "code": "gallery/grouped-density-plot/code.R",
+   "meta": "gallery/grouped-density-plot/meta.json"
+  },
+  {
+   "name": "striped-violinplot",
+   "order": 75,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "ggsignif",
+    "grid",
+    "scales",
+    "tidyverse",
+    "vioplot"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_boxplot",
+    "geom_jitter",
+    "geom_signif",
+    "geom_violin",
+    "grid.raster",
+    "stat_summary",
+    "vioplot"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot01.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/striped-violinplot"
+   },
+   "path": "gallery/striped-violinplot",
+   "code": "gallery/striped-violinplot/code.R",
+   "meta": "gallery/striped-violinplot/meta.json"
+  },
+  {
+   "name": "basic-raincloud",
+   "order": 76,
+   "packages": [
+    "ggdist",
+    "ggforce",
+    "gghalves",
+    "ggplot2",
+    "palmerpenguins",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_boxplot",
+    "geom_half_violin",
+    "geom_jitter",
+    "geom_sina",
+    "geom_violin",
+    "plot_grid",
+    "stat_dotsinterval",
+    "stat_slab"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot02.pdf",
+    "Rplot03.pdf",
+    "Rplot04.pdf",
+    "Rplot05.pdf",
+    "Rplot06.pdf",
+    "Rplot07.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "undetected",
+    "files": [],
+    "detail": [],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/basic-raincloud"
+   },
+   "path": "gallery/basic-raincloud",
+   "code": "gallery/basic-raincloud/code.R",
+   "meta": "gallery/basic-raincloud/meta.json"
+  },
+  {
+   "name": "basic-ridgeline",
+   "order": 77,
+   "packages": [
+    "ggplot2",
+    "ggprism",
+    "ggridges",
+    "reshape"
+   ],
+   "graphics": [
+    "geom_density_ridges",
+    "plot_grid"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "numeric-matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 24,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/basic-ridgeline"
+   },
+   "path": "gallery/basic-ridgeline",
+   "code": "gallery/basic-ridgeline/code.R",
+   "meta": "gallery/basic-ridgeline/meta.json"
+  },
+  {
+   "name": "nested-significance-barplot",
+   "order": 78,
+   "packages": [
+    "agricolae",
+    "dplyr",
+    "ggplot2",
+    "ggpubr",
+    "rstatix"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_text",
+    "stat_pvalue_manual",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "Group",
+       "G",
+       "Period",
+       "value1",
+       "value2"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "other",
+       "value",
+       "value"
+      ],
+      "rows": 160,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/nested-significance-barplot"
+   },
+   "path": "gallery/nested-significance-barplot",
+   "code": "gallery/nested-significance-barplot/code.R",
+   "meta": "gallery/nested-significance-barplot/meta.json"
+  },
+  {
+   "name": "stacked-barplot-errorbar",
+   "order": 79,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_errorbar"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/stacked-barplot-errorbar"
+   },
+   "path": "gallery/stacked-barplot-errorbar",
+   "code": "gallery/stacked-barplot-errorbar/code.R",
+   "meta": "gallery/stacked-barplot-errorbar/meta.json"
+  },
+  {
+   "name": "basic-smooth-line",
+   "order": 80,
+   "packages": [
+    "RColorBrewer",
+    "ggalt",
+    "ggplot2",
+    "grid",
+    "patchwork",
+    "scales"
+   ],
+   "graphics": [
+    "geom_line",
+    "geom_point",
+    "geom_xspline",
+    "grid.raster"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.delim"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "",
+       "Compartment",
+       "Genus",
+       "RA"
+      ],
+      "roles": [
+       "value",
+       "other",
+       "other",
+       "value"
+      ],
+      "rows": 49,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/basic-smooth-line"
+   },
+   "path": "gallery/basic-smooth-line",
+   "code": "gallery/basic-smooth-line/code.R",
+   "meta": "gallery/basic-smooth-line/meta.json"
+  },
+  {
+   "name": "basic-parallel-coordinates",
+   "order": 81,
+   "packages": [
+    "GGally",
+    "ggprism",
+    "ggthemes",
+    "scagnostics"
+   ],
+   "graphics": [
+    "boxplot",
+    "facet_wrap",
+    "plot_grid"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png",
+    "Rplot01.png",
+    "Rplot02.png",
+    "Rplot03.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-parallel-coordinates"
+   },
+   "path": "gallery/basic-parallel-coordinates",
+   "code": "gallery/basic-parallel-coordinates/code.R",
+   "meta": "gallery/basic-parallel-coordinates/meta.json"
+  },
+  {
+   "name": "side-by-side-stacked-barplot",
+   "order": 82,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggpubr",
+    "rstatix"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_col",
+    "geom_errorbar",
+    "geom_segment",
+    "stat_pvalue_manual"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "封面.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "Sample",
+       "X",
+       "Period",
+       "Group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "other",
+       "group",
+       "value"
+      ],
+      "rows": 72,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/side-by-side-stacked-barplot"
+   },
+   "path": "gallery/side-by-side-stacked-barplot",
+   "code": "gallery/side-by-side-stacked-barplot/code.R",
+   "meta": "gallery/side-by-side-stacked-barplot/meta.json"
+  },
+  {
+   "name": "basic-sequence-logo",
+   "order": 83,
+   "packages": [
+    "ggplot2",
+    "ggseqlogo"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_logo",
+    "plot_grid"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-sequence-logo"
+   },
+   "path": "gallery/basic-sequence-logo",
+   "code": "gallery/basic-sequence-logo/code.R",
+   "meta": "gallery/basic-sequence-logo/meta.json"
+  },
+  {
+   "name": "basic-chord",
+   "order": 84,
+   "packages": [
+    "circlize"
+   ],
+   "graphics": [
+    "chordDiagram",
+    "circos.clear",
+    "circos.par",
+    "grid.border",
+    "grid.col"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "plot.pdf",
+    "plot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Tax",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 11,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/basic-chord"
+   },
+   "path": "gallery/basic-chord",
+   "code": "gallery/basic-chord/code.R",
+   "meta": "gallery/basic-chord/meta.json"
+  },
+  {
+   "name": "proportional-venn",
+   "order": 85,
+   "packages": [
+    "eulerr",
+    "ggvenn",
+    "patchwork"
+   ],
+   "graphics": [
+    "ggvenn"
+   ],
+   "inputs": [
+    "data.xlsx",
+    "otu.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "otu.txt"
+    ],
+    "detail": [
+     {
+      "file": "otu.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTUID",
+       "A1",
+       "A2",
+       "A3",
+       "B1",
+       "B2",
+       "B3",
+       "C1",
+       "C2",
+       "C3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 1995,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "data.xlsx",
+     "otu.txt"
+    ],
+    "base": "gallery/proportional-venn"
+   },
+   "path": "gallery/proportional-venn",
+   "code": "gallery/proportional-venn/code.R",
+   "meta": "gallery/proportional-venn/meta.json"
+  },
+  {
+   "name": "faceted-errorbar-linepoint",
+   "order": 86,
+   "packages": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "graphics": [
+    "facet_wrap",
+    "geom_errorbar",
+    "geom_line",
+    "geom_point",
+    "geom_signif",
+    "plot_grid"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "G",
+       "facet",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "other",
+       "value"
+      ],
+      "rows": 90,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/faceted-errorbar-linepoint"
+   },
+   "path": "gallery/faceted-errorbar-linepoint",
+   "code": "gallery/faceted-errorbar-linepoint/code.R",
+   "meta": "gallery/faceted-errorbar-linepoint/meta.json"
+  },
+  {
+   "name": "basic-lineplot",
+   "order": 87,
+   "packages": [
+    "ggalt",
+    "ggplot2",
+    "ggprism",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_line",
+    "geom_point",
+    "geom_xspline"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-lineplot"
+   },
+   "path": "gallery/basic-lineplot",
+   "code": "gallery/basic-lineplot/code.R",
+   "meta": "gallery/basic-lineplot/meta.json"
+  },
+  {
+   "name": "grouped-size-scatter",
+   "order": 88,
+   "packages": [
+    "ggplot2",
+    "rstatix"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_point",
+    "geom_segment",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "group3",
+       "Score",
+       "Count"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "group",
+       "value",
+       "value"
+      ],
+      "rows": 50,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/grouped-size-scatter"
+   },
+   "path": "gallery/grouped-size-scatter",
+   "code": "gallery/grouped-size-scatter/code.R",
+   "meta": "gallery/grouped-size-scatter/meta.json"
+  },
+  {
+   "name": "grouped-confidence-ellipse-scatter",
+   "order": 89,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "patchwork"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_segment",
+    "stat_ellipse"
+   ],
+   "inputs": [
+    "iris.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "iris.txt"
+    ],
+    "detail": [
+     {
+      "file": "iris.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "Sepal.Length",
+       "Sepal.Width",
+       "Petal.Length",
+       "Petal.Width",
+       "Species"
+      ],
+      "roles": [
+       "value",
+       "group",
+       "value",
+       "group",
+       "group"
+      ],
+      "rows": 150,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "iris.txt"
+    ],
+    "base": "gallery/grouped-confidence-ellipse-scatter"
+   },
+   "path": "gallery/grouped-confidence-ellipse-scatter",
+   "code": "gallery/grouped-confidence-ellipse-scatter/code.R",
+   "meta": "gallery/grouped-confidence-ellipse-scatter/meta.json"
+  },
+  {
+   "name": "grouped-polynomial-fit",
+   "order": 90,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_smooth",
+    "grid.raster",
+    "plot_grid",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "x",
+       "group",
+       "y"
+      ],
+      "roles": [
+       "value",
+       "group",
+       "value"
+      ],
+      "rows": 500,
+      "cols": 3
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "x",
+       "y",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 300,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx",
+     "data2.txt"
+    ],
+    "base": "gallery/grouped-polynomial-fit"
+   },
+   "path": "gallery/grouped-polynomial-fit",
+   "code": "gallery/grouped-polynomial-fit/code.R",
+   "meta": "gallery/grouped-polynomial-fit/meta.json"
+  },
+  {
+   "name": "regression-errorbar-scatter",
+   "order": 91,
+   "packages": [
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr"
+   ],
+   "graphics": [
+    "geom_errorbar",
+    "geom_point",
+    "geom_smooth",
+    "stat_cor",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "X",
+       "Y",
+       "size"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 27,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/regression-errorbar-scatter"
+   },
+   "path": "gallery/regression-errorbar-scatter",
+   "code": "gallery/regression-errorbar-scatter/code.R",
+   "meta": "gallery/regression-errorbar-scatter/meta.json"
+  },
+  {
+   "name": "dual-axis-letter-scatter",
+   "order": 92,
+   "packages": [
+    "agricolae",
+    "dplyr",
+    "ggplot2",
+    "gridExtra"
+   ],
+   "graphics": [
+    "geom_jitter",
+    "geom_segment",
+    "geom_text",
+    "grid.arrange",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "test.pdf",
+    "test.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "ssample",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 100,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/dual-axis-letter-scatter"
+   },
+   "path": "gallery/dual-axis-letter-scatter",
+   "code": "gallery/dual-axis-letter-scatter/code.R",
+   "meta": "gallery/dual-axis-letter-scatter/meta.json"
+  },
+  {
+   "name": "annotated-region-scatter",
+   "order": 93,
+   "packages": [
+    "ggplot2",
+    "ggrepel"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_hline",
+    "geom_point",
+    "geom_text_repel",
+    "geom_vline",
+    "plot_grid"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "x",
+       "y"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value"
+      ],
+      "rows": 98,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/annotated-region-scatter"
+   },
+   "path": "gallery/annotated-region-scatter",
+   "code": "gallery/annotated-region-scatter/code.R",
+   "meta": "gallery/annotated-region-scatter/meta.json"
+  },
+  {
+   "name": "zoomed-linepoint",
+   "order": 94,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_line",
+    "geom_point",
+    "geom_rect",
+    "geom_segment"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "plot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "numeric-matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "time",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 51,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/zoomed-linepoint"
+   },
+   "path": "gallery/zoomed-linepoint",
+   "code": "gallery/zoomed-linepoint/code.R",
+   "meta": "gallery/zoomed-linepoint/meta.json"
+  },
+  {
+   "name": "area-linepoint-errorbar",
+   "order": 95,
+   "packages": [
+    "aplot",
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_area",
+    "geom_errorbar",
+    "geom_hline",
+    "geom_line",
+    "geom_point"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 45,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/area-linepoint-errorbar"
+   },
+   "path": "gallery/area-linepoint-errorbar",
+   "code": "gallery/area-linepoint-errorbar/code.R",
+   "meta": "gallery/area-linepoint-errorbar/meta.json"
+  },
+  {
+   "name": "heatmap-annotated-scatter",
+   "order": 96,
+   "packages": [
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "reshape"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_tile"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "value",
+       "group1",
+       "group2",
+       "group3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "group",
+       "group",
+       "group"
+      ],
+      "rows": 15,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/heatmap-annotated-scatter"
+   },
+   "path": "gallery/heatmap-annotated-scatter",
+   "code": "gallery/heatmap-annotated-scatter/code.R",
+   "meta": "gallery/heatmap-annotated-scatter/meta.json"
+  },
+  {
+   "name": "multipanel-scatter-box-violin",
+   "order": 97,
+   "packages": [
+    "gghalves",
+    "ggplot2",
+    "ggsignif"
+   ],
+   "graphics": [
+    "geom_boxplot",
+    "geom_half_violin",
+    "geom_hline",
+    "geom_jitter",
+    "geom_signif"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "plot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 200,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/multipanel-scatter-box-violin"
+   },
+   "path": "gallery/multipanel-scatter-box-violin",
+   "code": "gallery/multipanel-scatter-box-violin/code.R",
+   "meta": "gallery/multipanel-scatter-box-violin/meta.json"
+  },
+  {
+   "name": "significance-mean-scatter",
+   "order": 98,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggsignif"
+   ],
+   "graphics": [
+    "geom_jitter",
+    "geom_segment",
+    "geom_signif"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 62,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/significance-mean-scatter"
+   },
+   "path": "gallery/significance-mean-scatter",
+   "code": "gallery/significance-mean-scatter/code.R",
+   "meta": "gallery/significance-mean-scatter/meta.json"
+  },
+  {
+   "name": "faceted-regression-scatter",
+   "order": 99,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_point",
+    "geom_smooth",
+    "grid.raster",
+    "plot_grid",
+    "stat_cor",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "x",
+       "y",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 500,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/faceted-regression-scatter"
+   },
+   "path": "gallery/faceted-regression-scatter",
+   "code": "gallery/faceted-regression-scatter/code.R",
+   "meta": "gallery/faceted-regression-scatter/meta.json"
+  },
+  {
+   "name": "marginal-regression-scatter",
+   "order": 100,
+   "packages": [
+    "aplot",
+    "gghalves",
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr"
+   ],
+   "graphics": [
+    "geom_boxplot",
+    "geom_half_violin",
+    "geom_jitter",
+    "geom_point",
+    "geom_smooth",
+    "stat_cor",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "x",
+       "y",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 100,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/marginal-regression-scatter"
+   },
+   "path": "gallery/marginal-regression-scatter",
+   "code": "gallery/marginal-regression-scatter/code.R",
+   "meta": "gallery/marginal-regression-scatter/meta.json"
+  },
+  {
+   "name": "triple-panel-scatter-bar-line",
+   "order": 101,
+   "packages": [
+    "ggalt",
+    "ggplot2",
+    "ggpmisc"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_line",
+    "geom_point",
+    "geom_smooth",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt",
+    "data2.txt",
+    "data3.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt",
+     "data2.txt",
+     "data3.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "x",
+       "y",
+       "group"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "group"
+      ],
+      "rows": 300,
+      "cols": 4
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "value",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "group"
+      ],
+      "rows": 32,
+      "cols": 3
+     },
+     {
+      "file": "data3.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "sample",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 8,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data2.txt",
+     "data3.txt"
+    ],
+    "base": "gallery/triple-panel-scatter-bar-line"
+   },
+   "path": "gallery/triple-panel-scatter-bar-line",
+   "code": "gallery/triple-panel-scatter-bar-line/code.R",
+   "meta": "gallery/triple-panel-scatter-bar-line/meta.json"
+  },
+  {
+   "name": "connected-errorbar-scatter",
+   "order": 102,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "grid",
+    "scales",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_dotplot",
+    "grid.raster",
+    "stat_summary"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot01.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/connected-errorbar-scatter"
+   },
+   "path": "gallery/connected-errorbar-scatter",
+   "code": "gallery/connected-errorbar-scatter/code.R",
+   "meta": "gallery/connected-errorbar-scatter/meta.json"
+  },
+  {
+   "name": "basic-density-scatter",
+   "order": 103,
+   "packages": [
+    "ggplot2",
+    "ggpmisc",
+    "ggpointdensity",
+    "ggpubr",
+    "patchwork",
+    "viridis"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_point",
+    "geom_pointdensity",
+    "geom_smooth",
+    "stat_cor",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data1.txt",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png",
+    "Rplot02.pdf",
+    "Rplot02.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "numeric-matrix",
+    "files": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data1.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "x",
+       "y"
+      ],
+      "roles": [
+       "value",
+       "value"
+      ],
+      "rows": 25000,
+      "cols": 2
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "x",
+       "y"
+      ],
+      "roles": [
+       "value",
+       "value"
+      ],
+      "rows": 29000,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "base": "gallery/basic-density-scatter"
+   },
+   "path": "gallery/basic-density-scatter",
+   "code": "gallery/basic-density-scatter/code.R",
+   "meta": "gallery/basic-density-scatter/meta.json"
+  },
+  {
+   "name": "basic-time-series",
+   "order": 104,
+   "packages": [
+    "cowplot",
+    "ggplot2",
+    "ggprism"
+   ],
+   "graphics": [
+    "geom_line",
+    "plot_grid"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "numeric-matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "date",
+       "Jan",
+       "Feb",
+       "Mar",
+       "Apr"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 31,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/basic-time-series"
+   },
+   "path": "gallery/basic-time-series",
+   "code": "gallery/basic-time-series/code.R",
+   "meta": "gallery/basic-time-series/meta.json"
+  },
+  {
+   "name": "basic-manhattan",
+   "order": 105,
+   "packages": [
+    "CMplot",
+    "ggforce",
+    "ggplot2",
+    "ggprism",
+    "qqman",
+    "tidyverse"
+   ],
+   "graphics": [
+    "facet_zoom",
+    "geom_hline",
+    "geom_point"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Circular-Manhattan.trait1.trait2.trait3.jpg",
+    "QQplot.trait1.jpg",
+    "QQplot.trait2.jpg",
+    "QQplot.trait3.jpg",
+    "Rectangular-Manhattan.trait1.jpg",
+    "Rectangular-Manhattan.trait2.jpg",
+    "Rectangular-Manhattan.trait3.jpg",
+    "SNP-Density.trait1.trait2.trait3.jpg"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-manhattan"
+   },
+   "path": "gallery/basic-manhattan",
+   "code": "gallery/basic-manhattan/code.R",
+   "meta": "gallery/basic-manhattan/meta.json"
+  },
+  {
+   "name": "basic-barplot",
+   "order": 106,
+   "packages": [
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_bar"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "samples",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "value",
+       "group",
+       "value"
+      ],
+      "rows": 124,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/basic-barplot"
+   },
+   "path": "gallery/basic-barplot",
+   "code": "gallery/basic-barplot/code.R",
+   "meta": "gallery/basic-barplot/meta.json"
+  },
+  {
+   "name": "dual-axis-barplot",
+   "order": 107,
+   "packages": [
+    "ggplot2",
+    "grid",
+    "gtable"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_line",
+    "geom_point",
+    "plot_grid"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot02.pdf",
+    "Rplot03.pdf",
+    "未标题-1.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "numeric-matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "numeric-matrix",
+      "columns": [
+       "x1",
+       "y1",
+       "x2",
+       "y2"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 30,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/dual-axis-barplot"
+   },
+   "path": "gallery/dual-axis-barplot",
+   "code": "gallery/dual-axis-barplot/code.R",
+   "meta": "gallery/dual-axis-barplot/meta.json"
+  },
+  {
+   "name": "pattern-significance-barplot",
+   "order": 108,
+   "packages": [
+    "ggpattern",
+    "ggplot2",
+    "ggpubr",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_bar_pattern",
+    "geom_signif",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4",
+       "F_1",
+       "F_2",
+       "F_3",
+       "F_4",
+       "H_1",
+       "H_2",
+       "H_3",
+       "H_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 6,
+      "cols": 13
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/pattern-significance-barplot"
+   },
+   "path": "gallery/pattern-significance-barplot",
+   "code": "gallery/pattern-significance-barplot/code.R",
+   "meta": "gallery/pattern-significance-barplot/meta.json"
+  },
+  {
+   "name": "faceted-errorbar-barplot",
+   "order": 109,
+   "packages": [
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "reshape2"
+   ],
+   "graphics": [
+    "annotate",
+    "facet_grid",
+    "geom_bar",
+    "geom_errorbar",
+    "geom_jitter",
+    "geom_point",
+    "geom_signif",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4",
+       "F_1",
+       "F_2",
+       "F_3",
+       "F_4",
+       "H_1",
+       "H_2",
+       "H_3",
+       "H_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 6,
+      "cols": 13
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 3,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx",
+     "data2.txt"
+    ],
+    "base": "gallery/faceted-errorbar-barplot"
+   },
+   "path": "gallery/faceted-errorbar-barplot",
+   "code": "gallery/faceted-errorbar-barplot/code.R",
+   "meta": "gallery/faceted-errorbar-barplot/meta.json"
+  },
+  {
+   "name": "grouped-significance-bar-scatter",
+   "order": 110,
+   "packages": [
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "reshape2"
+   ],
+   "graphics": [
+    "annotate",
+    "facet_grid",
+    "geom_bar",
+    "geom_errorbar",
+    "geom_jitter",
+    "geom_point",
+    "geom_signif",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot02.pdf",
+    "Rplot02.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4",
+       "F_1",
+       "F_2",
+       "F_3",
+       "F_4",
+       "H_1",
+       "H_2",
+       "H_3",
+       "H_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 6,
+      "cols": 13
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 3,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx",
+     "data2.txt"
+    ],
+    "base": "gallery/grouped-significance-bar-scatter"
+   },
+   "path": "gallery/grouped-significance-bar-scatter",
+   "code": "gallery/grouped-significance-bar-scatter/code.R",
+   "meta": "gallery/grouped-significance-bar-scatter/meta.json"
+  },
+  {
+   "name": "paired-significance-bar-scatter",
+   "order": 111,
+   "packages": [
+    "ggplot2",
+    "ggpubr",
+    "ggsignif"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_bar",
+    "geom_line",
+    "geom_point",
+    "geom_signif",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "group3",
+       "paired",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "group",
+       "other",
+       "value"
+      ],
+      "rows": 56,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/paired-significance-bar-scatter"
+   },
+   "path": "gallery/paired-significance-bar-scatter",
+   "code": "gallery/paired-significance-bar-scatter/code.R",
+   "meta": "gallery/paired-significance-bar-scatter/meta.json"
+  },
+  {
+   "name": "bar-scatter-line",
+   "order": 112,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggsignif",
+    "reshape2",
+    "tidyr"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_errorbar",
+    "geom_jitter",
+    "geom_line",
+    "geom_point",
+    "geom_signif"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/bar-scatter-line"
+   },
+   "path": "gallery/bar-scatter-line",
+   "code": "gallery/bar-scatter-line/code.R",
+   "meta": "gallery/bar-scatter-line/meta.json"
+  },
+  {
+   "name": "broken-axis-significance-bar-scatter",
+   "order": 113,
+   "packages": [
+    "ggbreak",
+    "ggplot2",
+    "ggpubr",
+    "ggsignif"
+   ],
+   "graphics": [
+    "facet_wrap",
+    "geom_bar",
+    "geom_jitter",
+    "geom_signif",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot01.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "group",
+       "sample",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "value"
+      ],
+      "rows": 40,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/broken-axis-significance-bar-scatter"
+   },
+   "path": "gallery/broken-axis-significance-bar-scatter",
+   "code": "gallery/broken-axis-significance-bar-scatter/code.R",
+   "meta": "gallery/broken-axis-significance-bar-scatter/meta.json"
+  },
+  {
+   "name": "basic-stacked-barplot",
+   "order": 114,
+   "packages": [
+    "ggalluvial",
+    "ggplot2",
+    "ggprism",
+    "reshape"
+   ],
+   "graphics": [
+    "geom_alluvium",
+    "geom_flow",
+    "geom_stratum",
+    "plot_grid"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot01.pdf"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-stacked-barplot"
+   },
+   "path": "gallery/basic-stacked-barplot",
+   "code": "gallery/basic-stacked-barplot/code.R",
+   "meta": "gallery/basic-stacked-barplot/meta.json"
+  },
+  {
+   "name": "nested-faceted-stacked-barplot",
+   "order": 115,
+   "packages": [
+    "dplyr",
+    "ggalluvial",
+    "ggh4x",
+    "ggplot2",
+    "reshape"
+   ],
+   "graphics": [
+    "facet_grid",
+    "facet_nested",
+    "geom_alluvium",
+    "geom_stratum"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png",
+    "Rplot02.pdf",
+    "Rplot02.png",
+    "Rplot03.pdf",
+    "Rplot03.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "group3",
+       "time",
+       "SpeciesA",
+       "SpeciesB",
+       "SpeciesC",
+       "SpeciesD",
+       "SpeciesE"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "group",
+       "other",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group"
+      ],
+      "rows": 48,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/nested-faceted-stacked-barplot"
+   },
+   "path": "gallery/nested-faceted-stacked-barplot",
+   "code": "gallery/nested-faceted-stacked-barplot/code.R",
+   "meta": "gallery/nested-faceted-stacked-barplot/meta.json"
+  },
+  {
+   "name": "annotated-sankey",
+   "order": 116,
+   "packages": [
+    "ggalluvial",
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_flow",
+    "geom_stratum",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "test.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "A",
+       "B",
+       "C"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "other"
+      ],
+      "rows": 61,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/annotated-sankey"
+   },
+   "path": "gallery/annotated-sankey",
+   "code": "gallery/annotated-sankey/code.R",
+   "meta": "gallery/annotated-sankey/meta.json"
+  },
+  {
+   "name": "lollipop-dumbbell",
+   "order": 117,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "geom_hline",
+    "geom_point",
+    "geom_segment",
+    "grid.raster",
+    "plot_grid"
+   ],
+   "inputs": [
+    "data.csv",
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot01.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "value1",
+       "value2"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value"
+      ],
+      "rows": 21,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.csv",
+     "data.txt"
+    ],
+    "base": "gallery/lollipop-dumbbell"
+   },
+   "path": "gallery/lollipop-dumbbell",
+   "code": "gallery/lollipop-dumbbell/code.R",
+   "meta": "gallery/lollipop-dumbbell/meta.json"
+  },
+  {
+   "name": "basic-bubble",
+   "order": 118,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "geom_point",
+    "grid.raster"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.png",
+    "Rplot04.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "roles": [
+       "value",
+       "value",
+       "other",
+       "value"
+      ],
+      "rows": 19,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/basic-bubble"
+   },
+   "path": "gallery/basic-bubble",
+   "code": "gallery/basic-bubble/code.R",
+   "meta": "gallery/basic-bubble/meta.json"
+  },
+  {
+   "name": "marginal-grouped-bubble",
+   "order": 119,
+   "packages": [
+    "aplot",
+    "ggplot2",
+    "reshape2",
+    "stringr"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_point",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot2.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "A_1",
+       "A_2",
+       "A_3",
+       "B_1",
+       "B_2",
+       "B_3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 5,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/marginal-grouped-bubble"
+   },
+   "path": "gallery/marginal-grouped-bubble",
+   "code": "gallery/marginal-grouped-bubble/code.R",
+   "meta": "gallery/marginal-grouped-bubble/meta.json"
+  },
+  {
+   "name": "paired-annotated-bubble",
+   "order": 120,
+   "packages": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_segment",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx",
+    "data_line.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt",
+     "data_line.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 400,
+      "cols": 4
+     },
+     {
+      "file": "data_line.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "group1",
+       "x1",
+       "y1",
+       "group2",
+       "x2",
+       "y2"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "value",
+       "group",
+       "value",
+       "value"
+      ],
+      "rows": 88,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx",
+     "data_line.txt"
+    ],
+    "base": "gallery/paired-annotated-bubble"
+   },
+   "path": "gallery/paired-annotated-bubble",
+   "code": "gallery/paired-annotated-bubble/code.R",
+   "meta": "gallery/paired-annotated-bubble/meta.json"
+  },
+  {
+   "name": "pie-overlay-bubble",
+   "order": 121,
+   "packages": [
+    "ggplot2",
+    "reshape2",
+    "scatterpie"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_scatterpie",
+    "geom_scatterpie_legend"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "X",
+       "Y",
+       "X2",
+       "Y2",
+       "SpeciesA",
+       "SpeciesB",
+       "SpeciesC",
+       "SpeciesD",
+       "SpeciesE",
+       "SpeciesF",
+       "n BGCs"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "value",
+       "value",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 11
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/pie-overlay-bubble"
+   },
+   "path": "gallery/pie-overlay-bubble",
+   "code": "gallery/pie-overlay-bubble/code.R",
+   "meta": "gallery/pie-overlay-bubble/meta.json"
+  },
+  {
+   "name": "basic-balloon",
+   "order": 122,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpubr",
+    "grid",
+    "reshape2",
+    "scales"
+   ],
+   "graphics": [
+    "geom_point",
+    "ggballoonplot",
+    "grid.major",
+    "grid.raster"
+   ],
+   "inputs": [
+    "Genus.txt"
+   ],
+   "outputs": [
+    "Rplot01.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "Genus.txt"
+    ],
+    "detail": [
+     {
+      "file": "Genus.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "taxonomy",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "H",
+       "I",
+       "J",
+       "K"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 9,
+      "cols": 12
+     }
+    ],
+    "shipped": [
+     "Genus.txt"
+    ],
+    "base": "gallery/basic-balloon"
+   },
+   "path": "gallery/basic-balloon",
+   "code": "gallery/basic-balloon/code.R",
+   "meta": "gallery/basic-balloon/meta.json"
+  },
+  {
+   "name": "basic-waterfall",
+   "order": 123,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggthemes",
+    "grid",
+    "scales",
+    "waterfalls"
+   ],
+   "graphics": [
+    "grid.raster"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-waterfall"
+   },
+   "path": "gallery/basic-waterfall",
+   "code": "gallery/basic-waterfall/code.R",
+   "meta": "gallery/basic-waterfall/meta.json"
+  },
+  {
+   "name": "annotated-volcano",
+   "order": 124,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggrepel",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "geom_hline",
+    "geom_point",
+    "geom_text_repel",
+    "geom_vline",
+    "grid.raster"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "gene",
+       "log2FoldChange",
+       "pvalue"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value"
+      ],
+      "rows": 11765,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/annotated-volcano"
+   },
+   "path": "gallery/annotated-volcano",
+   "code": "gallery/annotated-volcano/code.R",
+   "meta": "gallery/annotated-volcano/meta.json"
+  },
+  {
+   "name": "basic-dot-errorbar",
+   "order": 125,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "facet_wrap",
+    "geom_errorbar",
+    "geom_point"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 3,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx",
+     "data2.txt"
+    ],
+    "base": "gallery/basic-dot-errorbar"
+   },
+   "path": "gallery/basic-dot-errorbar",
+   "code": "gallery/basic-dot-errorbar/code.R",
+   "meta": "gallery/basic-dot-errorbar/meta.json"
+  },
+  {
+   "name": "annotated-heatmap-barplot",
+   "order": 126,
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "facet_grid",
+    "geom_col",
+    "geom_point",
+    "geom_rect",
+    "geom_text"
+   ],
+   "inputs": [
+    "data1.txt",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot01.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data1.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "Overall transm.",
+       "CosteaPl_2017_DEU",
+       "BritolL_2016",
+       "Guinea-Bissau",
+       "PasolliE_2018_MDG",
+       "PehrssonE_2016_PER",
+       "PehrssonE_2016_SLV",
+       "Ghana",
+       "Tanzania"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 4,
+      "cols": 10
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "value"
+      ],
+      "rows": 4,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "base": "gallery/annotated-heatmap-barplot"
+   },
+   "path": "gallery/annotated-heatmap-barplot",
+   "code": "gallery/annotated-heatmap-barplot/code.R",
+   "meta": "gallery/annotated-heatmap-barplot/meta.json"
+  },
+  {
+   "name": "heatmap-stacked-barplot",
+   "order": 127,
+   "packages": [
+    "aplot",
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_text",
+    "geom_tile"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "species",
+       "group",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 20,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/heatmap-stacked-barplot"
+   },
+   "path": "gallery/heatmap-stacked-barplot",
+   "code": "gallery/heatmap-stacked-barplot/code.R",
+   "meta": "gallery/heatmap-stacked-barplot/meta.json"
+  },
+  {
+   "name": "heatmap-importance-barplot",
+   "order": 128,
+   "packages": [
+    "Hmisc",
+    "aplot",
+    "caret",
+    "ggplot2",
+    "randomForest",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_point",
+    "geom_tile"
+   ],
+   "inputs": [
+    "Explained variation(%).txt",
+    "Importance(%).CSV",
+    "data.xlsx",
+    "env.txt",
+    "otu.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "otu.txt",
+     "env.txt"
+    ],
+    "detail": [
+     {
+      "file": "otu.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "OTU_id",
+       "A_1",
+       "A_2",
+       "A_3",
+       "A_4",
+       "A_5",
+       "A_6",
+       "A_7",
+       "A_8",
+       "A_9",
+       "A_10",
+       "A_11",
+       "A_12",
+       "A_13",
+       "A_14",
+       "A_15",
+       "B_1",
+       "B_2",
+       "B_3",
+       "B_4",
+       "B_5",
+       "B_6",
+       "B_7",
+       "B_8",
+       "B_9",
+       "B_10",
+       "B_11",
+       "B_12",
+       "B_13",
+       "B_14",
+       "B_15",
+       "C_1",
+       "C_2",
+       "C_3",
+       "C_4",
+       "C_5",
+       "C_6",
+       "C_7",
+       "C_8",
+       "C_9",
+       "C_10",
+       "C_11",
+       "C_12",
+       "C_13",
+       "C_14",
+       "C_15"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 46
+     },
+     {
+      "file": "env.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Samples",
+       "pH",
+       "N_P",
+       "C_N",
+       "AK",
+       "AP",
+       "AN",
+       "TK",
+       "TP",
+       "TN",
+       "SOM"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 45,
+      "cols": 11
+     }
+    ],
+    "shipped": [
+     "Explained variation(%).txt",
+     "Importance(%).CSV",
+     "data.xlsx",
+     "env.txt",
+     "otu.txt"
+    ],
+    "base": "gallery/heatmap-importance-barplot"
+   },
+   "path": "gallery/heatmap-importance-barplot",
+   "code": "gallery/heatmap-importance-barplot/code.R",
+   "meta": "gallery/heatmap-importance-barplot/meta.json"
+  },
+  {
+   "name": "basic-annotated-heatmap",
+   "order": 129,
+   "packages": [
+    "pheatmap"
+   ],
+   "graphics": [
+    "heatmap",
+    "pheatmap"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "heatmap.pdf",
+    "heatmap.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "gene",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F",
+       "G",
+       "H",
+       "I",
+       "J",
+       "K",
+       "L",
+       "M"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 71,
+      "cols": 21
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/basic-annotated-heatmap"
+   },
+   "path": "gallery/basic-annotated-heatmap",
+   "code": "gallery/basic-annotated-heatmap/code.R",
+   "meta": "gallery/basic-annotated-heatmap/meta.json"
+  },
+  {
+   "name": "ring-barplot-significance",
+   "order": 130,
+   "packages": [
+    "dplyr",
+    "ggplot2"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_col",
+    "geom_errorbar",
+    "geom_linerange",
+    "geom_rect",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot01.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group1",
+       "group2",
+       "mean",
+       "sd",
+       "sig"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "value",
+       "value",
+       "other"
+      ],
+      "rows": 40,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/ring-barplot-significance"
+   },
+   "path": "gallery/ring-barplot-significance",
+   "code": "gallery/ring-barplot-significance/code.R",
+   "meta": "gallery/ring-barplot-significance/meta.json"
+  },
+  {
+   "name": "ring-barplot-stacked",
+   "order": 131,
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "plyr",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png",
+    "Rplot02.pdf",
+    "Rplot02.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "value1",
+       "value2",
+       "value3",
+       "value4",
+       "value5"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 9,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "data.txt"
+    ],
+    "base": "gallery/ring-barplot-stacked"
+   },
+   "path": "gallery/ring-barplot-stacked",
+   "code": "gallery/ring-barplot-stacked/code.R",
+   "meta": "gallery/ring-barplot-stacked/meta.json"
+  },
+  {
+   "name": "ring-heatmap",
+   "order": 132,
+   "packages": [
+    "ComplexHeatmap",
+    "circlize"
+   ],
+   "graphics": [
+    "Heatmap",
+    "circos.clear",
+    "circos.heatmap",
+    "circos.par",
+    "circos.text",
+    "circos.track",
+    "grid.draw"
+   ],
+   "inputs": [
+    "example.txt"
+   ],
+   "outputs": [],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "example.txt"
+    ],
+    "detail": [
+     {
+      "file": "example.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "ID",
+       "TH",
+       "TL",
+       "TM",
+       "DH",
+       "DL",
+       "DM",
+       "CH",
+       "CL",
+       "CM"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 106,
+      "cols": 10
+     }
+    ],
+    "shipped": [
+     "example.txt"
+    ],
+    "base": "gallery/ring-heatmap"
+   },
+   "path": "gallery/ring-heatmap",
+   "code": "gallery/ring-heatmap/code.R",
+   "meta": "gallery/ring-heatmap/meta.json"
+  },
+  {
+   "name": "basic-ring-barplot",
+   "order": 133,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggthemes",
+    "grid",
+    "reshape2",
+    "scales",
+    "tidyverse"
+   ],
+   "graphics": [
+    "barplot",
+    "geom_bar",
+    "geom_segment",
+    "geom_text",
+    "grid.major",
+    "grid.raster"
+   ],
+   "inputs": [
+    "data.txt",
+    "data1.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "group",
+       "T_1",
+       "T_2",
+       "T_3",
+       "T_4",
+       "F_1",
+       "F_2",
+       "F_3",
+       "F_4",
+       "H_1",
+       "H_2",
+       "H_3",
+       "H_4"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 6,
+      "cols": 13
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data1.txt"
+    ],
+    "base": "gallery/basic-ring-barplot"
+   },
+   "path": "gallery/basic-ring-barplot",
+   "code": "gallery/basic-ring-barplot/code.R",
+   "meta": "gallery/basic-ring-barplot/meta.json"
+  },
+  {
+   "name": "basic-rose-chart",
+   "order": 133,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggthemes",
+    "grid",
+    "reshape2",
+    "scales",
+    "tidyverse"
+   ],
+   "graphics": [
+    "barplot",
+    "geom_bar",
+    "geom_segment",
+    "geom_text",
+    "grid.major",
+    "grid.raster"
+   ],
+   "inputs": [
+    "data.txt",
+    "data1.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data1.txt"
+    ],
+    "detail": [
+     {
+      "file": "data1.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "value",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "value",
+       "group"
+      ],
+      "rows": 7,
+      "cols": 3
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data1.txt"
+    ],
+    "base": "gallery/basic-rose-chart"
+   },
+   "path": "gallery/basic-rose-chart",
+   "code": "gallery/basic-rose-chart/code.R",
+   "meta": "gallery/basic-rose-chart/meta.json"
+  },
+  {
+   "name": "ring-stacked-barplot",
+   "order": 134,
+   "packages": [
+    "ggplot2",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_hline",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "group2",
+       "group3",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "group",
+       "group",
+       "value"
+      ],
+      "rows": 208,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/ring-stacked-barplot"
+   },
+   "path": "gallery/ring-stacked-barplot",
+   "code": "gallery/ring-stacked-barplot/code.R",
+   "meta": "gallery/ring-stacked-barplot/meta.json"
+  },
+  {
+   "name": "grouped-significance-boxplot",
+   "order": 135,
+   "packages": [
+    "Rmisc",
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "annotate",
+    "facet_grid",
+    "geom_boxplot",
+    "geom_errorbar",
+    "geom_hline",
+    "geom_point",
+    "geom_segment",
+    "stat_boxplot"
+   ],
+   "inputs": [
+    "data1.txt",
+    "data2.txt"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "detail": [
+     {
+      "file": "data1.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 22,
+      "cols": 8
+     },
+     {
+      "file": "data2.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "Control1",
+       "Control2",
+       "Control3",
+       "Warming1",
+       "Warming2",
+       "Warming3"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 22,
+      "cols": 7
+     }
+    ],
+    "shipped": [
+     "data1.txt",
+     "data2.txt"
+    ],
+    "base": "gallery/grouped-significance-boxplot"
+   },
+   "path": "gallery/grouped-significance-boxplot",
+   "code": "gallery/grouped-significance-boxplot/code.R",
+   "meta": "gallery/grouped-significance-boxplot/meta.json"
+  },
+  {
+   "name": "within-group-trend-boxplot",
+   "order": 136,
+   "packages": [
+    "ggplot2",
+    "ggpmisc",
+    "reshape2"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_boxplot",
+    "geom_jitter",
+    "geom_segment",
+    "geom_smooth",
+    "geom_vline",
+    "stat_poly_eq"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "Period",
+       "ACE",
+       "Chao",
+       "Shannon",
+       "Simpson"
+      ],
+      "roles": [
+       "group",
+       "other",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 50,
+      "cols": 6
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/within-group-trend-boxplot"
+   },
+   "path": "gallery/within-group-trend-boxplot",
+   "code": "gallery/within-group-trend-boxplot/code.R",
+   "meta": "gallery/within-group-trend-boxplot/meta.json"
+  },
+  {
+   "name": "basic-linear-correlation",
+   "order": 137,
+   "packages": [
+    "ggplot2",
+    "ggprism"
+   ],
+   "graphics": [
+    "geom_point",
+    "geom_smooth",
+    "geom_text"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot01.pdf"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-linear-correlation"
+   },
+   "path": "gallery/basic-linear-correlation",
+   "code": "gallery/basic-linear-correlation/code.R",
+   "meta": "gallery/basic-linear-correlation/meta.json"
+  },
+  {
+   "name": "absolute-stacked-barplot-ring",
+   "order": 138,
+   "packages": [
+    "formattable",
+    "ggplot2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_rect",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "long",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "long",
+      "columns": [
+       "sample",
+       "group",
+       "value",
+       "Special marking"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "value",
+       "value"
+      ],
+      "rows": 60,
+      "cols": 4
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/absolute-stacked-barplot-ring"
+   },
+   "path": "gallery/absolute-stacked-barplot-ring",
+   "code": "gallery/absolute-stacked-barplot-ring/code.R",
+   "meta": "gallery/absolute-stacked-barplot-ring/meta.json"
+  },
+  {
+   "name": "microbe-gene-correlation-network",
+   "order": 139,
+   "packages": [
+    "Hmisc",
+    "dplyr",
+    "igraph",
+    "psych",
+    "tidyr"
+   ],
+   "graphics": [],
+   "inputs": [
+    "Genus.txt",
+    "cor_p.csv",
+    "cor_r.csv",
+    "data.xlsx",
+    "gene.txt",
+    "group.txt",
+    "net.graphml"
+   ],
+   "outputs": [
+    "net-封面.png",
+    "net.pdf",
+    "net.png",
+    "net_连接线弯曲.pdf",
+    "net_连接线弯曲.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "matrix",
+    "files": [
+     "Genus.txt",
+     "gene.txt",
+     "group.txt"
+    ],
+    "detail": [
+     {
+      "file": "Genus.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "Genus",
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6",
+       "S7",
+       "S8"
+      ],
+      "roles": [
+       "feature",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 11,
+      "cols": 9
+     },
+     {
+      "file": "gene.txt",
+      "status": "ok",
+      "shape": "matrix",
+      "columns": [
+       "sample",
+       "gene1",
+       "gene2",
+       "gene3",
+       "gene4",
+       "gene5",
+       "gene6",
+       "gene7",
+       "gene8",
+       "gene9",
+       "gene10",
+       "gene11",
+       "gene12"
+      ],
+      "roles": [
+       "feature",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group",
+       "group"
+      ],
+      "rows": 8,
+      "cols": 13
+     },
+     {
+      "file": "group.txt",
+      "status": "ok",
+      "shape": "two-column",
+      "columns": [
+       "name",
+       "group"
+      ],
+      "roles": [
+       "group",
+       "group"
+      ],
+      "rows": 23,
+      "cols": 2
+     }
+    ],
+    "shipped": [
+     "Genus.txt",
+     "cor_p.csv",
+     "cor_r.csv",
+     "data.xlsx",
+     "gene.txt",
+     "group.txt",
+     "net.graphml"
+    ],
+    "base": "gallery/microbe-gene-correlation-network"
+   },
+   "path": "gallery/microbe-gene-correlation-network",
+   "code": "gallery/microbe-gene-correlation-network/code.R",
+   "meta": "gallery/microbe-gene-correlation-network/meta.json"
+  },
+  {
+   "name": "basic-flower-petal",
+   "order": 140,
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "grid",
+    "scales",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_area",
+    "geom_col",
+    "geom_text",
+    "grid.raster"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png",
+    "Rplot01.png",
+    "Rplot02.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-flower-petal"
+   },
+   "path": "gallery/basic-flower-petal",
+   "code": "gallery/basic-flower-petal/code.R",
+   "meta": "gallery/basic-flower-petal/meta.json"
+  },
+  {
+   "name": "basic-butterfly-barplot",
+   "order": 141,
+   "packages": [
+    "aplot",
+    "ggplot2",
+    "reshape2"
+   ],
+   "graphics": [
+    "geom_col",
+    "geom_text"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "Rplot01.pdf",
+    "Rplot01.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "group",
+       "Fill",
+       "value1",
+       "value2",
+       "value3",
+       "value4",
+       "value5"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "value",
+       "value",
+       "value",
+       "value",
+       "value"
+      ],
+      "rows": 18,
+      "cols": 8
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/basic-butterfly-barplot"
+   },
+   "path": "gallery/basic-butterfly-barplot",
+   "code": "gallery/basic-butterfly-barplot/code.R",
+   "meta": "gallery/basic-butterfly-barplot/meta.json"
+  },
+  {
+   "name": "basic-parliament",
+   "order": 142,
+   "packages": [
+    "ggparliament",
+    "tidyverse"
+   ],
+   "graphics": [
+    "geom_highlight_government",
+    "geom_parliament_bar",
+    "geom_parliament_seats"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot02.pdf"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-parliament"
+   },
+   "path": "gallery/basic-parliament",
+   "code": "gallery/basic-parliament/code.R",
+   "meta": "gallery/basic-parliament/meta.json"
+  },
+  {
+   "name": "basic-wordcloud",
+   "order": 143,
+   "packages": [
+    "wordcloud2"
+   ],
+   "graphics": [],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png",
+    "Rplot01.png",
+    "Rplot05.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-wordcloud"
+   },
+   "path": "gallery/basic-wordcloud",
+   "code": "gallery/basic-wordcloud/code.R",
+   "meta": "gallery/basic-wordcloud/meta.json"
+  },
+  {
+   "name": "pod-plot-significance",
+   "order": 144,
+   "packages": [
+    "dplyr",
+    "gghalves",
+    "ggplot2",
+    "patchwork"
+   ],
+   "graphics": [
+    "annotate",
+    "geom_half_violin",
+    "stat_summary"
+   ],
+   "inputs": [
+    "data.txt",
+    "data.xlsx"
+   ],
+   "outputs": [
+    "Rplot.pdf",
+    "Rplot.png",
+    "groupA.pdf",
+    "groupA.png",
+    "groupB.pdf",
+    "groupB.png"
+   ],
+   "readers": [
+    "read.table"
+   ],
+   "data_contract": {
+    "shape": "table",
+    "files": [
+     "data.txt"
+    ],
+    "detail": [
+     {
+      "file": "data.txt",
+      "status": "ok",
+      "shape": "table",
+      "columns": [
+       "sample",
+       "Group",
+       "Period",
+       "G",
+       "value"
+      ],
+      "roles": [
+       "group",
+       "group",
+       "other",
+       "other",
+       "value"
+      ],
+      "rows": 200,
+      "cols": 5
+     }
+    ],
+    "shipped": [
+     "data.txt",
+     "data.xlsx"
+    ],
+    "base": "gallery/pod-plot-significance"
+   },
+   "path": "gallery/pod-plot-significance",
+   "code": "gallery/pod-plot-significance/code.R",
+   "meta": "gallery/pod-plot-significance/meta.json"
+  },
+  {
+   "name": "faceted-radar",
+   "order": 145,
+   "packages": [
+    "RColorBrewer",
+    "fmsb",
+    "grid",
+    "scales"
+   ],
+   "graphics": [
+    "grid.raster",
+    "radarchart"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot03.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/faceted-radar"
+   },
+   "path": "gallery/faceted-radar",
+   "code": "gallery/faceted-radar/code.R",
+   "meta": "gallery/faceted-radar/meta.json"
+  },
+  {
+   "name": "basic-pie-ggplot2",
+   "order": 146,
+   "packages": [
+    "ggplot2",
+    "ggpubr",
+    "ggstatsplot",
+    "plotrix"
+   ],
+   "graphics": [
+    "geom_bar",
+    "geom_text",
+    "pie"
+   ],
+   "inputs": [],
+   "outputs": [
+    "Rplot.png",
+    "Rplot01.png",
+    "Rplot02.png",
+    "Rplot03.png",
+    "Rplot04.png"
+   ],
+   "readers": [],
+   "data_contract": {
+    "shape": "builtin",
+    "files": [],
+    "detail": [],
+    "shipped": [],
+    "base": "gallery/basic-pie-ggplot2"
+   },
+   "path": "gallery/basic-pie-ggplot2",
+   "code": "gallery/basic-pie-ggplot2/code.R",
+   "meta": "gallery/basic-pie-ggplot2/meta.json"
+  }
+ ]
+}

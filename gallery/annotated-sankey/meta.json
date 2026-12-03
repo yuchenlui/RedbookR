@@ -1,0 +1,55 @@
+{
+ "name": "annotated-sankey",
+ "order": 116,
+ "packages": [
+  "ggalluvial",
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_flow",
+  "geom_stratum",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "test.pdf",
+  "preview.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "A",
+     "B",
+     "C"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "other"
+    ],
+    "rows": 61,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/annotated-sankey"
+ },
+ "path": "gallery/annotated-sankey",
+ "code": "gallery/annotated-sankey/code.R",
+ "meta": "gallery/annotated-sankey/meta.json"
+}

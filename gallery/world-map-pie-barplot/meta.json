@@ -1,0 +1,93 @@
+{
+ "name": "world-map-pie-barplot",
+ "order": 53,
+ "packages": [
+  "ggplot2",
+  "reshape2",
+  "scatterpie"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_errorbar",
+  "geom_point",
+  "geom_polygon",
+  "geom_scatterpie",
+  "geom_scatterpie_legend"
+ ],
+ "inputs": [
+  "Species.txt",
+  "site.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "site.txt",
+   "Species.txt"
+  ],
+  "detail": [
+   {
+    "file": "site.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "lon",
+     "lat",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 64,
+    "cols": 3
+   },
+   {
+    "file": "Species.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "lon",
+     "lat",
+     "site",
+     "SpeciesA",
+     "SpeciesB",
+     "SpeciesC",
+     "SpeciesD",
+     "SpeciesE",
+     "Number of samples"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "other",
+     "group",
+     "group",
+     "group",
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 6,
+    "cols": 9
+   }
+  ],
+  "shipped": [
+   "Species.txt",
+   "site.txt"
+  ],
+  "base": "gallery/world-map-pie-barplot"
+ },
+ "path": "gallery/world-map-pie-barplot",
+ "code": "gallery/world-map-pie-barplot/code.R",
+ "meta": "gallery/world-map-pie-barplot/meta.json"
+}

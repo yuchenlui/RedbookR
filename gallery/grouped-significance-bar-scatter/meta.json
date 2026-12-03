@@ -1,0 +1,111 @@
+{
+ "name": "grouped-significance-bar-scatter",
+ "order": 110,
+ "packages": [
+  "ggplot2",
+  "ggprism",
+  "ggpubr",
+  "reshape2"
+ ],
+ "graphics": [
+  "annotate",
+  "facet_grid",
+  "geom_bar",
+  "geom_errorbar",
+  "geom_jitter",
+  "geom_point",
+  "geom_signif",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot02.pdf",
+  "Rplot02.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt",
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "T_1",
+     "T_2",
+     "T_3",
+     "T_4",
+     "F_1",
+     "F_2",
+     "F_3",
+     "F_4",
+     "H_1",
+     "H_2",
+     "H_3",
+     "H_4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 6,
+    "cols": 13
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "T_1",
+     "T_2",
+     "T_3",
+     "T_4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 3,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx",
+   "data2.txt"
+  ],
+  "base": "gallery/grouped-significance-bar-scatter"
+ },
+ "path": "gallery/grouped-significance-bar-scatter",
+ "code": "gallery/grouped-significance-bar-scatter/code.R",
+ "meta": "gallery/grouped-significance-bar-scatter/meta.json"
+}

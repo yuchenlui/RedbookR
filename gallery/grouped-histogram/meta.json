@@ -1,0 +1,56 @@
+{
+ "name": "grouped-histogram",
+ "order": 62,
+ "packages": [
+  "ggplot2",
+  "ggpubr"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_bar",
+  "geom_hline",
+  "geom_point",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "group",
+     "sample",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "value"
+    ],
+    "rows": 27,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/grouped-histogram"
+ },
+ "path": "gallery/grouped-histogram",
+ "code": "gallery/grouped-histogram/code.R",
+ "meta": "gallery/grouped-histogram/meta.json"
+}

@@ -1,0 +1,77 @@
+{
+ "name": "basic-balloon",
+ "order": 122,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggpubr",
+  "grid",
+  "reshape2",
+  "scales"
+ ],
+ "graphics": [
+  "geom_point",
+  "ggballoonplot",
+  "grid.major",
+  "grid.raster"
+ ],
+ "inputs": [
+  "Genus.txt"
+ ],
+ "outputs": [
+  "Rplot01.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "Genus.txt"
+  ],
+  "detail": [
+   {
+    "file": "Genus.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "taxonomy",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G",
+     "H",
+     "I",
+     "J",
+     "K"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 9,
+    "cols": 12
+   }
+  ],
+  "shipped": [
+   "Genus.txt"
+  ],
+  "base": "gallery/basic-balloon"
+ },
+ "path": "gallery/basic-balloon",
+ "code": "gallery/basic-balloon/code.R",
+ "meta": "gallery/basic-balloon/meta.json"
+}

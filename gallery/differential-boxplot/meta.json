@@ -1,0 +1,53 @@
+{
+ "name": "differential-boxplot",
+ "order": 6,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [
+  "boxplot",
+  "ggboxplot",
+  "stat_compare_means"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "boxplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "ID",
+     "Type",
+     "SEMA3D"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 407,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/differential-boxplot"
+ },
+ "path": "gallery/differential-boxplot",
+ "code": "gallery/differential-boxplot/code.R",
+ "meta": "gallery/differential-boxplot/meta.json"
+}

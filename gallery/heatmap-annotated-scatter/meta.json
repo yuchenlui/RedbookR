@@ -1,0 +1,61 @@
+{
+ "name": "heatmap-annotated-scatter",
+ "order": 96,
+ "packages": [
+  "aplot",
+  "dplyr",
+  "ggplot2",
+  "reshape"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_tile"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "sample",
+     "value",
+     "group1",
+     "group2",
+     "group3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "group",
+     "group",
+     "group"
+    ],
+    "rows": 15,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/heatmap-annotated-scatter"
+ },
+ "path": "gallery/heatmap-annotated-scatter",
+ "code": "gallery/heatmap-annotated-scatter/code.R",
+ "meta": "gallery/heatmap-annotated-scatter/meta.json"
+}

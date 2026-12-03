@@ -1,0 +1,60 @@
+{
+ "name": "basic-volcano",
+ "order": 18,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_point"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "vol(1).pdf",
+  "vol.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "logFC",
+     "AveExpr",
+     "t",
+     "pvalue",
+     "fdr",
+     "B"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 7320,
+    "cols": 7
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-volcano"
+ },
+ "path": "gallery/basic-volcano",
+ "code": "gallery/basic-volcano/code.R",
+ "meta": "gallery/basic-volcano/meta.json"
+}

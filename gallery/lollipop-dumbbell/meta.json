@@ -1,0 +1,62 @@
+{
+ "name": "lollipop-dumbbell",
+ "order": 117,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggprism",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "geom_hline",
+  "geom_point",
+  "geom_segment",
+  "grid.raster",
+  "plot_grid"
+ ],
+ "inputs": [
+  "data.csv",
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot01.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "value1",
+     "value2"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value"
+    ],
+    "rows": 21,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.csv",
+   "data.txt"
+  ],
+  "base": "gallery/lollipop-dumbbell"
+ },
+ "path": "gallery/lollipop-dumbbell",
+ "code": "gallery/lollipop-dumbbell/code.R",
+ "meta": "gallery/lollipop-dumbbell/meta.json"
+}

@@ -1,0 +1,54 @@
+{
+ "name": "basic-ecdf",
+ "order": 43,
+ "packages": [
+  "ggplot2",
+  "tidyverse"
+ ],
+ "graphics": [
+  "stat_ecdf"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 500,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/basic-ecdf"
+ },
+ "path": "gallery/basic-ecdf",
+ "code": "gallery/basic-ecdf/code.R",
+ "meta": "gallery/basic-ecdf/meta.json"
+}

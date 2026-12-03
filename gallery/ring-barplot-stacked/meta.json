@@ -1,0 +1,68 @@
+{
+ "name": "ring-barplot-stacked",
+ "order": 131,
+ "packages": [
+  "dplyr",
+  "ggplot2",
+  "plyr",
+  "reshape2"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf",
+  "Rplot01.png",
+  "Rplot02.pdf",
+  "Rplot02.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group",
+     "value1",
+     "value2",
+     "value3",
+     "value4",
+     "value5"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 9,
+    "cols": 7
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/ring-barplot-stacked"
+ },
+ "path": "gallery/ring-barplot-stacked",
+ "code": "gallery/ring-barplot-stacked/code.R",
+ "meta": "gallery/ring-barplot-stacked/meta.json"
+}

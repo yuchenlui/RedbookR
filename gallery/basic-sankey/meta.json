@@ -1,0 +1,56 @@
+{
+ "name": "basic-sankey",
+ "order": 26,
+ "packages": [
+  "dplyr",
+  "ggalluvial",
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_flow",
+  "geom_stratum",
+  "geom_text"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "ggalluvial.pdf",
+  "preview.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "mRNA",
+     "lncRNA",
+     "Type"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "group"
+    ],
+    "rows": 53,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-sankey"
+ },
+ "path": "gallery/basic-sankey",
+ "code": "gallery/basic-sankey/code.R",
+ "meta": "gallery/basic-sankey/meta.json"
+}

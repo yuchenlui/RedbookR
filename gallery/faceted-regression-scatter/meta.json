@@ -1,0 +1,64 @@
+{
+ "name": "faceted-regression-scatter",
+ "order": 99,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggpmisc",
+  "ggpubr",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_point",
+  "geom_smooth",
+  "grid.raster",
+  "plot_grid",
+  "stat_cor",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "x",
+     "y",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 500,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/faceted-regression-scatter"
+ },
+ "path": "gallery/faceted-regression-scatter",
+ "code": "gallery/faceted-regression-scatter/code.R",
+ "meta": "gallery/faceted-regression-scatter/meta.json"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "basic-smooth-line",
+ "order": 80,
+ "packages": [
+  "RColorBrewer",
+  "ggalt",
+  "ggplot2",
+  "grid",
+  "patchwork",
+  "scales"
+ ],
+ "graphics": [
+  "geom_line",
+  "geom_point",
+  "geom_xspline",
+  "grid.raster"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.delim"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "",
+     "Compartment",
+     "Genus",
+     "RA"
+    ],
+    "roles": [
+     "value",
+     "other",
+     "other",
+     "value"
+    ],
+    "rows": 49,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/basic-smooth-line"
+ },
+ "path": "gallery/basic-smooth-line",
+ "code": "gallery/basic-smooth-line/code.R",
+ "meta": "gallery/basic-smooth-line/meta.json"
+}

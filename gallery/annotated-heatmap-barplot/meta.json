@@ -1,0 +1,89 @@
+{
+ "name": "annotated-heatmap-barplot",
+ "order": 126,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "facet_grid",
+  "geom_col",
+  "geom_point",
+  "geom_rect",
+  "geom_text"
+ ],
+ "inputs": [
+  "data1.txt",
+  "data2.txt"
+ ],
+ "outputs": [
+  "Rplot01.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "detail": [
+   {
+    "file": "data1.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "group",
+     "Overall transm.",
+     "CosteaPl_2017_DEU",
+     "BritolL_2016",
+     "Guinea-Bissau",
+     "PasolliE_2018_MDG",
+     "PehrssonE_2016_PER",
+     "PehrssonE_2016_SLV",
+     "Ghana",
+     "Tanzania"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 4,
+    "cols": 10
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 4,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "data1.txt",
+   "data2.txt"
+  ],
+  "base": "gallery/annotated-heatmap-barplot"
+ },
+ "path": "gallery/annotated-heatmap-barplot",
+ "code": "gallery/annotated-heatmap-barplot/code.R",
+ "meta": "gallery/annotated-heatmap-barplot/meta.json"
+}

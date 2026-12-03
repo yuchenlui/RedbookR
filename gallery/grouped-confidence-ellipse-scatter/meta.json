@@ -1,0 +1,60 @@
+{
+ "name": "grouped-confidence-ellipse-scatter",
+ "order": 89,
+ "packages": [
+  "dplyr",
+  "ggplot2",
+  "patchwork"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_segment",
+  "stat_ellipse"
+ ],
+ "inputs": [
+  "iris.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "iris.txt"
+  ],
+  "detail": [
+   {
+    "file": "iris.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "Sepal.Length",
+     "Sepal.Width",
+     "Petal.Length",
+     "Petal.Width",
+     "Species"
+    ],
+    "roles": [
+     "value",
+     "group",
+     "value",
+     "group",
+     "group"
+    ],
+    "rows": 150,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "iris.txt"
+  ],
+  "base": "gallery/grouped-confidence-ellipse-scatter"
+ },
+ "path": "gallery/grouped-confidence-ellipse-scatter",
+ "code": "gallery/grouped-confidence-ellipse-scatter/code.R",
+ "meta": "gallery/grouped-confidence-ellipse-scatter/meta.json"
+}

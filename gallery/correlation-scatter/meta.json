@@ -1,0 +1,78 @@
+{
+ "name": "correlation-scatter",
+ "order": 21,
+ "packages": [
+  "ggExtra",
+  "ggplot2",
+  "ggpubr"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_smooth",
+  "stat_cor"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "cor.density.pdf",
+  "cor.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "ID",
+     "TCGA-HU-A4GH-11A-11R-A36D-31",
+     "TCGA-BR-6454-11A-01R-1802-13",
+     "TCGA-CG-5730-11A-01R-1602-13",
+     "TCGA-HU-A4GN-11A-12R-A251-31",
+     "TCGA-HU-A4GY-11A-11R-A36D-31",
+     "TCGA-HU-A4GP-11A-21R-A251-31",
+     "TCGA-BR-6802-11A-01R-1884-13",
+     "TCGA-HU-A4GC-11A-11R-A251-31",
+     "TCGA-BR-7717-11A-01R-2055-13",
+     "TCGA-BR-7704-11A-01R-2055-13",
+     "TCGA-BR-7851-11A-01R-2203-13",
+     "TCGA-CG-5728-11A-01R-1602-13",
+     "TCGA-HU-A4HB-11A-11R-A251-31"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 2,
+    "cols": 408
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/correlation-scatter"
+ },
+ "path": "gallery/correlation-scatter",
+ "code": "gallery/correlation-scatter/code.R",
+ "meta": "gallery/correlation-scatter/meta.json"
+}

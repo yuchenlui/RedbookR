@@ -1,0 +1,81 @@
+{
+ "name": "annotated-venn",
+ "order": 44,
+ "packages": [
+  "RColorBrewer",
+  "VennDiagram",
+  "ggplot2",
+  "ggprism",
+  "venn"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_text",
+  "venn"
+ ],
+ "inputs": [
+  "df_Venn.txt",
+  "otu.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot01.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "otu.txt"
+  ],
+  "detail": [
+   {
+    "file": "otu.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "OTUID",
+     "A1",
+     "A2",
+     "A3",
+     "B1",
+     "B2",
+     "B3",
+     "C1",
+     "C2",
+     "C3",
+     "D1",
+     "D2",
+     "D3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 3009,
+    "cols": 13
+   }
+  ],
+  "shipped": [
+   "df_Venn.txt",
+   "otu.txt"
+  ],
+  "base": "gallery/annotated-venn"
+ },
+ "path": "gallery/annotated-venn",
+ "code": "gallery/annotated-venn/code.R",
+ "meta": "gallery/annotated-venn/meta.json"
+}

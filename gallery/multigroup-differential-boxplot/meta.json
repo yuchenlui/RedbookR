@@ -1,0 +1,53 @@
+{
+ "name": "multigroup-differential-boxplot",
+ "order": 8,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [
+  "boxplot",
+  "ggboxplot",
+  "stat_compare_means"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "boxplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "id",
+     "Stage",
+     "SEMA3A"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 352,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/multigroup-differential-boxplot"
+ },
+ "path": "gallery/multigroup-differential-boxplot",
+ "code": "gallery/multigroup-differential-boxplot/code.R",
+ "meta": "gallery/multigroup-differential-boxplot/meta.json"
+}

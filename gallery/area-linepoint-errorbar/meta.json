@@ -1,0 +1,56 @@
+{
+ "name": "area-linepoint-errorbar",
+ "order": 95,
+ "packages": [
+  "aplot",
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_area",
+  "geom_errorbar",
+  "geom_hline",
+  "geom_line",
+  "geom_point"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 45,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/area-linepoint-errorbar"
+ },
+ "path": "gallery/area-linepoint-errorbar",
+ "code": "gallery/area-linepoint-errorbar/code.R",
+ "meta": "gallery/area-linepoint-errorbar/meta.json"
+}

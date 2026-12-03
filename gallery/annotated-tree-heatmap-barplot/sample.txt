@@ -1,0 +1,57 @@
+sample	group	Diet	1	2	3	4	5	6	7	8	Habitat	Captive-wild	Sample type
+A_1	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+A_2	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+A_3	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+A_4	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+B_1	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+B_2	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+B_3	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+B_4	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+C_1	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+C_2	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+C_3	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+C_4	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+D_1	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+D_2	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+D_3	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+D_4	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+E_1	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+E_2	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+E_3	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+E_4	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+F_1	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+F_2	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+F_3	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+F_4	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+G_1	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+G_2	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+G_3	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+G_4	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+A_5	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+A_6	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+A_7	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+A_8	A	Herbivore	0	0.25	0	0.5	0	0.25	1	0	Aquatic	Captive	Feces
+B_5	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+B_6	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+B_7	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+B_8	B	Carnivore	0.5	0	0	1	0	0.25	0	0	Anthropogenic	Human	Feces
+C_5	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+C_6	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+C_7	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+C_8	C	Carnivore	1	0.5	1	0.5	1	1	1	1	Terrestrial	Wild	Feces
+D_5	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+D_6	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+D_7	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+D_8	D	Omnivore	0	1	0	1	0	1	0	1	Terrestrial (cultivated)	Captive	Feces
+E_5	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+E_6	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+E_7	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+E_8	E	Carnivore	0.25	0	0	1	0.5	0	1	0.5	Terrestrial (cultivated)	Wild	Gut
+F_5	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+F_6	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+F_7	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+F_8	F	Omnivore	0	1	1	0.5	0	1	0	0.25	Anthropogenic	Wild	Gut
+G_5	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+G_6	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+G_7	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut
+G_8	G	Herbivore	0	0	0	1	1	0	0	1	Terrestrial	Human	Gut

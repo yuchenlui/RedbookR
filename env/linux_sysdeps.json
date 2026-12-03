@@ -1,0 +1,54 @@
+{
+  "generated": "2026-10-16 20:39:18",
+  "note": "Which R packages need OS libraries on Linux, and which are pure R.",
+  "hard": [
+    {
+      "package": "igraph",
+      "tier": "common",
+      "sysreq": "gmp (optional), libxml2 (optional), glpk (>= 4.57, optional)",
+      "libs": [
+        "libxml2",
+        "glpk",
+        "gmp"
+      ]
+    },
+    {
+      "package": "GGally",
+      "tier": "common",
+      "sysreq": "openssl",
+      "libs": [
+        "openssl"
+      ]
+    },
+    {
+      "package": "sf",
+      "tier": "rare",
+      "sysreq": "GDAL (>= 2.0.1), GEOS (>= 3.4.0), PROJ (>= 4.8.0), sqlite3",
+      "libs": [
+        "gdal",
+        "geos",
+        "proj"
+      ]
+    }
+  ],
+  "soft": [
+    {
+      "package": "tidyr",
+      "tier": "common",
+      "sysreq": "C++11"
+    },
+    {
+      "package": "ggExtra",
+      "tier": "common",
+      "sysreq": "pandoc with https support"
+    }
+  ],
+  "pure": ["ggplot2", "reshape2", "ggpubr", "dplyr", "RColorBrewer", "scales", "ggprism", "tidyverse", "patchwork", "aplot", "ggpmisc", "ggsignif", "gghalves", "ggtree", "circlize", "ggalluvial", "ggthemes", "pheatmap", "plyr", "reshape", "survival", "survminer", "vegan", "agricolae", "ape", "ggalt", "ggforce", "psych", "rstatix", "ComplexHeatmap", "GOplot", "Hmisc", "VennDiagram", "clusterProfiler", "corrplot", "cowplot", "enrichplot", "fmsb", "formattable", "ggnewscale", "ggrepel", "ggridges", "ggtreeExtra", "gridExtra", "org.Hs.eg.db", "pROC", "palmerpenguins", "plotrix", "scatterpie", "stringr", "Biostrings", "CMplot", "MicrobiotaProcess", "Rmisc", "UpSetR", "caret", "eulerr", "geomtextpath", "ggbreak", "ggbump", "ggcor", "ggdist", "ggh4x", "ggmsa", "ggparliament", "ggpattern", "ggpointdensity", "ggseqlogo", "ggspatial", "ggstar", "ggstatsplot", "ggtern", "ggvenn", "moonBook", "packcircles", "pals", "phyloseq", "qqman", "randomForest", "rms", "scagnostics", "scatterplot3d", "venn", "vioplot", "viridis", "waterfalls", "webr", "wordcloud2"],
+  "apt_packages": ["libgdal-dev", "libgeos-dev", "libglpk-dev", "libgmp-dev", "libproj-dev", "libssl-dev", "libxml2-dev"],
+  "counts": {
+    "total": 93,
+    "hard": 3,
+    "soft": 2,
+    "pure": 88
+  }
+}

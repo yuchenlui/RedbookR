@@ -1,0 +1,25 @@
+{
+ "name": "basic-wordcloud",
+ "order": 143,
+ "packages": [
+  "wordcloud2"
+ ],
+ "graphics": [],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png",
+  "Rplot01.png",
+  "Rplot05.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-wordcloud"
+ },
+ "path": "gallery/basic-wordcloud",
+ "code": "gallery/basic-wordcloud/code.R",
+ "meta": "gallery/basic-wordcloud/meta.json"
+}

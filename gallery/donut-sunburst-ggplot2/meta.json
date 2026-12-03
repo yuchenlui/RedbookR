@@ -1,0 +1,61 @@
+{
+ "name": "donut-sunburst-ggplot2",
+ "order": 71,
+ "packages": [
+  "formattable",
+  "ggplot2",
+  "patchwork"
+ ],
+ "graphics": [
+  "geom_rect",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group1",
+     "group2",
+     "group3",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 57,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/donut-sunburst-ggplot2"
+ },
+ "path": "gallery/donut-sunburst-ggplot2",
+ "code": "gallery/donut-sunburst-ggplot2/code.R",
+ "meta": "gallery/donut-sunburst-ggplot2/meta.json"
+}

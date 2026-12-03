@@ -1,0 +1,70 @@
+{
+ "name": "proportional-venn",
+ "order": 85,
+ "packages": [
+  "eulerr",
+  "ggvenn",
+  "patchwork"
+ ],
+ "graphics": [
+  "ggvenn"
+ ],
+ "inputs": [
+  "data.xlsx",
+  "otu.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "otu.txt"
+  ],
+  "detail": [
+   {
+    "file": "otu.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "OTUID",
+     "A1",
+     "A2",
+     "A3",
+     "B1",
+     "B2",
+     "B3",
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 1995,
+    "cols": 10
+   }
+  ],
+  "shipped": [
+   "data.xlsx",
+   "otu.txt"
+  ],
+  "base": "gallery/proportional-venn"
+ },
+ "path": "gallery/proportional-venn",
+ "code": "gallery/proportional-venn/code.R",
+ "meta": "gallery/proportional-venn/meta.json"
+}

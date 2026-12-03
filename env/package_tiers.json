@@ -1,0 +1,2871 @@
+{
+ "chart_count": 147,
+ "package_count": 93,
+ "tiers": {
+  "core": {
+   "count": 21,
+   "why": "covers ~90% of charts; installed silently on first run",
+   "packages": [
+    "ggplot2",
+    "reshape2",
+    "ggpubr",
+    "dplyr",
+    "RColorBrewer",
+    "scales",
+    "ggprism",
+    "tidyverse",
+    "patchwork",
+    "aplot",
+    "ggpmisc",
+    "ggsignif",
+    "gghalves",
+    "ggtree",
+    "circlize",
+    "ggalluvial",
+    "ggthemes",
+    "pheatmap",
+    "plyr",
+    "reshape",
+    "survival"
+   ]
+  },
+  "common": {
+   "count": 49,
+   "why": "raises coverage to ~99%; offered as an optional bulk install",
+   "packages": [
+    "survminer",
+    "vegan",
+    "agricolae",
+    "ape",
+    "ggalt",
+    "ggforce",
+    "psych",
+    "rstatix",
+    "ComplexHeatmap",
+    "GOplot",
+    "Hmisc",
+    "VennDiagram",
+    "clusterProfiler",
+    "corrplot",
+    "cowplot",
+    "enrichplot",
+    "fmsb",
+    "formattable",
+    "ggnewscale",
+    "ggrepel",
+    "ggridges",
+    "ggtreeExtra",
+    "gridExtra",
+    "igraph",
+    "org.Hs.eg.db",
+    "pROC",
+    "palmerpenguins",
+    "plotrix",
+    "scatterpie",
+    "stringr",
+    "tidyr",
+    "Biostrings",
+    "CMplot",
+    "GGally",
+    "MicrobiotaProcess",
+    "Rmisc",
+    "UpSetR",
+    "caret",
+    "eulerr",
+    "geomtextpath",
+    "ggExtra",
+    "ggbreak",
+    "ggbump",
+    "ggcor",
+    "ggdist",
+    "ggh4x",
+    "ggmsa",
+    "ggparliament",
+    "ggpattern"
+   ]
+  },
+  "rare": {
+   "count": 23,
+   "why": "one or two charts each; installed on demand when that chart is chosen",
+   "packages": [
+    "ggpointdensity",
+    "ggseqlogo",
+    "ggspatial",
+    "ggstar",
+    "ggstatsplot",
+    "ggvenn",
+    "moonBook",
+    "packcircles",
+    "pals",
+    "phyloseq",
+    "qqman",
+    "randomForest",
+    "rms",
+    "scagnostics",
+    "scatterplot3d",
+    "sf",
+    "venn",
+    "vioplot",
+    "viridis",
+    "waterfalls",
+    "webr",
+    "wordcloud2"
+   ]
+  }
+ },
+ "coverage_targets": {
+  "50": {
+   "rank": 1,
+   "package": "ggplot2",
+   "charts": 103,
+   "cumulative_packages": 1,
+   "charts_covered": 103,
+   "coverage_pct": 70.1
+  },
+  "70": {
+   "rank": 1,
+   "package": "ggplot2",
+   "charts": 103,
+   "cumulative_packages": 1,
+   "charts_covered": 103,
+   "coverage_pct": 70.1
+  },
+  "80": {
+   "rank": 5,
+   "package": "RColorBrewer",
+   "charts": 20,
+   "cumulative_packages": 5,
+   "charts_covered": 119,
+   "coverage_pct": 81.0
+  },
+  "90": {
+   "rank": 21,
+   "package": "survival",
+   "charts": 4,
+   "cumulative_packages": 21,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  "95": {
+   "rank": 47,
+   "package": "pROC",
+   "charts": 2,
+   "cumulative_packages": 47,
+   "charts_covered": 140,
+   "coverage_pct": 95.2
+  }
+ },
+ "frontier": [
+  {
+   "rank": 1,
+   "package": "ggplot2",
+   "charts": 103,
+   "cumulative_packages": 1,
+   "charts_covered": 103,
+   "coverage_pct": 70.1
+  },
+  {
+   "rank": 2,
+   "package": "reshape2",
+   "charts": 31,
+   "cumulative_packages": 2,
+   "charts_covered": 107,
+   "coverage_pct": 72.8
+  },
+  {
+   "rank": 3,
+   "package": "ggpubr",
+   "charts": 28,
+   "cumulative_packages": 3,
+   "charts_covered": 116,
+   "coverage_pct": 78.9
+  },
+  {
+   "rank": 4,
+   "package": "dplyr",
+   "charts": 21,
+   "cumulative_packages": 4,
+   "charts_covered": 117,
+   "coverage_pct": 79.6
+  },
+  {
+   "rank": 5,
+   "package": "RColorBrewer",
+   "charts": 20,
+   "cumulative_packages": 5,
+   "charts_covered": 119,
+   "coverage_pct": 81.0
+  },
+  {
+   "rank": 6,
+   "package": "scales",
+   "charts": 17,
+   "cumulative_packages": 6,
+   "charts_covered": 119,
+   "coverage_pct": 81.0
+  },
+  {
+   "rank": 7,
+   "package": "ggprism",
+   "charts": 16,
+   "cumulative_packages": 7,
+   "charts_covered": 120,
+   "coverage_pct": 81.6
+  },
+  {
+   "rank": 8,
+   "package": "tidyverse",
+   "charts": 13,
+   "cumulative_packages": 8,
+   "charts_covered": 122,
+   "coverage_pct": 83.0
+  },
+  {
+   "rank": 9,
+   "package": "patchwork",
+   "charts": 12,
+   "cumulative_packages": 9,
+   "charts_covered": 123,
+   "coverage_pct": 83.7
+  },
+  {
+   "rank": 10,
+   "package": "aplot",
+   "charts": 11,
+   "cumulative_packages": 10,
+   "charts_covered": 123,
+   "coverage_pct": 83.7
+  },
+  {
+   "rank": 11,
+   "package": "ggpmisc",
+   "charts": 10,
+   "cumulative_packages": 11,
+   "charts_covered": 123,
+   "coverage_pct": 83.7
+  },
+  {
+   "rank": 12,
+   "package": "ggsignif",
+   "charts": 7,
+   "cumulative_packages": 12,
+   "charts_covered": 123,
+   "coverage_pct": 83.7
+  },
+  {
+   "rank": 13,
+   "package": "gghalves",
+   "charts": 5,
+   "cumulative_packages": 13,
+   "charts_covered": 123,
+   "coverage_pct": 83.7
+  },
+  {
+   "rank": 14,
+   "package": "ggtree",
+   "charts": 5,
+   "cumulative_packages": 14,
+   "charts_covered": 124,
+   "coverage_pct": 84.4
+  },
+  {
+   "rank": 15,
+   "package": "circlize",
+   "charts": 4,
+   "cumulative_packages": 15,
+   "charts_covered": 128,
+   "coverage_pct": 87.1
+  },
+  {
+   "rank": 16,
+   "package": "ggalluvial",
+   "charts": 4,
+   "cumulative_packages": 16,
+   "charts_covered": 128,
+   "coverage_pct": 87.1
+  },
+  {
+   "rank": 17,
+   "package": "ggthemes",
+   "charts": 4,
+   "cumulative_packages": 17,
+   "charts_covered": 128,
+   "coverage_pct": 87.1
+  },
+  {
+   "rank": 18,
+   "package": "pheatmap",
+   "charts": 4,
+   "cumulative_packages": 18,
+   "charts_covered": 131,
+   "coverage_pct": 89.1
+  },
+  {
+   "rank": 19,
+   "package": "plyr",
+   "charts": 4,
+   "cumulative_packages": 19,
+   "charts_covered": 131,
+   "coverage_pct": 89.1
+  },
+  {
+   "rank": 20,
+   "package": "reshape",
+   "charts": 4,
+   "cumulative_packages": 20,
+   "charts_covered": 131,
+   "coverage_pct": 89.1
+  },
+  {
+   "rank": 21,
+   "package": "survival",
+   "charts": 4,
+   "cumulative_packages": 21,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 22,
+   "package": "survminer",
+   "charts": 4,
+   "cumulative_packages": 22,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 23,
+   "package": "vegan",
+   "charts": 4,
+   "cumulative_packages": 23,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 24,
+   "package": "agricolae",
+   "charts": 3,
+   "cumulative_packages": 24,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 25,
+   "package": "ape",
+   "charts": 3,
+   "cumulative_packages": 25,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 26,
+   "package": "ggalt",
+   "charts": 3,
+   "cumulative_packages": 26,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 27,
+   "package": "ggforce",
+   "charts": 3,
+   "cumulative_packages": 27,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 28,
+   "package": "psych",
+   "charts": 3,
+   "cumulative_packages": 28,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 29,
+   "package": "rstatix",
+   "charts": 3,
+   "cumulative_packages": 29,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 30,
+   "package": "ComplexHeatmap",
+   "charts": 2,
+   "cumulative_packages": 30,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 31,
+   "package": "GOplot",
+   "charts": 2,
+   "cumulative_packages": 31,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 32,
+   "package": "Hmisc",
+   "charts": 2,
+   "cumulative_packages": 32,
+   "charts_covered": 135,
+   "coverage_pct": 91.8
+  },
+  {
+   "rank": 33,
+   "package": "VennDiagram",
+   "charts": 2,
+   "cumulative_packages": 33,
+   "charts_covered": 136,
+   "coverage_pct": 92.5
+  },
+  {
+   "rank": 34,
+   "package": "clusterProfiler",
+   "charts": 2,
+   "cumulative_packages": 34,
+   "charts_covered": 136,
+   "coverage_pct": 92.5
+  },
+  {
+   "rank": 35,
+   "package": "corrplot",
+   "charts": 2,
+   "cumulative_packages": 35,
+   "charts_covered": 137,
+   "coverage_pct": 93.2
+  },
+  {
+   "rank": 36,
+   "package": "cowplot",
+   "charts": 2,
+   "cumulative_packages": 36,
+   "charts_covered": 137,
+   "coverage_pct": 93.2
+  },
+  {
+   "rank": 37,
+   "package": "enrichplot",
+   "charts": 2,
+   "cumulative_packages": 37,
+   "charts_covered": 137,
+   "coverage_pct": 93.2
+  },
+  {
+   "rank": 38,
+   "package": "fmsb",
+   "charts": 2,
+   "cumulative_packages": 38,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 39,
+   "package": "formattable",
+   "charts": 2,
+   "cumulative_packages": 39,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 40,
+   "package": "ggnewscale",
+   "charts": 2,
+   "cumulative_packages": 40,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 41,
+   "package": "ggrepel",
+   "charts": 2,
+   "cumulative_packages": 41,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 42,
+   "package": "ggridges",
+   "charts": 2,
+   "cumulative_packages": 42,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 43,
+   "package": "ggtreeExtra",
+   "charts": 2,
+   "cumulative_packages": 43,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 44,
+   "package": "gridExtra",
+   "charts": 2,
+   "cumulative_packages": 44,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 45,
+   "package": "igraph",
+   "charts": 2,
+   "cumulative_packages": 45,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 46,
+   "package": "org.Hs.eg.db",
+   "charts": 2,
+   "cumulative_packages": 46,
+   "charts_covered": 138,
+   "coverage_pct": 93.9
+  },
+  {
+   "rank": 47,
+   "package": "pROC",
+   "charts": 2,
+   "cumulative_packages": 47,
+   "charts_covered": 140,
+   "coverage_pct": 95.2
+  },
+  {
+   "rank": 48,
+   "package": "palmerpenguins",
+   "charts": 2,
+   "cumulative_packages": 48,
+   "charts_covered": 140,
+   "coverage_pct": 95.2
+  },
+  {
+   "rank": 49,
+   "package": "plotrix",
+   "charts": 2,
+   "cumulative_packages": 49,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 50,
+   "package": "scatterpie",
+   "charts": 2,
+   "cumulative_packages": 50,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 51,
+   "package": "stringr",
+   "charts": 2,
+   "cumulative_packages": 51,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 52,
+   "package": "tidyr",
+   "charts": 2,
+   "cumulative_packages": 52,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 53,
+   "package": "Biostrings",
+   "charts": 1,
+   "cumulative_packages": 53,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 54,
+   "package": "CMplot",
+   "charts": 1,
+   "cumulative_packages": 54,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 55,
+   "package": "GGally",
+   "charts": 1,
+   "cumulative_packages": 55,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 56,
+   "package": "MicrobiotaProcess",
+   "charts": 1,
+   "cumulative_packages": 56,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 57,
+   "package": "Rmisc",
+   "charts": 1,
+   "cumulative_packages": 57,
+   "charts_covered": 141,
+   "coverage_pct": 95.9
+  },
+  {
+   "rank": 58,
+   "package": "UpSetR",
+   "charts": 1,
+   "cumulative_packages": 58,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 59,
+   "package": "caret",
+   "charts": 1,
+   "cumulative_packages": 59,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 60,
+   "package": "eulerr",
+   "charts": 1,
+   "cumulative_packages": 60,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 61,
+   "package": "geomtextpath",
+   "charts": 1,
+   "cumulative_packages": 61,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 62,
+   "package": "ggExtra",
+   "charts": 1,
+   "cumulative_packages": 62,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 63,
+   "package": "ggbreak",
+   "charts": 1,
+   "cumulative_packages": 63,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 64,
+   "package": "ggbump",
+   "charts": 1,
+   "cumulative_packages": 64,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 65,
+   "package": "ggcor",
+   "charts": 1,
+   "cumulative_packages": 65,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 66,
+   "package": "ggdist",
+   "charts": 1,
+   "cumulative_packages": 66,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 67,
+   "package": "ggh4x",
+   "charts": 1,
+   "cumulative_packages": 67,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 68,
+   "package": "ggmsa",
+   "charts": 1,
+   "cumulative_packages": 68,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 69,
+   "package": "ggparliament",
+   "charts": 1,
+   "cumulative_packages": 69,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 70,
+   "package": "ggpattern",
+   "charts": 1,
+   "cumulative_packages": 70,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 71,
+   "package": "ggpointdensity",
+   "charts": 1,
+   "cumulative_packages": 71,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 72,
+   "package": "ggseqlogo",
+   "charts": 1,
+   "cumulative_packages": 72,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 73,
+   "package": "ggspatial",
+   "charts": 1,
+   "cumulative_packages": 73,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 74,
+   "package": "ggstar",
+   "charts": 1,
+   "cumulative_packages": 74,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 75,
+   "package": "ggstatsplot",
+   "charts": 1,
+   "cumulative_packages": 75,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 76,
+   "package": "ggtern",
+   "charts": 1,
+   "cumulative_packages": 76,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 77,
+   "package": "ggvenn",
+   "charts": 1,
+   "cumulative_packages": 77,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 78,
+   "package": "moonBook",
+   "charts": 1,
+   "cumulative_packages": 78,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 79,
+   "package": "packcircles",
+   "charts": 1,
+   "cumulative_packages": 79,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 80,
+   "package": "pals",
+   "charts": 1,
+   "cumulative_packages": 80,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 81,
+   "package": "phyloseq",
+   "charts": 1,
+   "cumulative_packages": 81,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 82,
+   "package": "qqman",
+   "charts": 1,
+   "cumulative_packages": 82,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 83,
+   "package": "randomForest",
+   "charts": 1,
+   "cumulative_packages": 83,
+   "charts_covered": 142,
+   "coverage_pct": 96.6
+  },
+  {
+   "rank": 84,
+   "package": "rms",
+   "charts": 1,
+   "cumulative_packages": 84,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 85,
+   "package": "scagnostics",
+   "charts": 1,
+   "cumulative_packages": 85,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 86,
+   "package": "scatterplot3d",
+   "charts": 1,
+   "cumulative_packages": 86,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 87,
+   "package": "sf",
+   "charts": 1,
+   "cumulative_packages": 87,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 88,
+   "package": "venn",
+   "charts": 1,
+   "cumulative_packages": 88,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 89,
+   "package": "vioplot",
+   "charts": 1,
+   "cumulative_packages": 89,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 90,
+   "package": "viridis",
+   "charts": 1,
+   "cumulative_packages": 90,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 91,
+   "package": "waterfalls",
+   "charts": 1,
+   "cumulative_packages": 91,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 92,
+   "package": "webr",
+   "charts": 1,
+   "cumulative_packages": 92,
+   "charts_covered": 143,
+   "coverage_pct": 97.3
+  },
+  {
+   "rank": 93,
+   "package": "wordcloud2",
+   "charts": 1,
+   "cumulative_packages": 93,
+   "charts_covered": 144,
+   "coverage_pct": 98.0
+  }
+ ],
+ "per_chart": {
+  "absolute-stacked-barplot-ring": {
+   "packages": [
+    "formattable",
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "formattable"
+   ]
+  },
+  "annotated-clustering-tree": {
+   "packages": [
+    "MicrobiotaProcess",
+    "dplyr",
+    "ggplot2",
+    "ggtree",
+    "phyloseq"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggtree"
+   ],
+   "extra": [
+    "MicrobiotaProcess",
+    "phyloseq"
+   ]
+  },
+  "annotated-heatmap-barplot": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "annotated-region-scatter": {
+   "packages": [
+    "ggplot2",
+    "ggrepel"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "ggrepel"
+   ]
+  },
+  "annotated-sankey": {
+   "packages": [
+    "ggalluvial",
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggalluvial",
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "annotated-tree-heatmap-barplot": {
+   "packages": [
+    "ape",
+    "ggnewscale",
+    "ggstar",
+    "ggtree",
+    "ggtreeExtra",
+    "vegan"
+   ],
+   "core_only": [
+    "ggtree"
+   ],
+   "extra": [
+    "ape",
+    "ggnewscale",
+    "ggstar",
+    "ggtreeExtra",
+    "vegan"
+   ]
+  },
+  "annotated-venn": {
+   "packages": [
+    "RColorBrewer",
+    "VennDiagram",
+    "ggplot2",
+    "ggprism",
+    "venn"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism"
+   ],
+   "extra": [
+    "VennDiagram",
+    "venn"
+   ]
+  },
+  "annotated-volcano": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggrepel",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales"
+   ],
+   "extra": [
+    "ggrepel"
+   ]
+  },
+  "area-linepoint-errorbar": {
+   "packages": [
+    "aplot",
+    "ggplot2"
+   ],
+   "core_only": [
+    "aplot",
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "bar-scatter-line": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggsignif",
+    "reshape2",
+    "tidyr"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggsignif",
+    "reshape2"
+   ],
+   "extra": [
+    "tidyr"
+   ]
+  },
+  "basic-annotated-heatmap": {
+   "packages": [
+    "pheatmap"
+   ],
+   "core_only": [
+    "pheatmap"
+   ],
+   "extra": []
+  },
+  "basic-balloon": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpubr",
+    "reshape2",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpubr",
+    "reshape2",
+    "scales"
+   ],
+   "extra": []
+  },
+  "basic-balloonplot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "basic-barplot": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "basic-bubble": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "scales"
+   ],
+   "extra": []
+  },
+  "basic-bump-chart": {
+   "packages": [
+    "dplyr",
+    "ggbump",
+    "ggplot2",
+    "ggprism"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggprism"
+   ],
+   "extra": [
+    "ggbump"
+   ]
+  },
+  "basic-butterfly-barplot": {
+   "packages": [
+    "aplot",
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "aplot",
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "basic-chord": {
+   "packages": [
+    "circlize"
+   ],
+   "core_only": [
+    "circlize"
+   ],
+   "extra": []
+  },
+  "basic-circle-packing": {
+   "packages": [
+    "ggplot2",
+    "packcircles"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "packcircles"
+   ]
+  },
+  "basic-cloud-rain": {
+   "packages": [
+    "gghalves",
+    "ggplot2",
+    "ggsignif",
+    "tidyverse"
+   ],
+   "core_only": [
+    "gghalves",
+    "ggplot2",
+    "ggsignif",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "basic-density-scatter": {
+   "packages": [
+    "ggplot2",
+    "ggpmisc",
+    "ggpointdensity",
+    "ggpubr",
+    "patchwork",
+    "viridis"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr",
+    "patchwork"
+   ],
+   "extra": [
+    "ggpointdensity",
+    "viridis"
+   ]
+  },
+  "basic-dot-errorbar": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "basic-ecdf": {
+   "packages": [
+    "ggplot2",
+    "tidyverse"
+   ],
+   "core_only": [
+    "ggplot2",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "basic-flower-petal": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales",
+    "tidyverse"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "basic-forest": {
+   "packages": [],
+   "core_only": [],
+   "extra": []
+  },
+  "basic-heatmap": {
+   "packages": [
+    "pheatmap"
+   ],
+   "core_only": [
+    "pheatmap"
+   ],
+   "extra": []
+  },
+  "basic-linear-correlation": {
+   "packages": [
+    "ggplot2",
+    "ggprism"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism"
+   ],
+   "extra": []
+  },
+  "basic-lineplot": {
+   "packages": [
+    "ggalt",
+    "ggplot2",
+    "ggprism",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism",
+    "reshape2"
+   ],
+   "extra": [
+    "ggalt"
+   ]
+  },
+  "basic-lollipop": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "basic-manhattan": {
+   "packages": [
+    "CMplot",
+    "ggforce",
+    "ggplot2",
+    "ggprism",
+    "qqman",
+    "tidyverse"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism",
+    "tidyverse"
+   ],
+   "extra": [
+    "CMplot",
+    "ggforce",
+    "qqman"
+   ]
+  },
+  "basic-nomogram": {
+   "packages": [
+    "rms"
+   ],
+   "core_only": [],
+   "extra": [
+    "rms"
+   ]
+  },
+  "basic-parallel-coordinates": {
+   "packages": [
+    "GGally",
+    "ggprism",
+    "ggthemes",
+    "scagnostics"
+   ],
+   "core_only": [
+    "ggprism",
+    "ggthemes"
+   ],
+   "extra": [
+    "GGally",
+    "scagnostics"
+   ]
+  },
+  "basic-parliament": {
+   "packages": [
+    "ggparliament",
+    "tidyverse"
+   ],
+   "core_only": [
+    "tidyverse"
+   ],
+   "extra": [
+    "ggparliament"
+   ]
+  },
+  "basic-pie": {
+   "packages": [
+    "plotrix"
+   ],
+   "core_only": [],
+   "extra": [
+    "plotrix"
+   ]
+  },
+  "basic-pie-ggplot2": {
+   "packages": [
+    "ggplot2",
+    "ggpubr",
+    "ggstatsplot",
+    "plotrix"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "extra": [
+    "ggstatsplot",
+    "plotrix"
+   ]
+  },
+  "basic-radar": {
+   "packages": [
+    "fmsb"
+   ],
+   "core_only": [],
+   "extra": [
+    "fmsb"
+   ]
+  },
+  "basic-raincloud": {
+   "packages": [
+    "ggdist",
+    "ggforce",
+    "gghalves",
+    "ggplot2",
+    "palmerpenguins",
+    "tidyverse"
+   ],
+   "core_only": [
+    "gghalves",
+    "ggplot2",
+    "tidyverse"
+   ],
+   "extra": [
+    "ggdist",
+    "ggforce",
+    "palmerpenguins"
+   ]
+  },
+  "basic-ridgeline": {
+   "packages": [
+    "ggplot2",
+    "ggprism",
+    "ggridges",
+    "reshape"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism",
+    "reshape"
+   ],
+   "extra": [
+    "ggridges"
+   ]
+  },
+  "basic-ring-barplot": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggthemes",
+    "reshape2",
+    "scales",
+    "tidyverse"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggthemes",
+    "reshape2",
+    "scales",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "basic-roc": {
+   "packages": [
+    "pROC"
+   ],
+   "core_only": [],
+   "extra": [
+    "pROC"
+   ]
+  },
+  "basic-rose-chart": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggthemes",
+    "reshape2",
+    "scales",
+    "tidyverse"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggthemes",
+    "reshape2",
+    "scales",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "basic-sankey": {
+   "packages": [
+    "dplyr",
+    "ggalluvial",
+    "ggplot2"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggalluvial",
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "basic-sequence-alignment": {
+   "packages": [
+    "Biostrings",
+    "RColorBrewer",
+    "ggmsa",
+    "ggplot2",
+    "pals"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2"
+   ],
+   "extra": [
+    "Biostrings",
+    "ggmsa",
+    "pals"
+   ]
+  },
+  "basic-sequence-logo": {
+   "packages": [
+    "ggplot2",
+    "ggseqlogo"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "ggseqlogo"
+   ]
+  },
+  "basic-smooth-line": {
+   "packages": [
+    "RColorBrewer",
+    "ggalt",
+    "ggplot2",
+    "patchwork",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "patchwork",
+    "scales"
+   ],
+   "extra": [
+    "ggalt"
+   ]
+  },
+  "basic-stacked-barplot": {
+   "packages": [
+    "ggalluvial",
+    "ggplot2",
+    "ggprism",
+    "reshape"
+   ],
+   "core_only": [
+    "ggalluvial",
+    "ggplot2",
+    "ggprism",
+    "reshape"
+   ],
+   "extra": []
+  },
+  "basic-ternary": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales"
+   ],
+   "extra": []
+  },
+  "basic-time-series": {
+   "packages": [
+    "cowplot",
+    "ggplot2",
+    "ggprism"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism"
+   ],
+   "extra": [
+    "cowplot"
+   ]
+  },
+  "basic-upset": {
+   "packages": [
+    "UpSetR"
+   ],
+   "core_only": [],
+   "extra": [
+    "UpSetR"
+   ]
+  },
+  "basic-venn": {
+   "packages": [
+    "VennDiagram"
+   ],
+   "core_only": [],
+   "extra": [
+    "VennDiagram"
+   ]
+  },
+  "basic-violinplot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "basic-volcano": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "basic-waterfall": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggthemes",
+    "scales",
+    "waterfalls"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggthemes",
+    "scales"
+   ],
+   "extra": [
+    "waterfalls"
+   ]
+  },
+  "basic-wordcloud": {
+   "packages": [
+    "wordcloud2"
+   ],
+   "core_only": [],
+   "extra": [
+    "wordcloud2"
+   ]
+  },
+  "bidirectional-barplot": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "bidirectional-stacked-barplot": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "patchwork",
+    "reshape2"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "patchwork",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "broken-axis-significance-bar-scatter": {
+   "packages": [
+    "ggbreak",
+    "ggplot2",
+    "ggpubr",
+    "ggsignif"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr",
+    "ggsignif"
+   ],
+   "extra": [
+    "ggbreak"
+   ]
+  },
+  "categorical-barplot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "china-map-scatter-barplot": {
+   "packages": [
+    "cowplot",
+    "ggspatial",
+    "sf",
+    "tidyverse"
+   ],
+   "core_only": [
+    "tidyverse"
+   ],
+   "extra": [
+    "cowplot",
+    "ggspatial",
+    "sf"
+   ]
+  },
+  "clinical-correlation-heatmap": {
+   "packages": [
+    "pheatmap"
+   ],
+   "core_only": [
+    "pheatmap"
+   ],
+   "extra": []
+  },
+  "composition-tree-barplot": {
+   "packages": [
+    "RColorBrewer",
+    "ape",
+    "aplot",
+    "ggplot2",
+    "ggtree",
+    "plyr",
+    "reshape2",
+    "vegan"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "aplot",
+    "ggplot2",
+    "ggtree",
+    "plyr",
+    "reshape2"
+   ],
+   "extra": [
+    "ape",
+    "vegan"
+   ]
+  },
+  "connected-errorbar-scatter": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales",
+    "tidyverse"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "scales",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "continuous-survival": {
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "core_only": [
+    "survival"
+   ],
+   "extra": [
+    "survminer"
+   ]
+  },
+  "correlation-circos": {
+   "packages": [
+    "circlize",
+    "corrplot"
+   ],
+   "core_only": [
+    "circlize"
+   ],
+   "extra": [
+    "corrplot"
+   ]
+  },
+  "correlation-heatmap": {
+   "packages": [
+    "corrplot"
+   ],
+   "core_only": [],
+   "extra": [
+    "corrplot"
+   ]
+  },
+  "correlation-network": {
+   "packages": [
+    "igraph",
+    "reshape2"
+   ],
+   "core_only": [
+    "reshape2"
+   ],
+   "extra": [
+    "igraph"
+   ]
+  },
+  "correlation-scatter": {
+   "packages": [
+    "ggExtra",
+    "ggplot2",
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "extra": [
+    "ggExtra"
+   ]
+  },
+  "count-barplot": {
+   "packages": [],
+   "core_only": [],
+   "extra": []
+  },
+  "deviation-barplot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "differential-boxplot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "discrete-survival": {
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "core_only": [
+    "survival"
+   ],
+   "extra": [
+    "survminer"
+   ]
+  },
+  "donut-sunburst-ggplot2": {
+   "packages": [
+    "formattable",
+    "ggplot2",
+    "patchwork"
+   ],
+   "core_only": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "extra": [
+    "formattable"
+   ]
+  },
+  "donut-sunburst-piedonut": {
+   "packages": [
+    "ggforce",
+    "ggplot2",
+    "moonBook",
+    "webr"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "ggforce",
+    "moonBook",
+    "webr"
+   ]
+  },
+  "double-ring-heatmap": {
+   "packages": [
+    "agricolae",
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "patchwork",
+    "psych",
+    "reshape2"
+   ],
+   "core_only": [
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "patchwork",
+    "reshape2"
+   ],
+   "extra": [
+    "agricolae",
+    "psych"
+   ]
+  },
+  "dual-axis-barplot": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "dual-axis-letter-scatter": {
+   "packages": [
+    "agricolae",
+    "dplyr",
+    "ggplot2",
+    "gridExtra"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2"
+   ],
+   "extra": [
+    "agricolae",
+    "gridExtra"
+   ]
+  },
+  "faceted-barplot": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "faceted-boxplot": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "faceted-errorbar-barplot": {
+   "packages": [
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "faceted-errorbar-linepoint": {
+   "packages": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "faceted-radar": {
+   "packages": [
+    "RColorBrewer",
+    "fmsb",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "scales"
+   ],
+   "extra": [
+    "fmsb"
+   ]
+  },
+  "faceted-regression-scatter": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr",
+    "scales"
+   ],
+   "extra": []
+  },
+  "faceted-violinplot": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "go-enrichment-circos": {
+   "packages": [
+    "GOplot",
+    "clusterProfiler",
+    "enrichplot",
+    "ggplot2",
+    "org.Hs.eg.db"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "GOplot",
+    "clusterProfiler",
+    "enrichplot",
+    "org.Hs.eg.db"
+   ]
+  },
+  "grouped-3d-curve": {
+   "packages": [
+    "reshape2",
+    "scatterplot3d"
+   ],
+   "core_only": [
+    "reshape2"
+   ],
+   "extra": [
+    "scatterplot3d"
+   ]
+  },
+  "grouped-boxplot": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "grouped-confidence-ellipse-scatter": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "patchwork"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "patchwork"
+   ],
+   "extra": []
+  },
+  "grouped-density-plot": {
+   "packages": [
+    "geomtextpath",
+    "ggplot2",
+    "ggridges",
+    "palmerpenguins",
+    "patchwork",
+    "tidyverse"
+   ],
+   "core_only": [
+    "ggplot2",
+    "patchwork",
+    "tidyverse"
+   ],
+   "extra": [
+    "geomtextpath",
+    "ggridges",
+    "palmerpenguins"
+   ]
+  },
+  "grouped-histogram": {
+   "packages": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "grouped-polynomial-fit": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "scales"
+   ],
+   "extra": []
+  },
+  "grouped-polynomial-regression": {
+   "packages": [
+    "ggplot2",
+    "ggpmisc"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpmisc"
+   ],
+   "extra": []
+  },
+  "grouped-scatter": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggpmisc",
+    "scales"
+   ],
+   "extra": []
+  },
+  "grouped-significance-bar-scatter": {
+   "packages": [
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "grouped-significance-boxplot": {
+   "packages": [
+    "Rmisc",
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": [
+    "Rmisc"
+   ]
+  },
+  "grouped-size-scatter": {
+   "packages": [
+    "ggplot2",
+    "rstatix"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "rstatix"
+   ]
+  },
+  "heatmap-annotated-scatter": {
+   "packages": [
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "reshape"
+   ],
+   "core_only": [
+    "aplot",
+    "dplyr",
+    "ggplot2",
+    "reshape"
+   ],
+   "extra": []
+  },
+  "heatmap-importance-barplot": {
+   "packages": [
+    "Hmisc",
+    "aplot",
+    "caret",
+    "ggplot2",
+    "randomForest",
+    "reshape2"
+   ],
+   "core_only": [
+    "aplot",
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": [
+    "Hmisc",
+    "caret",
+    "randomForest"
+   ]
+  },
+  "heatmap-stacked-barplot": {
+   "packages": [
+    "aplot",
+    "ggplot2"
+   ],
+   "core_only": [
+    "aplot",
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "kegg-enrichment-circos": {
+   "packages": [
+    "GOplot",
+    "clusterProfiler",
+    "enrichplot",
+    "ggplot2",
+    "org.Hs.eg.db"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": [
+    "GOplot",
+    "clusterProfiler",
+    "enrichplot",
+    "org.Hs.eg.db"
+   ]
+  },
+  "lollipop-dumbbell": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "scales"
+   ],
+   "extra": []
+  },
+  "mantel-correlation": {
+   "packages": [
+    "dplyr",
+    "ggcor",
+    "ggplot2",
+    "vegan"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2"
+   ],
+   "extra": [
+    "ggcor",
+    "vegan"
+   ]
+  },
+  "marginal-grouped-bubble": {
+   "packages": [
+    "aplot",
+    "ggplot2",
+    "reshape2",
+    "stringr"
+   ],
+   "core_only": [
+    "aplot",
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": [
+    "stringr"
+   ]
+  },
+  "marginal-regression-scatter": {
+   "packages": [
+    "aplot",
+    "gghalves",
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr"
+   ],
+   "core_only": [
+    "aplot",
+    "gghalves",
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "matrix-correlation-heatmap": {
+   "packages": [
+    "ComplexHeatmap",
+    "circlize",
+    "pheatmap",
+    "psych"
+   ],
+   "core_only": [
+    "circlize",
+    "pheatmap"
+   ],
+   "extra": [
+    "ComplexHeatmap",
+    "psych"
+   ]
+  },
+  "microbe-gene-correlation-network": {
+   "packages": [
+    "Hmisc",
+    "dplyr",
+    "igraph",
+    "psych",
+    "tidyr"
+   ],
+   "core_only": [
+    "dplyr"
+   ],
+   "extra": [
+    "Hmisc",
+    "igraph",
+    "psych",
+    "tidyr"
+   ]
+  },
+  "multi-gsea-enrichment": {
+   "packages": [
+    "ggplot2",
+    "gridExtra",
+    "plyr"
+   ],
+   "core_only": [
+    "ggplot2",
+    "plyr"
+   ],
+   "extra": [
+    "gridExtra"
+   ]
+  },
+  "multi-metric-roc": {
+   "packages": [
+    "pROC"
+   ],
+   "core_only": [],
+   "extra": [
+    "pROC"
+   ]
+  },
+  "multigene-differential-boxplot": {
+   "packages": [
+    "ggpubr",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggpubr",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "multigene-violinplot": {
+   "packages": [
+    "ggpubr",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggpubr",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "multigroup-boxplot": {
+   "packages": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "core_only": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "extra": []
+  },
+  "multigroup-differential-boxplot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "multigroup-volcano": {
+   "packages": [
+    "RColorBrewer",
+    "dplyr",
+    "ggplot2",
+    "scales"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "dplyr",
+    "ggplot2",
+    "scales"
+   ],
+   "extra": []
+  },
+  "multipanel-grouped-distribution": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggpmisc",
+    "patchwork",
+    "stringr"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggpmisc",
+    "patchwork"
+   ],
+   "extra": [
+    "stringr"
+   ]
+  },
+  "multipanel-scatter-box-violin": {
+   "packages": [
+    "gghalves",
+    "ggplot2",
+    "ggsignif"
+   ],
+   "core_only": [
+    "gghalves",
+    "ggplot2",
+    "ggsignif"
+   ],
+   "extra": []
+  },
+  "nested-faceted-stacked-barplot": {
+   "packages": [
+    "dplyr",
+    "ggalluvial",
+    "ggh4x",
+    "ggplot2",
+    "reshape"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggalluvial",
+    "ggplot2",
+    "reshape"
+   ],
+   "extra": [
+    "ggh4x"
+   ]
+  },
+  "nested-significance-barplot": {
+   "packages": [
+    "agricolae",
+    "dplyr",
+    "ggplot2",
+    "ggpubr",
+    "rstatix"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggpubr"
+   ],
+   "extra": [
+    "agricolae",
+    "rstatix"
+   ]
+  },
+  "optimal-cutoff-survival": {
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "core_only": [
+    "survival"
+   ],
+   "extra": [
+    "survminer"
+   ]
+  },
+  "paired-annotated-bubble": {
+   "packages": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "core_only": [
+    "ggplot2",
+    "patchwork"
+   ],
+   "extra": []
+  },
+  "paired-differential-plot": {
+   "packages": [
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "paired-significance-bar-scatter": {
+   "packages": [
+    "ggplot2",
+    "ggpubr",
+    "ggsignif"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr",
+    "ggsignif"
+   ],
+   "extra": []
+  },
+  "pattern-significance-barplot": {
+   "packages": [
+    "ggpattern",
+    "ggplot2",
+    "ggpubr",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpubr",
+    "reshape2"
+   ],
+   "extra": [
+    "ggpattern"
+   ]
+  },
+  "pie-overlay-bubble": {
+   "packages": [
+    "ggplot2",
+    "reshape2",
+    "scatterpie"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": [
+    "scatterpie"
+   ]
+  },
+  "pod-plot-significance": {
+   "packages": [
+    "dplyr",
+    "gghalves",
+    "ggplot2",
+    "patchwork"
+   ],
+   "core_only": [
+    "dplyr",
+    "gghalves",
+    "ggplot2",
+    "patchwork"
+   ],
+   "extra": []
+  },
+  "proportion-stacked-barplot": {
+   "packages": [],
+   "core_only": [],
+   "extra": []
+  },
+  "proportional-venn": {
+   "packages": [
+    "eulerr",
+    "ggvenn",
+    "patchwork"
+   ],
+   "core_only": [
+    "patchwork"
+   ],
+   "extra": [
+    "eulerr",
+    "ggvenn"
+   ]
+  },
+  "ranked-boxplot": {
+   "packages": [
+    "ggpubr",
+    "plyr"
+   ],
+   "core_only": [
+    "ggpubr",
+    "plyr"
+   ],
+   "extra": []
+  },
+  "regression-errorbar-scatter": {
+   "packages": [
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpmisc",
+    "ggpubr"
+   ],
+   "extra": []
+  },
+  "ring-barplot-significance": {
+   "packages": [
+    "dplyr",
+    "ggplot2"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "ring-barplot-stacked": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "plyr",
+    "reshape2"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "plyr",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "ring-heatmap": {
+   "packages": [
+    "ComplexHeatmap",
+    "circlize"
+   ],
+   "core_only": [
+    "circlize"
+   ],
+   "extra": [
+    "ComplexHeatmap"
+   ]
+  },
+  "ring-stacked-barplot": {
+   "packages": [
+    "ggplot2",
+    "tidyverse"
+   ],
+   "core_only": [
+    "ggplot2",
+    "tidyverse"
+   ],
+   "extra": []
+  },
+  "semicircle-phylogenetic-tree": {
+   "packages": [
+    "ggnewscale",
+    "ggplot2",
+    "ggtree",
+    "ggtreeExtra"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggtree"
+   ],
+   "extra": [
+    "ggnewscale",
+    "ggtreeExtra"
+   ]
+  },
+  "side-by-side-stacked-barplot": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggpubr",
+    "rstatix"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggpubr"
+   ],
+   "extra": [
+    "rstatix"
+   ]
+  },
+  "significance-barplot": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "significance-bubble": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "significance-mean-scatter": {
+   "packages": [
+    "dplyr",
+    "ggplot2",
+    "ggsignif"
+   ],
+   "core_only": [
+    "dplyr",
+    "ggplot2",
+    "ggsignif"
+   ],
+   "extra": []
+  },
+  "single-column-annotated-heatmap": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "stacked-barplot-errorbar": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "striped-violinplot": {
+   "packages": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "ggsignif",
+    "scales",
+    "tidyverse",
+    "vioplot"
+   ],
+   "core_only": [
+    "RColorBrewer",
+    "ggplot2",
+    "ggprism",
+    "ggpubr",
+    "ggsignif",
+    "scales",
+    "tidyverse"
+   ],
+   "extra": [
+    "vioplot"
+   ]
+  },
+  "styled-line-dot": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "triangular-clustered-heatmap": {
+   "packages": [
+    "ape",
+    "aplot",
+    "ggplot2",
+    "ggtree",
+    "reshape2",
+    "vegan"
+   ],
+   "core_only": [
+    "aplot",
+    "ggplot2",
+    "ggtree",
+    "reshape2"
+   ],
+   "extra": [
+    "ape",
+    "vegan"
+   ]
+  },
+  "triple-panel-scatter-bar-line": {
+   "packages": [
+    "ggalt",
+    "ggplot2",
+    "ggpmisc"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpmisc"
+   ],
+   "extra": [
+    "ggalt"
+   ]
+  },
+  "two-gene-survival": {
+   "packages": [
+    "survival",
+    "survminer"
+   ],
+   "core_only": [
+    "survival"
+   ],
+   "extra": [
+    "survminer"
+   ]
+  },
+  "within-group-trend-boxplot": {
+   "packages": [
+    "ggplot2",
+    "ggpmisc",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "ggpmisc",
+    "reshape2"
+   ],
+   "extra": []
+  },
+  "world-map-pie-barplot": {
+   "packages": [
+    "ggplot2",
+    "reshape2",
+    "scatterpie"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": [
+    "scatterpie"
+   ]
+  },
+  "world-map-sampling-sites": {
+   "packages": [
+    "ggplot2"
+   ],
+   "core_only": [
+    "ggplot2"
+   ],
+   "extra": []
+  },
+  "zoomed-linepoint": {
+   "packages": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "core_only": [
+    "ggplot2",
+    "reshape2"
+   ],
+   "extra": []
+  }
+ }
+}

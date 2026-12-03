@@ -1,0 +1,85 @@
+{
+ "name": "paired-annotated-bubble",
+ "order": 120,
+ "packages": [
+  "ggplot2",
+  "patchwork"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_segment",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx",
+  "data_line.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt",
+   "data_line.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "group1",
+     "group2",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 400,
+    "cols": 4
+   },
+   {
+    "file": "data_line.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "group1",
+     "x1",
+     "y1",
+     "group2",
+     "x2",
+     "y2"
+    ],
+    "roles": [
+     "group",
+     "value",
+     "value",
+     "group",
+     "value",
+     "value"
+    ],
+    "rows": 88,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx",
+   "data_line.txt"
+  ],
+  "base": "gallery/paired-annotated-bubble"
+ },
+ "path": "gallery/paired-annotated-bubble",
+ "code": "gallery/paired-annotated-bubble/code.R",
+ "meta": "gallery/paired-annotated-bubble/meta.json"
+}

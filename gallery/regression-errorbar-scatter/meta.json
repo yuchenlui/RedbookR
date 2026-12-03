@@ -1,0 +1,61 @@
+{
+ "name": "regression-errorbar-scatter",
+ "order": 91,
+ "packages": [
+  "ggplot2",
+  "ggpmisc",
+  "ggpubr"
+ ],
+ "graphics": [
+  "geom_errorbar",
+  "geom_point",
+  "geom_smooth",
+  "stat_cor",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group",
+     "X",
+     "Y",
+     "size"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 27,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/regression-errorbar-scatter"
+ },
+ "path": "gallery/regression-errorbar-scatter",
+ "code": "gallery/regression-errorbar-scatter/code.R",
+ "meta": "gallery/regression-errorbar-scatter/meta.json"
+}

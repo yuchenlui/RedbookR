@@ -1,0 +1,58 @@
+{
+ "name": "grouped-boxplot",
+ "order": 63,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "annotate",
+  "facet_grid",
+  "geom_boxplot",
+  "geom_dotplot",
+  "geom_point",
+  "geom_vline"
+ ],
+ "inputs": [
+  "data.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "group",
+     "XG",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "other",
+     "value"
+    ],
+    "rows": 50,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt"
+  ],
+  "base": "gallery/grouped-boxplot"
+ },
+ "path": "gallery/grouped-boxplot",
+ "code": "gallery/grouped-boxplot/code.R",
+ "meta": "gallery/grouped-boxplot/meta.json"
+}

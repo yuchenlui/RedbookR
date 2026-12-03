@@ -1,0 +1,59 @@
+{
+ "name": "absolute-stacked-barplot-ring",
+ "order": 138,
+ "packages": [
+  "formattable",
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_rect",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "group",
+     "value",
+     "Special marking"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value"
+    ],
+    "rows": 60,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/absolute-stacked-barplot-ring"
+ },
+ "path": "gallery/absolute-stacked-barplot-ring",
+ "code": "gallery/absolute-stacked-barplot-ring/code.R",
+ "meta": "gallery/absolute-stacked-barplot-ring/meta.json"
+}

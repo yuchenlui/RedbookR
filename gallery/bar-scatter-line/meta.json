@@ -1,0 +1,35 @@
+{
+ "name": "bar-scatter-line",
+ "order": 112,
+ "packages": [
+  "dplyr",
+  "ggplot2",
+  "ggsignif",
+  "reshape2",
+  "tidyr"
+ ],
+ "graphics": [
+  "geom_bar",
+  "geom_errorbar",
+  "geom_jitter",
+  "geom_line",
+  "geom_point",
+  "geom_signif"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/bar-scatter-line"
+ },
+ "path": "gallery/bar-scatter-line",
+ "code": "gallery/bar-scatter-line/code.R",
+ "meta": "gallery/bar-scatter-line/meta.json"
+}

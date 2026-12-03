@@ -1,0 +1,58 @@
+{
+ "name": "multipanel-scatter-box-violin",
+ "order": 97,
+ "packages": [
+  "gghalves",
+  "ggplot2",
+  "ggsignif"
+ ],
+ "graphics": [
+  "geom_boxplot",
+  "geom_half_violin",
+  "geom_hline",
+  "geom_jitter",
+  "geom_signif"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "plot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "group",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 200,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/multipanel-scatter-box-violin"
+ },
+ "path": "gallery/multipanel-scatter-box-violin",
+ "code": "gallery/multipanel-scatter-box-violin/code.R",
+ "meta": "gallery/multipanel-scatter-box-violin/meta.json"
+}

@@ -1,0 +1,53 @@
+{
+ "name": "basic-forest",
+ "order": 37,
+ "packages": [],
+ "graphics": [
+  "forest"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "forest.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "HR",
+     "HR.95L",
+     "HR.95H",
+     "pvalue"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 20,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-forest"
+ },
+ "path": "gallery/basic-forest",
+ "code": "gallery/basic-forest/code.R",
+ "meta": "gallery/basic-forest/meta.json"
+}

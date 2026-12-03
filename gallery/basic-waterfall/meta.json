@@ -1,0 +1,30 @@
+{
+ "name": "basic-waterfall",
+ "order": 123,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggthemes",
+  "grid",
+  "scales",
+  "waterfalls"
+ ],
+ "graphics": [
+  "grid.raster"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-waterfall"
+ },
+ "path": "gallery/basic-waterfall",
+ "code": "gallery/basic-waterfall/code.R",
+ "meta": "gallery/basic-waterfall/meta.json"
+}

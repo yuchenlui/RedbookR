@@ -1,0 +1,61 @@
+{
+ "name": "basic-balloonplot",
+ "order": 14,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [
+  "ggballoonplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "ggballoonplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "CancerType",
+     "SEMA3A",
+     "SEMA3B",
+     "SEMA3C",
+     "SEMA3D",
+     "SEMA3E",
+     "SEMA3F",
+     "SEMA3G"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 33,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-balloonplot"
+ },
+ "path": "gallery/basic-balloonplot",
+ "code": "gallery/basic-balloonplot/code.R",
+ "meta": "gallery/basic-balloonplot/meta.json"
+}

@@ -1,0 +1,55 @@
+{
+ "name": "multi-metric-roc",
+ "order": 41,
+ "packages": [
+  "pROC"
+ ],
+ "graphics": [
+  "roc"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "ROC.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "ID",
+     "Type",
+     "TTYH3",
+     "C3orf35",
+     "SNRPGP14"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 407,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/multi-metric-roc"
+ },
+ "path": "gallery/multi-metric-roc",
+ "code": "gallery/multi-metric-roc/code.R",
+ "meta": "gallery/multi-metric-roc/meta.json"
+}

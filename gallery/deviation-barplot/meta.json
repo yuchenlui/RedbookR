@@ -1,0 +1,49 @@
+{
+ "name": "deviation-barplot",
+ "order": 15,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [
+  "ggbarplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "Deviation.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "Gene",
+     "logFC"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 20,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/deviation-barplot"
+ },
+ "path": "gallery/deviation-barplot",
+ "code": "gallery/deviation-barplot/code.R",
+ "meta": "gallery/deviation-barplot/meta.json"
+}

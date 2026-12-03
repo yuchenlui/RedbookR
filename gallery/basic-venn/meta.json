@@ -1,0 +1,41 @@
+{
+ "name": "basic-venn",
+ "order": 19,
+ "packages": [
+  "VennDiagram"
+ ],
+ "graphics": [
+  "grid.draw",
+  "venn"
+ ],
+ "inputs": [
+  "DrugBank.txt",
+  "GeneCards.txt",
+  "OMIM.txt",
+  "PharmGkb.txt",
+  "VennDiagram2020-09-01_10-30-19.log",
+  "intersectGenes.txt"
+ ],
+ "outputs": [
+  "venn.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "undetected",
+  "files": [],
+  "detail": [],
+  "shipped": [
+   "DrugBank.txt",
+   "GeneCards.txt",
+   "OMIM.txt",
+   "PharmGkb.txt",
+   "intersectGenes.txt"
+  ],
+  "base": "gallery/basic-venn"
+ },
+ "path": "gallery/basic-venn",
+ "code": "gallery/basic-venn/code.R",
+ "meta": "gallery/basic-venn/meta.json"
+}

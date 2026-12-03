@@ -1,0 +1,63 @@
+{
+ "name": "basic-lollipop",
+ "order": 29,
+ "packages": [
+  "ggpubr"
+ ],
+ "graphics": [],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "Lollipop.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "ONTOLOGY",
+     "ID",
+     "Term",
+     "GeneRatio",
+     "BgRatio",
+     "pvalue",
+     "p.adjust",
+     "qvalue",
+     "geneID",
+     "Count"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "group",
+     "value"
+    ],
+    "rows": 30,
+    "cols": 10
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-lollipop"
+ },
+ "path": "gallery/basic-lollipop",
+ "code": "gallery/basic-lollipop/code.R",
+ "meta": "gallery/basic-lollipop/meta.json"
+}

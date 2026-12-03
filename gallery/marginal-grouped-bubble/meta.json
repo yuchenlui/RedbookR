@@ -1,0 +1,68 @@
+{
+ "name": "marginal-grouped-bubble",
+ "order": 119,
+ "packages": [
+  "aplot",
+  "ggplot2",
+  "reshape2",
+  "stringr"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_point",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "Rplot2.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "sample",
+     "A_1",
+     "A_2",
+     "A_3",
+     "B_1",
+     "B_2",
+     "B_3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 5,
+    "cols": 7
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/marginal-grouped-bubble"
+ },
+ "path": "gallery/marginal-grouped-bubble",
+ "code": "gallery/marginal-grouped-bubble/code.R",
+ "meta": "gallery/marginal-grouped-bubble/meta.json"
+}

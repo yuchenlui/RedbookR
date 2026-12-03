@@ -1,0 +1,51 @@
+{
+ "name": "basic-roc",
+ "order": 40,
+ "packages": [
+  "pROC"
+ ],
+ "graphics": [
+  "roc"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "ROC.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "ID",
+     "Type",
+     "TTYH3"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 407,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-roc"
+ },
+ "path": "gallery/basic-roc",
+ "code": "gallery/basic-roc/code.R",
+ "meta": "gallery/basic-roc/meta.json"
+}

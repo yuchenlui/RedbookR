@@ -1,0 +1,29 @@
+{
+ "name": "basic-linear-correlation",
+ "order": 137,
+ "packages": [
+  "ggplot2",
+  "ggprism"
+ ],
+ "graphics": [
+  "geom_point",
+  "geom_smooth",
+  "geom_text"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot01.pdf"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-linear-correlation"
+ },
+ "path": "gallery/basic-linear-correlation",
+ "code": "gallery/basic-linear-correlation/code.R",
+ "meta": "gallery/basic-linear-correlation/meta.json"
+}

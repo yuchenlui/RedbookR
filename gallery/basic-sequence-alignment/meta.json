@@ -1,0 +1,51 @@
+{
+ "name": "basic-sequence-alignment",
+ "order": 72,
+ "packages": [
+  "BiocManager",
+  "Biostrings",
+  "RColorBrewer",
+  "ggmsa",
+  "ggplot2",
+  "pals"
+ ],
+ "graphics": [
+  "geom_helix",
+  "geom_seed",
+  "geom_seqlogo"
+ ],
+ "inputs": [
+  "sample.fasta"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "unknown",
+  "files": [
+   "sample.fasta"
+  ],
+  "detail": [
+   {
+    "file": "sample.fasta",
+    "status": "ok",
+    "shape": "unknown",
+    "columns": [
+     ">PH4H_Rattus_norvegicus"
+    ],
+    "roles": [],
+    "rows": 0,
+    "cols": 1
+   }
+  ],
+  "shipped": [
+   "sample.fasta"
+  ],
+  "base": "gallery/basic-sequence-alignment"
+ },
+ "path": "gallery/basic-sequence-alignment",
+ "code": "gallery/basic-sequence-alignment/code.R",
+ "meta": "gallery/basic-sequence-alignment/meta.json"
+}

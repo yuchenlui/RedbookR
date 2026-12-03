@@ -1,0 +1,27 @@
+{
+ "name": "stacked-barplot-errorbar",
+ "order": 79,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_errorbar"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/stacked-barplot-errorbar"
+ },
+ "path": "gallery/stacked-barplot-errorbar",
+ "code": "gallery/stacked-barplot-errorbar/code.R",
+ "meta": "gallery/stacked-barplot-errorbar/meta.json"
+}

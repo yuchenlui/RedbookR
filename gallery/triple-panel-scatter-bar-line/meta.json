@@ -1,0 +1,97 @@
+{
+ "name": "triple-panel-scatter-bar-line",
+ "order": 101,
+ "packages": [
+  "ggalt",
+  "ggplot2",
+  "ggpmisc"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_line",
+  "geom_point",
+  "geom_smooth",
+  "stat_poly_eq"
+ ],
+ "inputs": [
+  "data.txt",
+  "data2.txt",
+  "data3.txt"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt",
+   "data2.txt",
+   "data3.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "x",
+     "y",
+     "group"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "group"
+    ],
+    "rows": 300,
+    "cols": 4
+   },
+   {
+    "file": "data2.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "sample",
+     "value",
+     "group"
+    ],
+    "roles": [
+     "group",
+     "value",
+     "group"
+    ],
+    "rows": 32,
+    "cols": 3
+   },
+   {
+    "file": "data3.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "sample",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 8,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data2.txt",
+   "data3.txt"
+  ],
+  "base": "gallery/triple-panel-scatter-bar-line"
+ },
+ "path": "gallery/triple-panel-scatter-bar-line",
+ "code": "gallery/triple-panel-scatter-bar-line/code.R",
+ "meta": "gallery/triple-panel-scatter-bar-line/meta.json"
+}

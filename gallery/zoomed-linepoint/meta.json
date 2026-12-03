@@ -1,0 +1,68 @@
+{
+ "name": "zoomed-linepoint",
+ "order": 94,
+ "packages": [
+  "ggplot2",
+  "reshape2"
+ ],
+ "graphics": [
+  "geom_line",
+  "geom_point",
+  "geom_rect",
+  "geom_segment"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "plot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "numeric-matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "numeric-matrix",
+    "columns": [
+     "time",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G"
+    ],
+    "roles": [
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 51,
+    "cols": 8
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/zoomed-linepoint"
+ },
+ "path": "gallery/zoomed-linepoint",
+ "code": "gallery/zoomed-linepoint/code.R",
+ "meta": "gallery/zoomed-linepoint/meta.json"
+}

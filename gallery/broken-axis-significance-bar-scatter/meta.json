@@ -1,0 +1,61 @@
+{
+ "name": "broken-axis-significance-bar-scatter",
+ "order": 113,
+ "packages": [
+  "ggbreak",
+  "ggplot2",
+  "ggpubr",
+  "ggsignif"
+ ],
+ "graphics": [
+  "facet_wrap",
+  "geom_bar",
+  "geom_jitter",
+  "geom_signif",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot01.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "long",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "long",
+    "columns": [
+     "group",
+     "sample",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "other",
+     "value"
+    ],
+    "rows": 40,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/broken-axis-significance-bar-scatter"
+ },
+ "path": "gallery/broken-axis-significance-bar-scatter",
+ "code": "gallery/broken-axis-significance-bar-scatter/code.R",
+ "meta": "gallery/broken-axis-significance-bar-scatter/meta.json"
+}

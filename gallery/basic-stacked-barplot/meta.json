@@ -1,0 +1,31 @@
+{
+ "name": "basic-stacked-barplot",
+ "order": 114,
+ "packages": [
+  "ggalluvial",
+  "ggplot2",
+  "ggprism",
+  "reshape"
+ ],
+ "graphics": [
+  "geom_alluvium",
+  "geom_flow",
+  "geom_stratum",
+  "plot_grid"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot01.pdf"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-stacked-barplot"
+ },
+ "path": "gallery/basic-stacked-barplot",
+ "code": "gallery/basic-stacked-barplot/code.R",
+ "meta": "gallery/basic-stacked-barplot/meta.json"
+}

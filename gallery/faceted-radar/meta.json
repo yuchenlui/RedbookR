@@ -1,0 +1,29 @@
+{
+ "name": "faceted-radar",
+ "order": 145,
+ "packages": [
+  "RColorBrewer",
+  "fmsb",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "grid.raster",
+  "radarchart"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot03.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/faceted-radar"
+ },
+ "path": "gallery/faceted-radar",
+ "code": "gallery/faceted-radar/code.R",
+ "meta": "gallery/faceted-radar/meta.json"
+}

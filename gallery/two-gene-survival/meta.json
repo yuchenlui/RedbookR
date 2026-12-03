@@ -1,0 +1,57 @@
+{
+ "name": "two-gene-survival",
+ "order": 36,
+ "packages": [
+  "survival",
+  "survminer"
+ ],
+ "graphics": [
+  "ggsurvplot",
+  "survfit"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "survival.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "futime",
+     "fustat",
+     "VCAN",
+     "CXCR4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 371,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/two-gene-survival"
+ },
+ "path": "gallery/two-gene-survival",
+ "code": "gallery/two-gene-survival/code.R",
+ "meta": "gallery/two-gene-survival/meta.json"
+}

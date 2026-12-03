@@ -1,0 +1,58 @@
+{
+ "name": "significance-barplot",
+ "order": 2,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "barplot",
+  "geom_bar"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "barplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "ID",
+     "Term",
+     "Count",
+     "Ratio",
+     "pvalue",
+     "FDR"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 30,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/significance-barplot"
+ },
+ "path": "gallery/significance-barplot",
+ "code": "gallery/significance-barplot/code.R",
+ "meta": "gallery/significance-barplot/meta.json"
+}

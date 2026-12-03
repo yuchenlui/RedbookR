@@ -1,0 +1,112 @@
+{
+ "name": "mantel-correlation",
+ "order": 45,
+ "packages": [
+  "dplyr",
+  "ggcor",
+  "ggplot2",
+  "vegan"
+ ],
+ "graphics": [
+  "geom_mark",
+  "geom_square"
+ ],
+ "inputs": [
+  "env.txt",
+  "otu.txt"
+ ],
+ "outputs": [
+  "Rplot-01.png",
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "otu.txt",
+   "env.txt"
+  ],
+  "detail": [
+   {
+    "file": "otu.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "OTU_id",
+     "A_1",
+     "A_4",
+     "A_2",
+     "A_3",
+     "C_3",
+     "B_3",
+     "C_1",
+     "B_1",
+     "B_4",
+     "B_2",
+     "C_2",
+     "C_4"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 60,
+    "cols": 13
+   },
+   {
+    "file": "env.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Samples",
+     "pH",
+     "N/P",
+     "C/N",
+     "AK",
+     "AP",
+     "AN",
+     "TK",
+     "TP",
+     "TN",
+     "SOM"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 12,
+    "cols": 11
+   }
+  ],
+  "shipped": [
+   "env.txt",
+   "otu.txt"
+  ],
+  "base": "gallery/mantel-correlation"
+ },
+ "path": "gallery/mantel-correlation",
+ "code": "gallery/mantel-correlation/code.R",
+ "meta": "gallery/mantel-correlation/meta.json"
+}

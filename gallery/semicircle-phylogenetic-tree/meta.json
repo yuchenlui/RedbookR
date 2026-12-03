@@ -1,0 +1,32 @@
+{
+ "name": "semicircle-phylogenetic-tree",
+ "order": 64,
+ "packages": [
+  "ggnewscale",
+  "ggplot2",
+  "ggtree",
+  "ggtreeExtra"
+ ],
+ "graphics": [
+  "geom_col",
+  "geom_fruit",
+  "geom_tile",
+  "geom_tiplab"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/semicircle-phylogenetic-tree"
+ },
+ "path": "gallery/semicircle-phylogenetic-tree",
+ "code": "gallery/semicircle-phylogenetic-tree/code.R",
+ "meta": "gallery/semicircle-phylogenetic-tree/meta.json"
+}

@@ -1,0 +1,30 @@
+{
+ "name": "basic-lineplot",
+ "order": 87,
+ "packages": [
+  "ggalt",
+  "ggplot2",
+  "ggprism",
+  "reshape2"
+ ],
+ "graphics": [
+  "geom_line",
+  "geom_point",
+  "geom_xspline"
+ ],
+ "inputs": [],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [],
+ "data_contract": {
+  "shape": "builtin",
+  "files": [],
+  "detail": [],
+  "shipped": [],
+  "base": "gallery/basic-lineplot"
+ },
+ "path": "gallery/basic-lineplot",
+ "code": "gallery/basic-lineplot/code.R",
+ "meta": "gallery/basic-lineplot/meta.json"
+}

@@ -1,0 +1,60 @@
+{
+ "name": "annotated-region-scatter",
+ "order": 93,
+ "packages": [
+  "ggplot2",
+  "ggrepel"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_hline",
+  "geom_point",
+  "geom_text_repel",
+  "geom_vline",
+  "plot_grid"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "sample",
+     "x",
+     "y"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value"
+    ],
+    "rows": 98,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/annotated-region-scatter"
+ },
+ "path": "gallery/annotated-region-scatter",
+ "code": "gallery/annotated-region-scatter/code.R",
+ "meta": "gallery/annotated-region-scatter/meta.json"
+}

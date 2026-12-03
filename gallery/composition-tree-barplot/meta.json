@@ -1,0 +1,67 @@
+{
+ "name": "composition-tree-barplot",
+ "order": 47,
+ "packages": [
+  "RColorBrewer",
+  "ape",
+  "aplot",
+  "ggplot2",
+  "ggtree",
+  "plyr",
+  "reshape2",
+  "vegan"
+ ],
+ "graphics": [
+  "geom_bar",
+  "geom_col",
+  "geom_tiplab",
+  "geom_tippoint"
+ ],
+ "inputs": [
+  "Genus.txt"
+ ],
+ "outputs": [
+  "Rplot01.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "Genus.txt"
+  ],
+  "detail": [
+   {
+    "file": "Genus.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Tax",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 106,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "Genus.txt"
+  ],
+  "base": "gallery/composition-tree-barplot"
+ },
+ "path": "gallery/composition-tree-barplot",
+ "code": "gallery/composition-tree-barplot/code.R",
+ "meta": "gallery/composition-tree-barplot/meta.json"
+}

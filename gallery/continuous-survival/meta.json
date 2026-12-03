@@ -1,0 +1,55 @@
+{
+ "name": "continuous-survival",
+ "order": 34,
+ "packages": [
+  "survival",
+  "survminer"
+ ],
+ "graphics": [
+  "ggsurvplot",
+  "survfit"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "survival.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "id",
+     "futime",
+     "fustat",
+     "MATN3"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 368,
+    "cols": 4
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/continuous-survival"
+ },
+ "path": "gallery/continuous-survival",
+ "code": "gallery/continuous-survival/code.R",
+ "meta": "gallery/continuous-survival/meta.json"
+}

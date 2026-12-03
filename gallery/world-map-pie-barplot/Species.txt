@@ -1,0 +1,7 @@
+lon	lat	site	SpeciesA	SpeciesB	SpeciesC	SpeciesD	SpeciesE	Number of samples
+-100	65	siteA	0.3	0.2	0.2	0.15	0.15	14
+-140	-20	siteB	0.65	0.1	0.1	0.05	0.1	8
+100	35	siteC	0.4	0.2	0.2	0.1	0.1	14
+75	-10	siteD	0.3	0.2	0.2	0.15	0.15	17
+-25	5	siteE	0.4	0.1	0.05	0.05	0.4	7
+185	35	siteF	0.9	0.05	0.05	0	0	4

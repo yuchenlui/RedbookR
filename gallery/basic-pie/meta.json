@@ -1,0 +1,49 @@
+{
+ "name": "basic-pie",
+ "order": 27,
+ "packages": [
+  "plotrix"
+ ],
+ "graphics": [
+  "pie"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "pie.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "two-column",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "two-column",
+    "columns": [
+     "ID",
+     "Count"
+    ],
+    "roles": [
+     "group",
+     "value"
+    ],
+    "rows": 10,
+    "cols": 2
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/basic-pie"
+ },
+ "path": "gallery/basic-pie",
+ "code": "gallery/basic-pie/code.R",
+ "meta": "gallery/basic-pie/meta.json"
+}

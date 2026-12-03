@@ -1,0 +1,67 @@
+{
+ "name": "pod-plot-significance",
+ "order": 144,
+ "packages": [
+  "dplyr",
+  "gghalves",
+  "ggplot2",
+  "patchwork"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_half_violin",
+  "stat_summary"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf",
+  "Rplot.png",
+  "groupA.pdf",
+  "groupA.png",
+  "groupB.pdf",
+  "groupB.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "Group",
+     "Period",
+     "G",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "other",
+     "other",
+     "value"
+    ],
+    "rows": 200,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/pod-plot-significance"
+ },
+ "path": "gallery/pod-plot-significance",
+ "code": "gallery/pod-plot-significance/code.R",
+ "meta": "gallery/pod-plot-significance/meta.json"
+}

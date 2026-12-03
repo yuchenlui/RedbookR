@@ -1,0 +1,64 @@
+{
+ "name": "basic-chord",
+ "order": 84,
+ "packages": [
+  "circlize"
+ ],
+ "graphics": [
+  "chordDiagram",
+  "circos.clear",
+  "circos.par",
+  "grid.border",
+  "grid.col"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "plot.pdf",
+  "plot.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Tax",
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 11,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/basic-chord"
+ },
+ "path": "gallery/basic-chord",
+ "code": "gallery/basic-chord/code.R",
+ "meta": "gallery/basic-chord/meta.json"
+}

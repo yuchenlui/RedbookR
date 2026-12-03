@@ -1,0 +1,71 @@
+{
+ "name": "proportion-stacked-barplot",
+ "order": 3,
+ "packages": [],
+ "graphics": [
+  "barplot"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "barplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "Mixture",
+     "B cells naive",
+     "B cells memory",
+     "Plasma cells",
+     "T cells CD8",
+     "T cells CD4 naive",
+     "T cells CD4 memory resting",
+     "T cells CD4 memory activated",
+     "T cells follicular helper",
+     "T cells regulatory (Tregs)",
+     "T cells gamma delta",
+     "NK cells resting",
+     "NK cells activated",
+     "Monocytes"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 287,
+    "cols": 23
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/proportion-stacked-barplot"
+ },
+ "path": "gallery/proportion-stacked-barplot",
+ "code": "gallery/proportion-stacked-barplot/code.R",
+ "meta": "gallery/proportion-stacked-barplot/meta.json"
+}

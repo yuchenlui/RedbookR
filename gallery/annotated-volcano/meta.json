@@ -1,0 +1,61 @@
+{
+ "name": "annotated-volcano",
+ "order": 124,
+ "packages": [
+  "RColorBrewer",
+  "ggplot2",
+  "ggrepel",
+  "grid",
+  "scales"
+ ],
+ "graphics": [
+  "geom_hline",
+  "geom_point",
+  "geom_text_repel",
+  "geom_vline",
+  "grid.raster"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "matrix",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "matrix",
+    "columns": [
+     "gene",
+     "log2FoldChange",
+     "pvalue"
+    ],
+    "roles": [
+     "feature",
+     "value",
+     "value"
+    ],
+    "rows": 11765,
+    "cols": 3
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/annotated-volcano"
+ },
+ "path": "gallery/annotated-volcano",
+ "code": "gallery/annotated-volcano/code.R",
+ "meta": "gallery/annotated-volcano/meta.json"
+}

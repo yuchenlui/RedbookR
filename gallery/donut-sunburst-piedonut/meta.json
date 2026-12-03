@@ -1,0 +1,68 @@
+{
+ "name": "donut-sunburst-piedonut",
+ "order": 70,
+ "packages": [
+  "ggforce",
+  "ggplot2",
+  "grid",
+  "moonBook",
+  "webr"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_arc_bar",
+  "geom_segment",
+  "geom_text",
+  "grid.newpage",
+  "pie"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot_PieDonut.pdf",
+  "Rplot_PieDonut.png",
+  "Rplot_圆环图.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group1",
+     "group2",
+     "group3",
+     "value"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "group",
+     "value"
+    ],
+    "rows": 57,
+    "cols": 5
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/donut-sunburst-piedonut"
+ },
+ "path": "gallery/donut-sunburst-piedonut",
+ "code": "gallery/donut-sunburst-piedonut/code.R",
+ "meta": "gallery/donut-sunburst-piedonut/meta.json"
+}

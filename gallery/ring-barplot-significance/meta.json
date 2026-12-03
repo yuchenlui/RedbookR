@@ -1,0 +1,66 @@
+{
+ "name": "ring-barplot-significance",
+ "order": 130,
+ "packages": [
+  "dplyr",
+  "ggplot2"
+ ],
+ "graphics": [
+  "annotate",
+  "geom_col",
+  "geom_errorbar",
+  "geom_linerange",
+  "geom_rect",
+  "geom_text"
+ ],
+ "inputs": [
+  "data.txt",
+  "data.xlsx"
+ ],
+ "outputs": [
+  "Rplot01.pdf",
+  "Rplot01.png"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "data.txt"
+  ],
+  "detail": [
+   {
+    "file": "data.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "sample",
+     "group1",
+     "group2",
+     "mean",
+     "sd",
+     "sig"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "group",
+     "value",
+     "value",
+     "other"
+    ],
+    "rows": 40,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "data.txt",
+   "data.xlsx"
+  ],
+  "base": "gallery/ring-barplot-significance"
+ },
+ "path": "gallery/ring-barplot-significance",
+ "code": "gallery/ring-barplot-significance/code.R",
+ "meta": "gallery/ring-barplot-significance/meta.json"
+}

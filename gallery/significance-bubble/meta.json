@@ -1,0 +1,57 @@
+{
+ "name": "significance-bubble",
+ "order": 28,
+ "packages": [
+  "ggplot2"
+ ],
+ "graphics": [
+  "geom_point"
+ ],
+ "inputs": [
+  "input.txt"
+ ],
+ "outputs": [
+  "bubble.pdf"
+ ],
+ "readers": [
+  "read.table"
+ ],
+ "data_contract": {
+  "shape": "table",
+  "files": [
+   "input.txt"
+  ],
+  "detail": [
+   {
+    "file": "input.txt",
+    "status": "ok",
+    "shape": "table",
+    "columns": [
+     "ID",
+     "Term",
+     "Count",
+     "Ratio",
+     "pvalue",
+     "FDR"
+    ],
+    "roles": [
+     "group",
+     "group",
+     "value",
+     "value",
+     "value",
+     "value"
+    ],
+    "rows": 30,
+    "cols": 6
+   }
+  ],
+  "shipped": [
+   "input.txt"
+  ],
+  "base": "gallery/significance-bubble"
+ },
+ "path": "gallery/significance-bubble",
+ "code": "gallery/significance-bubble/code.R",
+ "meta": "gallery/significance-bubble/meta.json"
+}
